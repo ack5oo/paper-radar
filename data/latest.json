@@ -1,31 +1,15 @@
 {
- "run_date_kst": "2026-12-01",
- "since": "2026-11-28",
- "count": 15,
+ "run_date_kst": "2026-12-02",
+ "since": "2026-11-29",
+ "count": 26,
  "papers": [
   {
-   "journal": "Advanced Functional Materials",
-   "title": "Cationic Interfacial Modification of Conjugated Coordination Polymer Catalysts for Efficient Electroreduction of Low‐Concentration Nitrate to Ammonia",
-   "link": "https://doi.org/10.1002/adfm.79929",
-   "doi": "10.1002/adfm.79929",
-   "date": "2026-11-30T10:52:52Z",
-   "abstract": "ABSTRACT Nitrate electroreduction to ammonia offers a sustainable route for nitrate pollutant removal and ammonia synthesis, yet it encounters an overwhelming trade‐off between suppressing the competitive hydrogen evolution reaction (HER) and ensuring sufficient active hydrogen (*H) supply, especially at low nitrate concentrations. Among others, conjugated coordination polymer catalysts have emerged as promising candidates due to their unique advantages such as well‐defined and low‐coordination metal active centers, which face significant limitations to address this trade‐off. Here we establish cationic interfacial modification as an effective strategy to balance the trade‐off. By taking conjugated coordination polymer catalyst with homogeneous single‐atom cobalt sites as a model system, a comparative study was conducted to investigate the influence of quaternary ammonium cations with varied alkyl chain lengths as interfacial modifiers. Operando local pH and Raman spectroscopy reveal that cationic interfacial modification disrupts interfacial water hydrogen‐bond network, where alkyl chain‐mediated hydrophobicity can effectively suppress the competitive HER and simultaneously facilitate *H generation toward enhancing nitrate electroreduction. The resulting composite catalyst delivers an outstanding Faradaic efficiency of 96.8% and a high ammonia yield rate of 3.1 mmol h −1 mg −1 , outperforming the counterpart catalyst without cationic interfacial modification.",
-   "source": "crossref",
-   "reactions": [
-    "HER/HOR",
-    "NO3RR/NO2RR/NRR"
-   ],
-   "materials": [],
-   "starred": true,
-   "date_unknown": false
-  },
-  {
-   "journal": "Advanced Science",
-   "title": "Mesoporous Electrode‐Electrolyte Co‐Design Decouples Bulk Mg2+ Diffusion From Interfacial Storage Kinetics",
-   "link": "https://doi.org/10.1002/advs.78822",
-   "doi": "10.1002/advs.78822",
-   "date": "2026-11-29T03:42:57+00:00",
-   "abstract": "Strongly hydrated multivalent ions exhibit sluggish electrochemical kinetics, but the relationship between bulk ion mobility and interfacial storage remains unclear. Here we show that coupling hierarchical electrode porosity with electrolyte-solvation regulation decouples these two kinetic regimes in aqueous magnesium-ion hybrid capacitors. A seed-assisted mesoporous ZIF-8/MXene heterostructure provides interconnected ion-transport pathways and abundant electrolyte-accessible interfaces, while LiNO3 reorganizes the Mg2+ solvation environment. Vibrational spectroscopy and molecular dynamics simulations reveal a shift from predominantly water-coordinated Mg2+ species towards mixed water-nitrate configurations, together with redistribution of Mg2+─NO3 - ion-pairing states through competitive Li+─ NO3 - association. Counterintuitively, this reorganization decreases bulk Mg2+ self-diffusion but lowers interfacial polarization and accelerates effective electrochemical transport, as indicated by impedance spectroscopy, distribution-of-relaxation-time (DRT), and galvanostatic intermittent titration (GITT) analysis. The resulting device delivers a specific capacity of 217.2 mAh g-1, an energy density of 173.7 Wh kg-1 and 97.8% capacity retention after 50 000 cycles. These results identify interfacial solvation regulation, rather than bulk diffusivity alone, as a decisive kinetic descriptor and provide a general electrode-electrolyte co-design principle for aqueous multivalent-ion storage.",
+   "journal": "Advanced Materials",
+   "title": "Zinc‐MOF Catalyst with Cooperative Sites for Zinc‐Nitrate Battery Accompanied with Oxime Synthesis",
+   "link": "https://doi.org/10.1002/adma.75887",
+   "doi": "10.1002/adma.75887",
+   "date": "2026-12-01T03:40:22+00:00",
+   "abstract": "Advanced Materials, EarlyView.",
    "source": "rss",
    "reactions": [
     "NO3RR/NO2RR/NRR"
@@ -35,31 +19,62 @@
    "date_unknown": false
   },
   {
-   "journal": "ACS Catalysis",
-   "title": "Lanthanide Spin Engineering of Dual-Atom Catalysts for Efficient Overall Water Splitting",
-   "link": "https://doi.org/10.1021/acscatal.6c07981",
-   "doi": "10.1021/acscatal.6c07981",
-   "date": "2026-11-30T16:02:14Z",
-   "abstract": "Abstract Electrocatalytic water splitting is constrained by kinetically limited hydrogen and oxygen evolution reactions, calling for new principles to regulate the electronic structure of active sites. Here, we establish lanthanide spin engineering as a general strategy to boost water-splitting catalysis by constructing MOF-derived Ru−Ln dual-atom catalysts. A quantitative positive correlation is revealed between the magnetic moments of lanthanide ions and catalytic activity, identifying magnetic moment as a descriptor for water-splitting performance. Among the series, Ru−Tb delivers bifunctional activity with low overpotentials of 51 mV for HER at 100 mA cm−2 and 176 mV for OER at 10 mA cm−2. An anion exchange membrane water electrolyzer with this catalyst enables overall water splitting at 1 A cm−2 with a cell voltage of 1.78 V and sustains stable hydrogen evolution for over 1500 h. In situ spectroscopy and theory show that Tb enhances spin polarization of Ru 4d states, induces spin splitting in adsorbed oxygen intermediates, and strengthens Ru−O orbital coupling, thereby accelerating water dissociation and optimizing intermediate adsorption. This work establishes spin-state engineering via lanthanide incorporation as a general paradigm for electrocatalyst design.",
-   "source": "crossref",
+   "journal": "Advanced Energy Materials",
+   "title": "Undercoordinated Ni Single Atoms Tailor Electronic Localization for Enhanced Proton Migration in Alkaline Hydrogen Evolution",
+   "link": "https://doi.org/10.1002/aenm.71905",
+   "doi": "10.1002/aenm.71905",
+   "date": "2026-12-01T04:03:24+00:00",
+   "abstract": "Advanced Energy Materials, EarlyView.",
+   "source": "rss",
    "reactions": [
-    "HER/HOR",
-    "ORR/OER"
+    "HER/HOR"
    ],
    "materials": [
-    "dual-atom"
+    "single-atom"
    ],
    "starred": false,
    "date_unknown": false
   },
   {
-   "journal": "ACS Catalysis",
-   "title": "d-Block Transition-Metal-Free Dual-Site Catalysts for Efficient Ammonia Synthesis via Synergy between Nitrogen Vacancies and Hydride Ions",
-   "link": "https://doi.org/10.1021/acscatal.6c06389",
-   "doi": "10.1021/acscatal.6c06389",
-   "date": "2026-11-30T19:02:42Z",
-   "abstract": "Abstract Ammonia synthesis under mild conditions remains a major challenge in chemistry. Traditionally, d-block transition metals have played a central role in ammonia synthesis catalysts, where their partially filled d orbitals enable efficient electron donation and back-donation and facilitate the activation of N2 and H2. Here, we report a class of dual-site catalysts that are entirely free of d-block transition metals, consisting solely of an alkali/alkaline-earth metal hydride and a rare-earth metal nitride. Combined experimental studies and density functional theory calculations reveal a previously unidentified nitrogen-vacancy (NV)-hydride ion (H−) cooperative pathway for ammonia synthesis. Within this catalytic system, N2 is initially activated in a non-dissociative manner at the nitrogen vacancies in rare-earth metal nitride, followed by H−-assisted N2 dissociation at the hydride−nitride interface and subsequent hydrogenation of alkali or alkaline-earth metal imide intermediates to form NH3. This synergy affords, to the best of our knowledge, the highest activity reported to date among d-block transition-metal-free catalysts for ammonia synthesis, achieving an ammonia synthesis rate of 5100 μmol gcat−1 h−1 at 300 °C and 10 bar, more than twice that of benchmark Cs−Ru/MgO.",
+   "journal": "Applied Catalysis B: Environ. Energy",
+   "title": "HER-inert Mn clusters enable efficient proton delivery to single-atom sites for efficient electrochemical CO2 reduction",
+   "link": "https://doi.org/10.1016/j.apcatb.2026.127855",
+   "doi": "10.1016/j.apcatb.2026.127855",
+   "date": "2026-11-30T21:26:46Z",
+   "abstract": "",
    "source": "crossref",
+   "reactions": [
+    "HER/HOR"
+   ],
+   "materials": [
+    "single-atom"
+   ],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Advanced Energy Materials",
+   "title": "Rational Work‐Function‐Engineering of Ru‐based Heterostructures Through W Doping for Efficient Acidic Oxygen Evolution",
+   "link": "https://doi.org/10.1002/aenm.71907",
+   "doi": "10.1002/aenm.71907",
+   "date": "2026-12-01T07:04:04+00:00",
+   "abstract": "Advanced Energy Materials, EarlyView.",
+   "source": "rss",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Advanced Functional Materials",
+   "title": "Breaking the Limits: Fabrication of Dual Carbon State Ammonia Synthesis Catalyst by Metal‐Induced Graphitization",
+   "link": "https://doi.org/10.1002/adfm.80034",
+   "doi": "10.1002/adfm.80034",
+   "date": "2026-12-01T03:25:33+00:00",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "source": "rss",
    "reactions": [
     "NO3RR/NO2RR/NRR"
    ],
@@ -69,12 +84,27 @@
   },
   {
    "journal": "Advanced Functional Materials",
-   "title": "Efficient Carbon‐Based Hole‐Transport‐Layer‐Free Perovskite Solar Cells Enabled by Suppressed Iodine Loss and Enhanced Carrier Transport",
-   "link": "https://doi.org/10.1002/adfm.80002",
-   "doi": "10.1002/adfm.80002",
-   "date": "2026-11-30T10:58:30Z",
-   "abstract": "ABSTRACT Air‐processed printable hole‐transport‐layer‐free mesoscopic perovskite solar cells with carbon electrodes (p‐MPSCs) hold great promise for the large‐scale production, but typically suffer from inefficient charge‐carrier transport and performance‐degrading iodine loss during both air processing and operational illumination. Here, we introduce phenylthiourea‐4‐carboxylic acid (PTCA) as a multifunctional antioxidant to overcome these limitations. PTCA effectively suppresses iodide oxidation, stabilizes the perovskite lattice, inhibits defect formation, and optimizes energy‐level alignment to enhance charge transport. As a result, PTCA‐treated p‐MPSCs achieve a champion power conversion efficiency of 22.10%, together with an average open‐circuit voltage increase of 40 mV. Furthermore, the optimized device demonstrates robust operational stability, retaining >90% of the peak performance after 800 h of maximum power point tracking at 55 ± 5°C with 1‐sun illumination.",
-   "source": "crossref",
+   "title": "Coordination Environment Engineering Enables Programmed Strong Metal‐Support Interactions for Efficient Seawater Hydrogen Evolution",
+   "link": "https://doi.org/10.1002/adfm.80032",
+   "doi": "10.1002/adfm.80032",
+   "date": "2026-12-01T03:01:41+00:00",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "source": "rss",
+   "reactions": [
+    "HER/HOR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Advanced Functional Materials",
+   "title": "Curvature‐Induced Interlayer Electronic Engineering Boosts Urea Electrosynthesis",
+   "link": "https://doi.org/10.1002/adfm.79988",
+   "doi": "10.1002/adfm.79988",
+   "date": "2026-12-01T02:59:45+00:00",
+   "abstract": "Advanced Functional Materials, EarlyView.",
+   "source": "rss",
    "reactions": [
     "Urea/C-N"
    ],
@@ -83,31 +113,61 @@
    "date_unknown": false
   },
   {
-   "journal": "Advanced Functional Materials",
-   "title": "Vacancy‐Buffered Lattice‐Oxygen Modulation in NiCeIrO x Electrocatalysts Toward Durable Proton Exchange Membrane Water Electrolysis",
-   "link": "https://doi.org/10.1002/adfm.79909",
-   "doi": "10.1002/adfm.79909",
-   "date": "2026-11-30T10:44:19Z",
-   "abstract": "ABSTRACT Low‐iridium anodes that regulate lattice‐oxygen activation while suppressing Ir dissolution are essential for durable proton exchange membrane water electrolysis (PEMWE). Herein, an oxygen‐vacancy‐buffered CeO 2 ‐IrO x heterointerface is engineered in a reconstructed NiCeIrO x electrocatalyst to stabilize transient lattice‐oxygen vacancies via Ir─O─Ce coupling, enabling rapid acidic oxygen evolution reaction (OER) kinetics while mitigating lattice degradation. A self‐supported NiCeIrO x anode was fabricated by pulsed electrodeposition and electrochemical Ni dealloying, yielding a nanoporous IrO 2 /IrO x framework with CeO 2 ‐IrO x heterointerfaces. The optimized NiCeIr‐EDA delivers an overpotential of 181 mV at 10 mA cm −2 and an Ir mass activity of 583 A g Ir −1 at 1.5 V RHE , while sustaining acidic OER for 630 h at 100 mA cm −2 and 400 h at 300 mA cm −2 with a 13‐fold lower Ir dissolution rate than Ce‐free NiIr‐EDA. In a PEMWE cell, the anode reaches 1.698 V at 1.0 A cm −2 and operates stably for 300 h. In situ Raman spectroscopy, tetramethylammonium (TMA + ) probe experiments, and first‐principles calculations suggest that the heterointerface acts as an electron and oxygen‐vacancy buffer that moderates lattice‐oxygen participation, accelerates oxygen‐intermediate turnover, and lowers the theoretical overpotential through a dual‐site lattice‐oxygen pathway. Dealloying‐driven reconstruction with Ce‐mediated oxygen‐vacancy buffering thus offers an effective strategy for durable low‐Ir PEMWE anodes.",
-   "source": "crossref",
+   "journal": "Advanced Materials",
+   "title": "Interfacial Phase‐Mediated Modulation of Metal Active Sites for Enhanced Hydrogen Evolution",
+   "link": "https://doi.org/10.1002/adma.75942",
+   "doi": "10.1002/adma.75942",
+   "date": "2026-12-01T05:50:09+00:00",
+   "abstract": "Advanced Materials, EarlyView.",
+   "source": "rss",
    "reactions": [
-    "HER/HOR",
-    "ORR/OER"
+    "HER/HOR"
    ],
    "materials": [],
    "starred": false,
    "date_unknown": false
   },
   {
-   "journal": "Advanced Functional Materials",
-   "title": "Asymmetric Sn 4+ ‐Sn 2+ Sites in C–S Bridged Poly(Triazine Imide)/SnS 2 Heterojunction Enable Yeager‐Type O 2 Adsorption for One‐Step Two‐Electron H 2 O 2 Photosynthesis",
-   "link": "https://doi.org/10.1002/adfm.80029",
-   "doi": "10.1002/adfm.80029",
-   "date": "2026-11-30T11:35:52Z",
-   "abstract": "ABSTRACT Hydrogen peroxide (H 2 O 2 ) photosynthesis from O 2 and water is severely hampered by sluggish charge dynamics and the kinetically constrained two‐step single‐electron oxygen reduction pathway. A C─S bond‐bridged poly(triazine imide)/SnS 2 (PTI/SnS 2 ) S‐scheme heterojunction is herein demonstrated to construct asymmetric charge sites for efficient H 2 O 2 photosynthesis. The atomically well‑defined interfacial C─S linkages not only create an efficient S‐scheme channel for spatial separation of photogenerated carriers, but also significantly promote water dissociation to sustain proton supply. More importantly, the photoelectrons partially reduce interfacial Sn 4+ to Sn 2+ in situ, generating abundant Sn 4+ ‐Sn 2+ asymmetric charge sites. These asymmetric charge sites reconfigure the O 2 adsorption configuration from Pauling‐type (end‐on) to Yeager‐type (side‐on), thereby shifting the O 2 reduction pathway from the two‐step single‐electron process to a one‐step two‐electron reduction. This modulation significantly suppresses the superoxide radical (•O 2 ‒ ) intermediate and substantially enhances both the selectivity and kinetics of H 2 O 2 generation. Consequently, the optimal PTI/SnS 2 heterojunction achieves an outstanding H 2 O 2 production rate in pure water and also exhibits excellent bactericidal performance in real river water. This work demonstrates a strategy of leveraging photoinduced dynamic asymmetric charge sites to tailor intermediate adsorption and direct multi‐electron reaction pathways for efficient solar fuel synthesis.",
+   "journal": "Advanced Materials",
+   "title": "Water Winnowing and Ion Dispatching: A Cascade Molecular Platform for Ultrahigh‐Rate and Dendrite‐Free Zinc Metal Batteries",
+   "link": "https://doi.org/10.1002/adma.75882",
+   "doi": "10.1002/adma.75882",
+   "date": "2026-12-01T11:23:28Z",
+   "abstract": "ABSTRACT The development of aqueous zinc metal batteries is constrained by the limited reversibility of zinc anodes, encompassing challenges such as dendritic growth, hydrogen evolution reaction, and interfacial corrosion, particularly under high current densities where these issues entangle a self‐amplifying cycle. Herein, a cascade molecular platform is designed to synchronously optimize the zinc deposition kinetics and interface stability by introducing Aminated Phthalo Blue (CuPcyN 4 ). CuPcyN 4 forms a planar protective layer on the zinc surface via π – π stacking and in situ formation of Zn‐N bonds. The molecular platform accelerates desolvation of hydration shells and orchestrates the directional flux of Zn 2+ , with Zn‐N phases reducing migration barriers for Zn 2+ transport and an electrostatic field preventing excessive 2D diffusion. Based on the cascade strategy for regulating zinc deposition, reversible zinc deposition under high current densities is achieved. The Zn||Zn symmetric cell exhibits stable cycling for 3500 cycles at an ultrahigh current density of 50 mA cm −2 . Matched Zn||I 2 full cells deliver 10000 ultralong cycles at 50 C, with practical scalability validated through corresponding pouch cell testing. By tailoring interfacial properties with a cascade effect at the molecular scale, this strategy provides novel insights into electrolyte engineering for high‐power, long‐lifespan zinc‐based energy storage devices.",
    "source": "crossref",
    "reactions": [
-    "ORR/OER"
+    "HER/HOR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Long‐Range Electronic Coupling Enables Catalytic Cooperativity beyond Metal‐Metal Bonds in Non‐Local Dual‐Atom Catalysts",
+   "link": "https://doi.org/10.1002/adma.75889",
+   "doi": "10.1002/adma.75889",
+   "date": "2026-12-01T11:29:58Z",
+   "abstract": "ABSTRACT Dual‐atom catalysts provide a powerful platform for synergistic catalysis, but their cooperative behavior is commonly engineered through direct metal‐metal bonding, making strong intermetallic coupling an implicit design principle. However, excessively strong intermetallic coupling can lead to suboptimal intermediate adsorption and compromised durability. Here, we introduce a non‐local dual‐atom catalyst (NLDAC) concept, in which catalytic cooperativity is achieved through long‐range electronic coupling rather than direct intermetallic bonding. As a model system, atomically dispersed Fe and Sn sites are spatially separated on a C 5 N 2 ‐type aza‐fused conjugated framework, enabling support‐mediated Fe─Sn electronic communication through the π‐conjugated network without Fe─Sn bond formation. This non‐local interaction modifies the Fe coordination environment, optimizes oxygen‐intermediate adsorption, and enhances catalytic durability. The Fe─Sn NLDAC achieves a half‐wave potential of 0.89 V vs. RHE, and a mass activity 10 times higher than that of Pt/C, while enabling stable cycling for over 1350 h in rechargeable Zn‐air batteries. Operando X‐ray absorption spectroscopy reveals a dynamic active‐regulatory mechanism, in which Fe behaves as the redox‐active center while Sn remains stable and acts as an electronically coupled regulator. This work demonstrates that catalytic cooperativity can emerge without direct metal‐metal bonding, establishing long‐range electronic coupling as a design principle for synergistic catalysis.",
+   "source": "crossref",
+   "reactions": [],
+   "materials": [
+    "single-atom",
+    "intermetallic"
+   ],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Homogenizing Halide Distribution in Triple‐Halide Wide‑Bandgap Perovskite Colloids for Efficient All‑Perovskite Tandem Photovoltaics",
+   "link": "https://doi.org/10.1002/adma.75943",
+   "doi": "10.1002/adma.75943",
+   "date": "2026-11-30T08:33:37+00:00",
+   "abstract": "Wide‑bandgap (WBG) perovskites (>1.75 eV) are the critical front absorbers for monolithic all-perovskite tandem photovoltaics, yet their power output and operational stability are fundamentally constrained by halide segregation and the resultant open-circuit voltage (VOC) deficit. Triple-halide WBG perovskite employing MAPbCl3 as seed crystal to guide crystallization represents a promising route to enhance VOC, yet the correlation between MAPbCl3-guided crystallization pathways and optoelectronic properties remains poorly understood. Here, we demonstrate a coordination-adsorption strategy incorporating urea-methylammonium iodide (MAI) to regulate perovskite colloids: urea coordinates with formamidinium‑based clusters to delay phase transformation, whereas MAI adsorbs onto MAPbCl3 surfaces to stabilize colloidal chemistry, enabling homogeneous halide distribution during crystallization. This synergistic effect suppresses phase segregation and reduces vacancy formation in the films. Fabricated via the vacuum-flash method, the 1.77 eV WBG cells deliver an efficiency of 21.18% and a VOC of 1.366 V, with a T90 lifetime exceeding 1000 hours under continuous illumination. The strategy exhibits broad compositional universality, yielding champion efficiencies of 23.90% and 20.54% for 1.67 and 1.80 eV WBG absorbers, respectively. Integrating the optimized sub-cell yields 29.61%-efficient monolithic all-perovskite tandem solar cell with robust stability. This work elucidates the crystallization of antisolvent-free WBG perovskites, offering a scalable route to high-performance tandems.",
+   "source": "rss",
+   "reactions": [
+    "Urea/C-N"
    ],
    "materials": [],
    "starred": false,
@@ -115,10 +175,10 @@
   },
   {
    "journal": "Advanced Science",
-   "title": "Synergistic Interaction of Cobalt Carbodiimide on Oxidized Carbon Nanotubes for Enhanced Electrocatalytic Oxygen Reduction",
-   "link": "https://doi.org/10.1002/advs.78909",
-   "doi": "10.1002/advs.78909",
-   "date": "2026-11-30T02:08:10+00:00",
+   "title": "Synergistic Lattice Destabilization Enables Accelerated Reconstruction of CoP2 Toward Active CoOOH for Efficient Oxygen Evolution",
+   "link": "https://doi.org/10.1002/advs.79034",
+   "doi": "10.1002/advs.79034",
+   "date": "2026-12-01T03:33:50+00:00",
    "abstract": "Advanced Science, EarlyView.",
    "source": "rss",
    "reactions": [
@@ -130,11 +190,26 @@
   },
   {
    "journal": "Advanced Science",
-   "title": "Matrix‐Gated Electro‐Plasmonic Nanogrooves Enable One‐Step Wearable SERS Monitoring of Sweat Metabolites",
-   "link": "https://doi.org/10.1002/advs.78869",
-   "doi": "10.1002/advs.78869",
-   "date": "2026-11-29T03:38:25+00:00",
-   "abstract": "Sweat metabolite analysis offers a noninvasive approach to tracking metabolic changes, but surface-enhanced Raman spectroscopy (SERS) faces protein-associated matrix interference, weak signals, and sampling-acquisition coordination challenges. Here, we develop AgNBCare, a wearable platform integrating mechanically imprinted silver nanogrooves with electrochemically regulated SERS (EC-SERS). Geometry and wettability screening identified AgNBC3 as a favorable interface, with a maximum simulated field enhancement of |E/E0| = 142. Paired measurements and fluorescence imaging showed reduced BSA-associated interference and adsorption on patterned substrates. Applying -0.6 V versus Ag/AgCl enhanced uric acid, urea, and creatinine signals in separately prepared artificial-sweat samples, enabling concentration-dependent analysis of each individual metabolite separately. A bioinspired microfluidic module enabled directional transport and rapid dye-based chamber renewal, while automated spectral processing and smartphone readout supported serial on-body measurements. A five-class uric-acid classifier achieved 87.33% accuracy on an independent test set. A separate paired real-sweat comparison involving nine participants showed preliminary agreement with a commercial uricase assay. On-body studies captured uric-acid changes at discrete time points during representative daily activities. AgNBCare combines reduced protein-associated interference, electro-plasmonic amplification, and integrated sample handling for proof-of-concept sweat analysis using a wearable patch coupled to laboratory Raman readout.",
+   "title": "Synergistic Plasmonic–Catalytic Effects in Pt–Au Decorated Trimetallic Alloy Nanowire Arrays for Hydrogen Production",
+   "link": "https://doi.org/10.1002/advs.79040",
+   "doi": "10.1002/advs.79040",
+   "date": "2026-11-30T02:14:58+00:00",
+   "abstract": "Developing efficient electrocatalysts to drive the hydrogen evolution reaction (HER) in neutral media is crucial for sustainable hydrogen production. Herein, we report an electrocatalytic system based on arrays of 1D trimetallic FeCoNi-alloy nanowires (NWs) grown within anodic aluminum oxide (AAO) templates. The resultant nanowires show a well-defined, highly crystalline structure, the surface of which is modified with Pt and Au via galvanic replacement to harness catalytic synergy and plasmonic effect to boost HER. Comprehensive chemical and structural characterizations reveal that the catalyst features a conductive metallic core, dispersed oxophilic surface oxide domains, and localized noble metal sites. In neutral electrolyte, the optimized electrode featuring FeCoNi-alloy NWs delivers an electrode potential of 197 mV at 10 mA cm-2 and a Tafel slope of 94 ± 5.4 mV dec-1 under 550 nm light irradiation. Density functional theory (DFT) calculations reveal that oxophilic FeCoNi-oxide domains act as effective water dissociation sites, while Pt provides optimal hydrogen adsorption sites. Au plays a dual role as an electronic modulator, tuning the Pt d-band center, and as a plasmonic antenna that injects hot electrons into the catalytic interface, drastically lowering the water activation energy barrier to 0.780 eV.",
+   "source": "rss",
+   "reactions": [
+    "HER/HOR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Angewandte Chemie Int. Ed.",
+   "title": "Hydrogen‐Bonded Tetraimide‐Fused CuII‐Phthalocyanine Network: Spatial Confinement and Orbital Regulation for Enhanced Urea Electrosynthesis",
+   "link": "https://doi.org/10.1002/anie.anie-26-23608",
+   "doi": "10.1002/anie.anie-26-23608",
+   "date": "2026-12-01T02:20:02+00:00",
+   "abstract": "Angewandte Chemie International Edition, EarlyView.",
    "source": "rss",
    "reactions": [
     "Urea/C-N"
@@ -145,70 +220,40 @@
   },
   {
    "journal": "Angewandte Chemie Int. Ed.",
-   "title": "Long‐ and Near‐Range Electronic Modulation of Operando‐Formed Pd‐*OH Ensemble for Photocatalytic CH4 Carbonylation to CH3COOH",
-   "link": "https://doi.org/10.1002/anie.9367323",
-   "doi": "10.1002/anie.9367323",
-   "date": "2026-11-29T03:49:08+00:00",
-   "abstract": "The photocatalytic carbonylation of CH4 to CH3COOH (PCMTA) under mild conditions is highly promising but challenged by inert C─H bonds and sluggish C─C coupling. Herein, we report an \"in situ long- and near-range electronic modulation\" strategy to engineer a reactive Pd-*OH ensemble for efficient PCMTA. The operando Pd1-*OH ensemble over TiO2-supported Pd single-atom (Pd1/TiO2) acts as an active center for both C─H activation and C─C coupling. Impressively, Pd1/TiO2 achieves a CH3COOH production rate of 786 µmol gcat. -1·h-1 with 94.3% selectivity using water as the sole oxidant. Mechanistic studies reveal the Pd─O4 unit modulates the valence band maximum of TiO2, enabling H2O dissociation into multifunctional Pd1-*OH. Notably, CO adsorbed on Pd indirectly regulates the local electron density of O in Pd1-*OH (*O*OH) by facilitating electron transfer from both *CO and Pd1 to *O*OH (long-range). This intensifies Pd-O charge polarization in Pd1-*OH, substantially polarizing the C─H bond and lowering its activation barrier. Furthermore, adsorbed CO directly regulates Pd electronic structure through the Pd─C bond (near-range), reinforcing d-σ hybridization with *CH3. This strengthens Pd─C bonding and enhances methyl carbon nucleophilicity, thereby facilitating C─C coupling. This synergistic long- and near-range electronic modulation of CO on operando-formed multifunctional Pd1-*OH promotes both C─H activation and C─C coupling toward highly efficient PCMTA.",
+   "title": "Vacuum‐Induced Dynamic Vacancy Engineering: Constructing High‐Density OV‐N Lewis Acid–Base Pairs to Accelerate Alkaline Hydrogen Evolution Kinetics",
+   "link": "https://doi.org/10.1002/anie.7353070",
+   "doi": "10.1002/anie.7353070",
+   "date": "2026-12-01T01:53:33+00:00",
+   "abstract": "Angewandte Chemie International Edition, EarlyView.",
    "source": "rss",
-   "reactions": [],
-   "materials": [
-    "single-atom"
+   "reactions": [
+    "HER/HOR"
    ],
+   "materials": [],
    "starred": false,
    "date_unknown": false
   },
   {
    "journal": "Angewandte Chemie Int. Ed.",
-   "title": "Tuning Frontier Orbital Energy Levels of Ru Single‐Atom Catalysts for Alkali‐Free HMF Oxidation",
-   "link": "https://doi.org/10.1002/anie.8775190",
-   "doi": "10.1002/anie.8775190",
-   "date": "2026-11-29T03:35:18+00:00",
-   "abstract": "The efficient conversion of biomass-derived 5-hydroxymethylfurfural (HMF) to 2,5-furandicarboxylic acid (FDCA) is desirable for bio-based polymer production. However, many reported single-atom catalysts (SACs) exhibit insufficient activity for HMF oxidation under alkali-free conditions. Their discrete molecular orbitals also limit the applicability of conventional d-band theory for predicting and tuning catalytic activity. Frontier orbital is directly related to catalytic activity, but its regulation has relied mainly on morphology-dependent confinement effects, offering limited tunability. Herein, guided by frontier orbital theory, heteroatom modification enables direct atomic-scale tuning of frontier orbital energy levels of SACs. Notably, sulfur modification upshifts the lowest unoccupied molecular orbital (LUMO) of Ru SAC from -5.96 to -5.68 eV, narrowing the energy gap from 1.21 to 0.93 eV. The resulting Ru-S-NC achieves a 96.2% FDCA yield and a formation rate of 317.8 mmolFDCA·gRu -1·h-1. XAFS and HAADF-STEM confirm atomically dispersed Ru with Ru-S1N3 coordination. Spectroscopic and DFT studies reveal that sulfur-induced local charge redistribution tunes the frontier orbital energy level and reconstructs the electronic structure of the Ru site, enhancing HMF activation and lowering reaction barriers. This work provides a rational basis for the direct atomic-scale tuning of frontier orbital energy levels of catalysts for diverse transformations.",
+   "title": "Ligand‐Engineered MOF Heterojunctions Redirect Photoelectrocatalytic CO2/NO3− Co‐Reduction Toward Selective Urea Synthesis",
+   "link": "https://doi.org/10.1002/anie.3894100",
+   "doi": "10.1002/anie.3894100",
+   "date": "2026-12-01T01:51:53+00:00",
+   "abstract": "Angewandte Chemie International Edition, EarlyView.",
    "source": "rss",
-   "reactions": [],
-   "materials": [
-    "single-atom"
-   ],
-   "starred": false,
-   "date_unknown": false
-  },
-  {
-   "journal": "Applied Catalysis B: Environ. Energy",
-   "title": "Phosphate-Regulated Ni Coordination and Interfacial Water in NiMoO4 for Efficient Overall Water Splitting under Alkaline Simulated Seawater Conditions",
-   "link": "https://doi.org/10.1016/j.apcatb.2026.127864",
-   "doi": "10.1016/j.apcatb.2026.127864",
-   "date": "2026-11-30T18:02:59Z",
-   "abstract": "",
-   "source": "crossref",
    "reactions": [
-    "HER/HOR"
+    "Urea/C-N"
    ],
    "materials": [],
    "starred": false,
    "date_unknown": false
   },
   {
-   "journal": "JACS",
-   "title": "Steering the Dynamic Structure of Triple-Atom Catalysts for an Efficient CO2 Reduction Reaction in Strongly Acidic Media",
-   "link": "https://doi.org/10.1021/jacs.6c19372",
-   "doi": "10.1021/jacs.6c19372",
-   "date": "2026-11-30T19:02:39Z",
-   "abstract": "Abstract The electrochemical CO2 reduction reaction (CO2RR) under alkali-ion-free acidic media remains challenging. Extensive studies have focused on modifying catalyst compositions to optimize their electronic structures for moderate intermediate adsorption energies, thereby improving product selectivity. However, predictably programming the dynamic active structure of catalysts under reaction conditions remains unexplored. In this study, we have designed a model triple-atom catalyst (Fe2Ni-NC) to reveal the CO-driven dynamic reconstruction toward a new active structure for an efficient CO2 reduction reaction (CO2RR) to CO under acidic conditions. In situ X-ray absorption fine structure and in situ Fourier-transformed infrared spectroscopy results confirmed the restructuring process for Fe2Ni-NC, where the Fe site and Ni site in the initial Fe2Ni–O configuration approached closer to form the Fe2Ni structure with metal–metal bonding upon adsorption of the *CO intermediate. The in situ formed Fe2Ni site with optimized d-band occupancy enabled balanced adsorption strengths for CO2-based intermediates and thus a decreased rate-determining step energy barrier to yield CO, while avoiding the competitive hydrogen evolution reaction. In a flow-cell test, the Fe2Ni-NC catalyst exhibited a high FE of 98.8% toward CO production in a strongly acidic, low-K+ concentration electrolyte (0.01 M K2SO4, pH = 1).",
-   "source": "crossref",
-   "reactions": [
-    "HER/HOR"
-   ],
-   "materials": [],
-   "starred": false,
-   "date_unknown": false
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Author Correction: Strong metal-support interaction of Ru-NPs/WCx boosts alkaline hydrogen evolution and oxidation for alkaline fuel cells and electrolyzers",
-   "link": "https://doi.org/10.1038/s41467-026-80454-3",
-   "doi": "10.1038/s41467-026-80454-3",
-   "date": "2026-11-30T11:00:16Z",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "title": "Frontispiece: Rerouting Oxygen Evolution Through Interfacial Carbonate Chemistry in Near‐Neutral Seawater Electrolysis",
+   "link": "https://doi.org/10.1002/anie.2026-m2710045000",
+   "doi": "10.1002/anie.2026-m2710045000",
+   "date": "2026-12-01T11:57:46Z",
    "abstract": "",
    "source": "crossref",
    "reactions": [
@@ -220,13 +265,135 @@
    "date_unknown": false
   },
   {
-   "journal": "Nature Communications",
-   "title": "Author Correction: Visualization of oxophilic regulation for alkaline hydrogen evolution on Ni-based electrocatalyst via multimodal operando approaches",
-   "link": "https://doi.org/10.1038/s41467-026-80151-1",
-   "doi": "10.1038/s41467-026-80151-1",
-   "date": "2026-11-30T10:54:22Z",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "title": "Interfacial Tafel Recombination Enables Chemical‐Electrochemical Coupling for Bipolar Hydrogen Production",
+   "link": "https://doi.org/10.1002/anie.5026887",
+   "doi": "10.1002/anie.5026887",
+   "date": "2026-11-30T08:51:59+00:00",
+   "abstract": "Valorizing electroless nickel plating (ENP) wastewater for hydrogen production is hindered by high-potential oxidation of hypophosphite-derived H* intermediates (>1.0 V vs. RHE) and catalyst deactivation caused by residual nickel ions and organic complexants. Here, we develop a low-potential, hypophosphite-assisted bipolar hydrogen production system, featuring a rationally designed P-Co(OH)2@Co electrocatalyst that undergoes in-situ reconstruction to yield an electron-rich metallic core encased by an amorphous shell. This robust core-shell architecture serves as a dynamic antioxidant barrier to maintain catalytically active metallic Co sites under wastewater-relevant conditions, while uniquely steering the anodic P─H bond cleavage intermediates (H*) away from Volmer oxidation toward spontaneous H2 release via Tafel recombination. Concurrently, hypophosphite chemical dehydrogenation is coupled with cathodic water reduction, enabling an exceptional dual-pathway hydrogen evolution. This chemical-electrochemical coupling strategy enables simultaneous hydrogen production at both electrodes, delivering a hydrogen production rate of up to 1.8 L h-1 cm-2 and stable operation for over 1000 h. When operated with authentic ENP wastewater after alkaline pretreatment, the system achieves near-complete hypophosphite conversion while substantially reducing the external electrical energy demand relative to conventional water electrolysis. This work establishes a mechanistically guided strategy for integrating industrial hypophosphite wastewater remediation with hydrogen production and chemical-energy recovery.",
+   "source": "rss",
+   "reactions": [
+    "HER/HOR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Applied Catalysis B: Environ. Energy",
+   "title": "Co@NiV-Promoted Thermoelectric Cascade for Hemicellulose Valorization and Hydrogen Evolution",
+   "link": "https://doi.org/10.1016/j.apcatb.2026.127867",
+   "doi": "10.1016/j.apcatb.2026.127867",
+   "date": "2026-12-01T03:39:25Z",
    "abstract": "",
    "source": "crossref",
+   "reactions": [
+    "HER/HOR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Applied Catalysis B: Environ. Energy",
+   "title": "Support-associated oxygen participation in acidic oxygen evolution on MXene-supported iridium nanoclusters",
+   "link": "https://doi.org/10.1016/j.apcatb.2026.127861",
+   "doi": "10.1016/j.apcatb.2026.127861",
+   "date": "2026-12-01T17:06:08Z",
+   "abstract": "",
+   "source": "crossref",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Chem. Commun.",
+   "title": "Decoupling Water electrolysis with Prussian-blue Redox Mediator Enabled by Super-stable Pseudocapacitive Electrode",
+   "link": "https://doi.org/10.1039/d6cc07417k",
+   "doi": "10.1039/d6cc07417k",
+   "date": "2026-12-01T08:02:56Z",
+   "abstract": "A membrane-free decoupled water electrolyzer employing porous KNiFe Prussian blue analogue as a solid-state redox mediator enables temporal separation of HER and OER. It achieves 99.4% hydrogen Faradaic efficiency, reduced...",
+   "source": "crossref",
+   "reactions": [
+    "HER/HOR",
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Chem. Commun.",
+   "title": "An amorphous porous medium-entropy MoCoVNiOx catalyst for robust glycerol electro-valorization to produce formate",
+   "link": "https://doi.org/10.1039/d6cc06309h",
+   "doi": "10.1039/d6cc06309h",
+   "date": "2026-12-01T07:22:56Z",
+   "abstract": "A medium-entropy MoCoVNiOx catalyst with amorphous feature and high porosity was fabricated, which displays robust glycerol electro-valorization performance for formate production with 96% Faradaic efficiency and excellent stability.",
+   "source": "crossref",
+   "reactions": [],
+   "materials": [
+    "high-entropy"
+   ],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "JACS",
+   "title": "Auxiliary Supply of *O Intermediates Enables Dynamic Lattice Oxygen Regeneration for Durable Oxygen Evolution",
+   "link": "https://doi.org/10.1021/jacs.6c22472",
+   "doi": "10.1021/jacs.6c22472",
+   "date": "2026-12-01T13:01:37Z",
+   "abstract": "Abstract Lattice oxygen participation can accelerate O–O bond formation during the oxygen evolution reaction (OER), but insufficient replenishment of the released oxygen can lead to vacancy accumulation and structural degradation. Here, we develop a dynamic lattice-oxygen regeneration strategy using a hierarchically structured NiMo/NiFe-layered double hydroxide (LDH) electrode. During initial catalyst reconstruction, partial Mo leaching facilitates oxygen vacancy formation and enhances lattice-oxygen participation in the NiFe-LDH catalytic layer. This leaching appears to occur primarily during the initial reconstruction stage, while the remaining NiMo-derived structure serves as a reservoir for oxygen-containing intermediates. During subsequent OER, adsorbed *O species are proposed to contribute to rapid oxygen-vacancy replenishment in the NiFe-LDH catalytic layer, sustaining lattice oxygen turnover while limiting structural degradation. The optimized electrode requires an overpotential of 187.1 mV to deliver 10 mA·cm–2 and operates stably at 2 A·cm–2 for more than 3400 h. This work establishes an auxiliary *O-supply strategy to sustain lattice-oxygen activity and achieve durable OER electrocatalysis.",
+   "source": "crossref",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Nano Letters",
+   "title": "Raman-Detected Quantum Dot Microscopy for Nanoscale Electrostatic Potential Imaging",
+   "link": "https://doi.org/10.1021/acs.nanolett.6c04591",
+   "doi": "10.1021/acs.nanolett.6c04591",
+   "date": "2026-12-01T07:02:02Z",
+   "abstract": "Abstract Quantification of electrostatic potentials at the nanoscale is crucial for understanding the material properties across multiple length scales. Currently, one of the most successful approaches relies on the charging response of a molecular quantum dot (QD) suspended on the tip of a scanning probe microscope and measured using dynamic force spectroscopy. Here, we explore the optical detection of charging, aiming to increase the measurement speed and reduce its complexity. We show that the tip-enhanced Raman scattering intensity strongly correlates with the QD charge state and use it to quantitatively map the electrostatic potential of a single atom. We address the underlying photophysical principle of this new method by measuring the Raman spectra as a function of the excitation wavelength and the molecular QD charge. We reveal that the observed Raman intensity variations are primarily driven by transitions between the resonant and off-resonant Raman scattering regimes of the molecule.",
+   "source": "crossref",
+   "reactions": [],
+   "materials": [
+    "single-atom"
+   ],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Nature Communications",
+   "title": "Active surface phases of Ni-based water splitting electrodes and their kinetic behavior during OER",
+   "link": "https://doi.org/10.1038/s41467-026-79619-x",
+   "doi": "10.1038/s41467-026-79619-x",
+   "date": "2026-12-01T13:35:01Z",
+   "abstract": "Abstract Electrochemical water splitting is an essential reaction for paving the road towards a sustainable H 2 -based energy transition. However, its efficiency is challenged by undesired kinetic processes taking place during the oxygen evolution reaction at the anode. In alkaline electrolytes, metal (oxy-)hydroxides of elements such as Ni were found to display increased catalytic activity. However, their structure and transformations under reaction conditions are still not fully understood. Here we show that operando High Energy Surface X-Ray Diffraction can resolve the stacked (oxy-)hydroxide layers that form on epitaxial NiO thin films electrochemically grown on Ni(111) and Ni(001) single crystals in the transition and during the oxygen evolution. Using time-resolved measurements we follow their potential-dependent structural changes, including variations in the interlayer distance, and gain insight into the role and stability of the different phases. Furthermore, we unveil that the mosaicity observed within equidistantly stacked and well-structured NiOOH-like turbostratic layers is beneficial for the catalytic activity.",
+   "source": "crossref",
+   "reactions": [
+    "HER/HOR",
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false
+  },
+  {
+   "journal": "Small",
+   "title": "Suppressing Grotthuss Proton Transport through Hydrogen‐Bond Network Reconstruction and a ZnF2‐Contained Interphase for Stable Aqueous Zinc Anodes",
+   "link": "https://doi.org/10.1002/smll.76943",
+   "doi": "10.1002/smll.76943",
+   "date": "2026-11-30T05:24:30+00:00",
+   "abstract": "Aqueous zinc-ion batteries (AZIBs) hold promise for safe and cost-effective energy storage, yet water-induced hydrogen evolution reactions (HER) and parasitic reactions hinder their practical application. Herein, N-methyl trifluoroacetamide (NMTFA) is introduced to regulate the electrolyte and the Zn/electrolyte interface simultaneously. The NMTFA molecule contains both N─H bonds and carbonyl groups, enabling it to function as both a donor and an acceptor for a dual-site hydrogen-bonding (H-bonding) network. This restructured H-bonding network in water breaks its original proton transfer path, which enables it to decrease the proton transfer rate and effectively suppress HER. Furthermore, owing to its low lowest unoccupied molecular orbital (LUMO) energy level, NMTFA undergoes preferential reduction on the Zn anode, resulting in the in situ formation of a hybrid solid electrolyte layer (SEI) composed of ZnF2. This interface is capable of effectively suppressing side reactions and interfacial corrosion. Based on this dual-function regulation, Zn//Zn symmetric cells operate stably for over 4400 h at 3 mA cm-2 and 1 mAh cm-2; When paired with an I2 cathode, the Zn//I2 full cell maintained stable cycling for 6000 cycles at 2 A g-1, with a capacity retention rate of 91.5%.",
+   "source": "rss",
    "reactions": [
     "HER/HOR"
    ],
@@ -240,7 +407,7 @@
   "Small: RSS 200, 580건",
   "Angewandte Chemie Int. Ed.: RSS 200, 166건",
   "Advanced Materials: RSS 200, 549건",
-  "Advanced Functional Materials: RSS 200, 699건",
+  "Advanced Functional Materials: RSS 200, 779건",
   "Advanced Science: RSS 200, 600건",
   "Chemical Science: RSS 실패",
   "Chem. Soc. Rev.: RSS 실패",
@@ -263,41 +430,41 @@
   "ACS Energy Letters: RSS 403, 0건",
   "ACS Nano: RSS 403, 0건",
   "Nano Letters: RSS 403, 0건",
-  "Joule: RSS 200, 71건",
+  "Joule: RSS 200, 73건",
   "Chem: RSS 200, 73건",
   "Chem Catalysis: RSS 200, 23건",
   "Applied Catalysis B: Environ. Energy: RSS 200, 100건",
-  "Advanced Energy Materials: Crossref 200, 4건",
-  "Small: Crossref 200, 44건",
-  "Angewandte Chemie Int. Ed.: Crossref 200, 40건",
-  "Advanced Materials: Crossref 200, 32건",
-  "Advanced Functional Materials: Crossref 200, 87건",
-  "Advanced Science: Crossref 200, 33건",
-  "Chemical Science: Crossref 200, 6건",
-  "Chem. Soc. Rev.: Crossref 200, 6건",
-  "Energy Environ. Sci.: Crossref 200, 0건",
-  "Chem. Commun.: Crossref 200, 9건",
+  "Advanced Energy Materials: Crossref 200, 13건",
+  "Small: Crossref 200, 54건",
+  "Angewandte Chemie Int. Ed.: Crossref 200, 65건",
+  "Advanced Materials: Crossref 200, 45건",
+  "Advanced Functional Materials: Crossref 200, 69건",
+  "Advanced Science: Crossref 200, 55건",
+  "Chemical Science: Crossref 200, 14건",
+  "Chem. Soc. Rev.: Crossref 200, 8건",
+  "Energy Environ. Sci.: Crossref 200, 7건",
+  "Chem. Commun.: Crossref 200, 25건",
   "EES Catalysis: Crossref 200, 0건",
   "Science: Crossref 200, 0건",
   "Science Advances: Crossref 200, 0건",
-  "Nature: Crossref 200, 11건",
-  "Nature Communications: Crossref 200, 68건",
-  "Nature Materials: Crossref 200, 0건",
+  "Nature: Crossref 200, 24건",
+  "Nature Communications: Crossref 200, 81건",
+  "Nature Materials: Crossref 200, 3건",
   "Nature Nanotechnology: Crossref 200, 3건",
   "Nature Catalysis: Crossref 200, 1건",
   "Nature Energy: Crossref 200, 1건",
   "Nature Chemistry: Crossref 200, 2건",
   "Nature Synthesis: Crossref 200, 0건",
   "Nature Sustainability: Crossref 200, 0건",
-  "JACS: Crossref 200, 23건",
-  "ACS Catalysis: Crossref 200, 11건",
-  "ACS Energy Letters: Crossref 200, 2건",
-  "ACS Nano: Crossref 200, 18건",
-  "Nano Letters: Crossref 200, 4건",
-  "Joule: Crossref 200, 1건",
+  "JACS: Crossref 200, 30건",
+  "ACS Catalysis: Crossref 200, 12건",
+  "ACS Energy Letters: Crossref 200, 5건",
+  "ACS Nano: Crossref 200, 22건",
+  "Nano Letters: Crossref 200, 7건",
+  "Joule: Crossref 200, 3건",
   "Chem: Crossref 200, 0건",
   "Chem Catalysis: Crossref 200, 1건",
-  "Applied Catalysis B: Environ. Energy: Crossref 200, 12건",
-  "OpenAlex 초록 선조회: 보류 287건 → 초록 확보 46건 → 후보 편입 6건"
+  "Applied Catalysis B: Environ. Energy: Crossref 200, 16건",
+  "OpenAlex 초록 선조회: 보류 506건 → 초록 확보 221건 → 후보 편입 5건"
  ]
 }
