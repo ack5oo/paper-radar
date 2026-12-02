@@ -10,13 +10,17 @@
    "NH3 (electro-?)?(oxidation|cracking)",
    "(electro-?)?oxidation of (ammonia|NH3)",
    "ammonia fuel cell",
-   "direct ammonia"
+   "direct ammonia",
+   "NH3 electro-?oxidation",
+   "ammonia-?fed"
   ],
   "MOR": [
    "methanol oxidation",
    "methanol electro-?oxidation",
    "\\bMOR\\b",
-   "direct methanol"
+   "direct methanol",
+   "methanol electro-?reforming",
+   "methanol-?assisted (water )?electrolysis"
   ],
   "HER/HOR": [
    "hydrogen evolution",
@@ -24,7 +28,13 @@
    "\\bHER\\b",
    "\\bHOR\\b",
    "water splitting",
-   "water electrolysis"
+   "water electrolysis",
+   "\\bH2 (evolution|oxidation|production)",
+   "hydrogen production",
+   "hydrogen electrocatalys",
+   "\\bAEMWE?\\b",
+   "\\bPEMWE?\\b",
+   "electrolyz(er|ers)\\b"
   ],
   "ORR/OER": [
    "oxygen reduction",
@@ -33,7 +43,13 @@
    "\\bOER\\b",
    "fuel cell",
    "zinc-air",
-   "zn-air"
+   "zn-air",
+   "oxygen electrocatalys",
+   "bifunctional oxygen",
+   "\\bO2 (reduction|evolution)",
+   "\\bH2O2 (electro-?)?(synthesis|production|generation)",
+   "metal-air",
+   "lattice oxygen"
   ],
   "NO3RR/NO2RR/NRR": [
    "nitrate",
@@ -43,12 +59,27 @@
    "\\bNRR\\b",
    "nitrogen reduction",
    "nitrogen electroreduction",
-   "ammonia (electro)?synthesis"
+   "ammonia (electro)?synthesis",
+   "\\bNH3 (electro-?)?(synthesis|production)",
+   "ammonia (electro-?)?(synthesis|production)",
+   "ammonia electrosynthesis",
+   "\\bNORR\\b",
+   "nitric oxide (electro-?)?reduction",
+   "\\bNOx\\b",
+   "\\bN2 (electro-?)?reduction",
+   "nitrogen fixation",
+   "metal-nitrate batter",
+   "oxime"
   ],
   "Urea/C-N": [
    "urea",
    "C[–-]N coupling",
-   "C[–-]N bond"
+   "C[–-]N bond",
+   "C-N coupling",
+   "C-N bond",
+   "\\bUOR\\b",
+   "amine electrosynthesis",
+   "electrochemical (C-N|amination)"
   ]
  },
  "materials": {
@@ -59,7 +90,14 @@
    "atomically dispersed",
    "isolated atom",
    "M[–-]N[–-]C",
-   "Fe[–-]N[–-]C"
+   "Fe[–-]N[–-]C",
+   "single[- ]atoms?",
+   "atomic(ally)?[- ](isolated|dispersed)",
+   "isolated (metal )?atoms?",
+   "single[- ]metal[- ]sites?",
+   "\\b(Fe|Co|Ni|Cu|Mn|Zn|Ru|Rh|Pd|Ir|Pt|Mo|W|Cr|V|Sn|Bi|In)-?N[2-6]\\b",
+   "single[- ]atom[- ]alloy",
+   "\\bSAAs?\\b"
   ],
   "dual-atom": [
    "dual[- ]atom",
@@ -69,20 +107,34 @@
    "dual[- ]single[- ]atom",
    "binuclear site",
    "geminal atom",
-   "dual[- ]metal[- ]atom"
+   "dual[- ]metal[- ]atom",
+   "heteronuclear",
+   "homonuclear",
+   "dinuclear",
+   "dual[- ]single[- ]atoms?",
+   "atom[- ]pair",
+   "dual[- ]metal[- ]sites?",
+   "\\bDASCs?\\b",
+   "triple[- ]atom"
   ],
   "intermetallic": [
    "intermetallic",
    "ordered alloy",
    "atomically ordered",
    "L1[_ ]?0",
-   "structurally ordered"
+   "structurally ordered",
+   "\\bL1[_ ]?2\\b",
+   "ordered (PtCo|PtFe|PtNi|PtCu|PtZn|Pt3|PdCu|PdFe)",
+   "\\bPt3(Co|Fe|Ni|Ti|V|Mn|Zn|Ga|Sn|In)\\b",
+   "\\b(PtCo|PtFe|PtZn|PtGa|PtSn|PtBi|PtPb)\\b.{0,40}ordered"
   ],
   "high-entropy": [
    "high[- ]entropy",
    "\\bHEAs?\\b",
    "multi-?principal",
-   "medium[- ]entropy"
+   "medium[- ]entropy",
+   "high[- ]entropy alloys?",
+   "\\bHEA NPs?\\b"
   ]
  },
  "starred": [
@@ -94,6 +146,10 @@
   "intermetallic.{0,40}\\bPt",
   "ammonia (electro-?)?cracking",
   "NH3 (electro-?)?(oxidation|cracking)",
-  "(electro-?)?oxidation of (ammonia|NH3)"
+  "(electro-?)?oxidation of (ammonia|NH3)",
+  "\\bNO3RR\\b",
+  "\\bNO2RR\\b",
+  "\\bNH3 electro-?oxidation",
+  "Pt3(Co|Fe|Ni|Ti|V|Mn|Zn|Ga|Sn|In)\\b.{0,60}(ordered|intermetallic)"
  ]
 }
