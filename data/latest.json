@@ -1,203 +1,91 @@
 {
- "run_date_kst": "2026-12-23",
- "since": "2026-12-20",
- "count": 26,
+ "run_date_kst": "2026-12-24",
+ "since": "2026-12-21",
+ "count": 28,
  "papers": [
   {
-   "journal": "JACS",
-   "title": "Machine-Learning-Guided Discovery of Topological Electrocatalysts via Complementary Geometric and Electronic Descriptors",
-   "link": "https://doi.org/10.1021/jacs.6c14801",
-   "doi": "10.1021/jacs.6c14801",
-   "date": "2026-12-22T18:01:51Z",
-   "abstract": "Abstract Identifying active sites and understanding their intrinsic activity are central challenges in electrocatalysis. Topological catalysis links catalytic behavior to surface electronic states, but their thermodynamic contribution to activity remains unclear. Here, we combine high-throughput first-principles calculations with machine learning to establish a unified descriptor framework for hydrogen evolution reaction (HER) catalysis in topological materials. Starting from 8889 topological materials from the topological materials database, we identify 45 highly efficient HER catalysts with a magnitude of hydrogen adsorption Gibbs free energy (ΔGH*) less than 0.1 eV, including 11 noble-metal-free materials. Based on this data set, machine learning reveals a strong and significant single-exponential saturation correlation between surface energy and HER activity, outperforming conventional electronic descriptors alone across diverse systems. Another important finding is that the combination of the d-band with the topological energy window exhibits a quasi-linear relationship with ΔGH*. According to the results in this work, catalytic activity in topological materials can be understood through two complementary channels, a geometric-thermodynamic contribution captured by surface energy and an electronic contribution described by the d-band center and topological energy window. Experimental studies on PtMo-based intermetallics further support this framework, which provides a general strategy for understanding and designing efficient catalysts in complex material spaces.",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "title": "Lignin-Polyaniline Anchored CuCo Single Atoms Enable Sustained Proton Transfer for Efficient Nitrate Electroreduction to Ammonia",
+   "link": "https://doi.org/10.1002/anie.1406701",
+   "doi": "10.1002/anie.1406701",
+   "date": "2026-12-23T17:47:59Z",
+   "abstract": "ABSTRACT Electrochemical nitrate reduction reaction (NO 3 RR) for ammonia (NH 3 ) synthesis offers a sustainable ambient route but suffers from a complex proton-coupled electron transfer (PCET) process with severe hydrogen evolution reaction (HER) competition. Conventional Cu catalysts favor NO 3 - adsorption and suppress HER, yet are limited by the insufficient proton transfer especially under alkaline conditions. Herein, we report an anti-deprotonation microenvironment regulation strategy to boost proton transfer for efficient NO 3 RR by constructing Cu and Co single-atom sites on a sulfonated lignin-functionalized polyaniline (SL-PANI) support (CuCo/SL-PANI). By incorporating SL, SL-PANI maintains a protonated structure in 1 M KOH, ensuring efficient proton hopping between single-atom sites. Additionally, SL optimizes the coordination environment of single-atom sites, thereby lowering the energy barrier for the key *NO to *NOH protonation step. Meanwhile, SL acts synergistically with the Co-N 2 O 2 site to provide sufficient protons for the hydrogenation process. Consequently, the CuCo/SL-PANI achieves a maximum NH 3 yield rate of 89.33 mg h -1 cm -2 under industry-relevant current densities and operated stably for 100 h in flow cells, outperforming most state-of-the-art catalysts. This work establishes an ideal solution for proton transfer enhancement of complex PCET electrocatalytic processes and emphasizes the significant potential of biomass like lignin in the regulation of catalyst performance.",
    "source": "crossref",
    "reactions": [
-    "HER/HOR"
-   ],
-   "materials": [
-    "intermetallic"
-   ],
-   "starred": true,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "ACS Catalysis",
-   "title": "Light-Driven Regulation of Cocktail-Active Sites in CuO/WO3 Heterojunction toward Enhanced Nitrate to Ammonia Conversion",
-   "link": "https://doi.org/10.1021/acscatal.6c05297",
-   "doi": "10.1021/acscatal.6c05297",
-   "date": "2026-12-22T15:56:00Z",
-   "abstract": "Abstract The photoelectrocatalytic nitrate reduction reaction (PEC-NTRR) offers a promising approach to address key challenges in electrocatalytic reduction, such as high overpotential and low ammonia yield. Though copper compounds are known to be active catalysts for NTRR, a mechanistic view of their activity in relation to their local structural transformation under PEC conditions has not been studied. We present a high-performance CuO/WO3 heterojunction photocathode achieving nitrate-to-ammonia conversion with 2.5 times higher yield under illumination and show that light drives the action of WO3 in the structural modification of CuO that favors ammonia formation. The CuO/WO3 photocathode exhibited an NH4+ yield of 3800 μg h-1 mgCu-1 at -1.4 V vs Ag/AgCl in a low nitrate concentration (10 mM). Upon increasing the nitrate concentration to 50 mM, the NH4+ yield further increased to 3995.3 μg h-1 mgCu-1, accompanied by a Faradaic efficiency of 74% under visible-light irradiation (λ &gt; 420 nm). The generated ammonia was collected as NH4Cl product with a yield of 2.5 mg h-1 mgCu-1 nearly twice that obtained under dark conditions. Through detailed electrochemical, in situ spectroscopic, and theoretical studies, we show that WO3 plays a crucial role in tuning the Cu oxidation state under light and may facilitate the availability of protons to adsorbed NO3-. In situ X-ray absorption spectroscopy (XAS) under PEC conditions reveals that under illumination, photoexcited electrons migrate from WO3 to CuO, accelerating the generation of cocktail active sites (CuO/Cu2O/Cu). In situ EXAFS analysis demonstrates that significant photoinduced local structural modulation occurred on the catalyst surface compared to dark conditions, and theoretical calculations indicate that the in situ formation of cocktail active sites facilitates the adsorption and subsequent deoxygenation and hydrogenation of NO3- and its intermediates, thereby promoting ammonia generation through a more thermodynamically favorable pathway.",
-   "source": "crossref",
-   "reactions": [
+    "HER/HOR",
     "NO3RR/NO2RR/NRR"
-   ],
-   "materials": [],
-   "starred": true,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "ACS Catalysis",
-   "title": "MgO-Based Dual Functional Materials for Integrated CO2 Capture and Highly Selective Conversion to Ethanol",
-   "link": "https://doi.org/10.1021/acscatal.6c07245",
-   "doi": "10.1021/acscatal.6c07245",
-   "date": "2026-12-22T15:55:26Z",
-   "abstract": "Abstract Integrated CO2 capture and utilization (ICCU) offers a promising route for carbon mitigation, yet current systems predominantly yield low-value C1 products. Herein, we constructed alkali metal nitrate-modified MgO-based dual functional materials (DFMs) that enable highly selective conversion of captured CO2 to ethanol. The MgO-based adsorbent and solid-solution catalyst serve as the CO2 capture and hydrogenation components, respectively while alkali metal nitrates modulate the interfacial reaction environment. The optimized DFMs achieved a CO2 conversion of 33.3% and an ethanol selectivity of 90.9%. In situ DRIFTS and DFT calculations reveal that alkali metal nitrates not only enhance CO2 capture by reducing the CO2 adsorption energy but also promote ethanol formation by stabilizing CHx* and HCOO* intermediates and decreasing the energy barrier for C-C coupling toward the key CH3COO* intermediate. This work establishes an ICCU pathway from CO2 to ethanol, expanding the product scope from C1 to C2 chemicals.",
-   "source": "crossref",
-   "reactions": [
-    "NO3RR/NO2RR/NRR"
-   ],
-   "materials": [],
-   "starred": true,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "Applied Catalysis B: Environ. Energy",
-   "title": "Interfacial Electron-Pump Engineering Stabilizes Oxygen Vacancies for Durable Neutral Nitrate Electroreduction and Sulfur Pollutant Upgrading",
-   "link": "https://doi.org/10.1016/j.apcatb.2026.127962",
-   "doi": "10.1016/j.apcatb.2026.127962",
-   "date": "2026-12-22T17:46:52Z",
-   "abstract": "",
-   "source": "crossref",
-   "reactions": [
-    "NO3RR/NO2RR/NRR"
-   ],
-   "materials": [],
-   "starred": true,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "JACS",
-   "title": "Rational Design of a Photosensitizer-Based Poly(disulfide)- l -Arginine System for Site-Specific NO Activation and In Situ ONOO- Generation in Cancer Therapy",
-   "link": "https://doi.org/10.1021/jacs.6c21346",
-   "doi": "10.1021/jacs.6c21346",
-   "date": "2026-12-22T08:02:07Z",
-   "abstract": "Abstract Nitric oxide (NO) is a potent therapeutic gas molecule, but its clinical utility is hindered by challenges in achieving controlled, site-specific, and abundant NO generation. Herein, we report a tumor microenvironment (TME)-responsive poly(disulfide)-based poly-l-arginine (PLA) nanoplatform (PS-CPG) for in situ NO generation and peroxynitrite (ONOO-)-amplified cancer therapy. This system integrates a photosensitizer (PS) into the polymeric architecture to enable activatable photodynamic therapy. Upon encountering elevated glutathione (GSH) in the TME, PS-CPG undergoes rapid disassembly, restoring PS fluorescence and activating its superoxide (•O2-) generation under light irradiation. Simultaneously, intracellular hydrogen peroxide (H2O2) facilitates l-arginine (l-Arg)-mediated NO production. The coupling reaction between NO and •O2- leads to the in situ formation of ONOO-, a highly cytotoxic reactive nitrogen species (RNS) with superior oxidative potential and DNA-damaging capability compared to either NO or •O2- alone. Moreover, liposomal coating (PS-CPG@Lipo) prolongs systemic circulation and enhances tumor accumulation. In vivo studies in primary, advanced, and orthotopic tumor models demonstrate that PS-CPG@Lipo markedly inhibits tumor growth and metastasis, prolongs survival, and exhibits favorable biosafety. This work presents a robust and translational strategy for spatiotemporally controlled NO-based therapy via endogenous biosynthesis and RNS amplification.",
-   "source": "crossref",
-   "reactions": [
-    "NO3RR/NO2RR/NRR"
-   ],
-   "materials": [],
-   "starred": true,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "ACS Catalysis",
-   "title": "Ru-γ-Al2O3 Single-Atom Catalyst for Selective N -Monoalkylation of Ammonia with Alcohols",
-   "link": "https://doi.org/10.1021/acscatal.6c06305",
-   "doi": "10.1021/acscatal.6c06305",
-   "date": "2026-12-22T05:01:43Z",
-   "abstract": "Abstract The N-alkylation of NH3 with alcohols (ROHs) represents a sustainable pathway to primary amines, yet kinetic competition from sequential alkylations leads to undesired over-alkylated by-products due to self-promoted nucleophilicity. Addressing this long-standing trade-off between conversion and selectivity requires catalysts that kinetically suppress polyalkylation without compromising activity. Herein, we report a γ-Al2O3 supported heterogeneous catalyst, wherein isolated Ru single atoms are incorporated onto the alumina surface through the doping strategy. This architecture delivers &gt;99% selectivity for primary amines and up to 99% yield across a diverse range of alcohol substrates. Density functional theory (DFT) mechanistic investigations reveal that our developed Ru-γ-Al2O3 preferentially activates the N-alkylation of benzyl alcohol and ammonia while kinetically suppressing sequential C-N bond formation, thereby reducing over-alkylated by-products (secondary amine) to undetectable levels under the optimized conditions. The atomically dispersed Ru single-atom catalyst exhibits high selectivity for the synthesis of primary amines. This work establishes the single-atom catalyst as a powerful strategy for redirecting reaction trajectories in multipath catalytic networks.",
-   "source": "crossref",
-   "reactions": [
-    "Urea/C-N"
    ],
    "materials": [
     "single-atom"
    ],
-   "starred": false,
+   "starred": true,
    "date_unknown": false,
    "electro_unverified": false
   },
   {
-   "journal": "Angewandte Chemie Int. Ed.",
-   "title": "Autonomous Scanning Electrochemical Cell Microscopy Enables Rapid Exploration of Large Compositionally Complex Material Spaces",
-   "link": "https://doi.org/10.1002/anie.6024376",
-   "doi": "10.1002/anie.6024376",
-   "date": "2026-12-21T12:28:02+00:00",
-   "abstract": "An autonomous robotic scanning electrochemical cell microscopy (SECCM) platform combines active learning with automated library exchange to navigate vast composition spaces of compositionally complex materials. Applied to Au-Ir-Rh, the platform predicts full voltammetric responses across 966 compositions, learning the composition-activity relationship after measuring only 15% of the libraries. ABSTRACT Alloying is a central strategy in electrocatalysis, enabling fine-tuning of the electronic structure. In particular, compositionally complex solid solutions (CCSSs), often called high-entropy alloys, are of high interest. However, the “combinatorial explosion” in the number of possible compositions poses a critical bottleneck for the discovery of CCSS electrocatalysts. We present an autonomous scanning electrochemical cell microscopy (SECCM) system for ultrahigh-throughput and large-scale CCSS activity screening. The platform rapidly establishes composition-activity relationships across multiple thin-film CCSS materials libraries via active learning and automated library exchange. Embedding analytical expressions of voltammetry in the algorithm enables the learning of whole voltammograms rather than a single selected metric. As a demonstration, we investigated hydrogen evolution reaction (HER) activities of Au-Ir-Rh, where Ir and Rh exhibit strong metal-hydrogen binding and Au exhibits weak binding as derived from the HER volcano plot. The activity trend was accurately predicted after measuring only 15% of all 966 measurement areas. Au30Ir20Rh50 and Au10Ir35Rh55 exhibit the highest activities with standard rate constants of ∼0.012 cm s-1, demonstrating positive synergistic contributions from elemental mixing. The proposed platform is broadly applicable to a wide range of electrocatalytic reactions, providing a general pathway for accelerating CCSS electrocatalyst discovery. An autonomous robotic scanning electrochemical cell microscopy (SECCM) platform combines active learning with automated library exchange to navigate vast composition spaces of compositionally complex materials. Applied to Au-Ir-Rh, the platform predicts full voltammetric responses across 966 compositions, learning the composition-activity relationship after measuring only 15% of the libraries. ABSTRACT Alloying is a central strategy in electrocatalysis, enabling fine-tuning of the electronic structure. In particular, compositionally complex solid solutions (CCSSs), often called high-entro",
-   "source": "rss",
+   "journal": "JACS",
+   "title": "Microenvironment and Electronic Structure Modulation in Covalent Organic Frameworks for Nitrate Electroreduction",
+   "link": "https://doi.org/10.1021/jacs.6c15814",
+   "doi": "10.1021/jacs.6c15814",
+   "date": "2026-12-23T16:32:53Z",
+   "abstract": "Abstract Covalent organic frameworks (COFs) are an emerging class of crystalline porous materials distinguished by their structural tunability, well-defined architectures, and controllable pore environments, making them attractive platforms for electrocatalysis. Their ability to engineer local microenvironments offers unique opportunities to regulate active species adsorption and interfacial electrochemical processes at the molecular level. In parallel, electrocatalytic nitrate-to-ammonia conversion has gained increasing attention as a sustainable alternative to conventional ammonia synthesis while addressing nitrate pollution. However, achieving high performance in metal-free systems remains challenging due to the competing hydrogen evolution reaction under strongly reductive conditions. Herein, we report a COF design strategy that integrates pore environment modulation with framework functionalization to steer nitrate reduction performance. Systematic framework engineering affords a highly efficient COF electrocatalyst, delivering an ammonia yield rate of ∼6.9 mg h-1 mgcat-1 and a maximum Faradaic efficiency of ∼83% through synergistic azine and tetrathiafulvalene-induced electronic polarization and optimized hydrophilicity. Mechanistic studies, supported by control experiments, isotope labeling, in situ and ex situ spectroscopic analyses, molecular dynamics simulation, and DFT calculations, indicate that the interplay between a tailored microenvironment and framework-level electronic modulation plays a decisive role in governing the reaction pathway. Moreover, this work highlights the potential of COFs as programmable platforms for complex electrocatalytic transformations and provides a general design principle for advancing metal-free systems toward efficient and selective nitrate reduction.",
+   "source": "crossref",
+   "reactions": [
+    "HER/HOR",
+    "NO3RR/NO2RR/NRR"
+   ],
+   "materials": [],
+   "starred": true,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Advanced Functional Materials",
+   "title": "Dynamically Coordinated Structure Reconstruction of Adjacent Pt Atoms Enabling High-Efficiency Bifunctional Hydrogen Catalysis and Low-Temperature Energy Storage",
+   "link": "https://doi.org/10.1002/adfm.80403",
+   "doi": "10.1002/adfm.80403",
+   "date": "2026-12-23T12:50:26Z",
+   "abstract": "ABSTRACT Atomically dispersed Pt catalysts maximize noble-metal utilization, yet their multifunctional catalytic activity is restricted by weak synergistic effects originating from long interatomic distances and rigid spatial structures. Herein, we report a nitrogen-doped carbon-supported adjacent Pt atomic catalyst (termed Pt/NC-IR) featuring dynamically coordinated structure reconstruction for efficient bifunctional hydrogen catalysis. HAADF-STEM and X-ray absorption analyses indicate that Pt/NC-IR contains highly dispersed, multi-atom Pt ensembles with substantial local Pt─Pt connectivity and relatively few Pt-support coordination contacts. Furthermore, operando X-ray absorption spectroscopy shows that this initially weakly bound Pt environment undergoes potential-dependent coordination reconstruction during the hydrogen evolution reaction (HER) and hydrogen oxidation reaction (HOR): the fitted average Pt─C coordination number increases from 1.1 at the open-circuit potential to approximately 2.7 under polarization. This structural modulation shifts the Pt d -band center from -3.592 to -3.257 eV and switches the electronic state of Pt sites from electron-deficient to electron-rich. Meanwhile, multiple hydrogen conversions are promoted via metal-metal synergy between neighboring Pt atoms in high-coordination Pt/NC-IR. This electronic and structural redistribution lowers the largest uphill free-energy change from 0.585 to 0.273 eV for HER and from 0.285 to 0.214 eV for HOR, which outperforms the counterpart graphitic N-doped carbon-supported Pt single-atom catalyst (Pt/NC-SL, 0.29 eV for HER and 0.296 eV for HOR). Consequently, Pt/NC-IR delivers an HER Pt mass activity of 3.11 A mgPt -1 (at an overpotential of 50 mV) and an HOR kinetic Pt mass activity of 3.54 A mgPt -1 , corresponding to 1.78- and 2.51-fold enhancements over Pt/NC-SL and 4.38 and 13.4-fold enhancements over Pt/C, respectively. Meanwhile, Pt/NC-IR sustains stable HER operation for over 600 h under acidic conditions due to its high-coordination reconstruction. When integrated into hydrogen gas proton batteries as the bifunctional anode, Pt/NC-IR enables the battery to reach a capacity of 100 mAh g - 1 at -40°C and retain 83% of its initial capacity after 1000 cycles at 10 A g -1 . These findings establish potential-gated coordination reconstruction of adjacent Pt ensembles as a viable strategy to integrate high Pt atom utilization with efficient and durable bidirectional hydrogen conversion",
+   "source": "crossref",
    "reactions": [
     "HER/HOR"
    ],
    "materials": [
-    "high-entropy"
+    "single-atom"
    ],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "Applied Catalysis B: Environ. Energy",
-   "title": "Vitalizing a robust Cr-rich surface of high-entropy alloy by acid etching for durable water splitting",
-   "link": "https://doi.org/10.1016/j.apcatb.2026.127941",
-   "doi": "10.1016/j.apcatb.2026.127941",
-   "date": "2026-12-22T00:27:15Z",
-   "abstract": "",
-   "source": "crossref",
-   "reactions": [
-    "HER/HOR"
-   ],
-   "materials": [
-    "high-entropy"
-   ],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "Small",
-   "title": "Stabilizing High-Energy Layered Sodium Cathodes Through Cooperative Control of Structural Compliance and Oxygen Delocalization",
-   "link": "https://doi.org/10.1002/smll.77120",
-   "doi": "10.1002/smll.77120",
-   "date": "2026-12-22T11:19:53Z",
-   "abstract": "ABSTRACT O3-type layered oxides achieve high capacities in sodium ion batteries (SIBs) through lattice oxygen redox at high voltage, but inevitable phase transitions, oxygen loss, and microcracking limit their electrochemical performance. Herein, we report a site-selective electronic regulation strategy that combines high entropy engineering in transition metal (TM) layers with sodium layer electronic regulation to stabilize TM-and lattice-oxygen-coupled redox. The designed high entropy O3 framework, Na 0.72 Ca 0.05 Li 0.11 Ni 0.22 Fe 0.11 Mn 0.45 Zn 0.11 O 2 (Ca-HEO) induces ordered redistribution of oxygen electron density and an intermediate electron localization function (ELF) region that balances reaction kinetics and structural robustness. In situ XRD and ex situ HRTEM reveals its reversible O3↔P3 transitions with reduced volume change ( ΔV ∼1.17%) and suppressed cracking. Density functional theory calculations confirm higher oxygen vacancy formation energy and a lower Na + migration barrier within the Ca-HEO electrode. Consequently, the designed cathode delivers 151.3 mAh g -1 at 20 mA g -1 and 80.5% capacity retention after 500 cycles at 500 mA g -1 , along with excellent rate performance and air stability. This electronic-structure-first approach advances durable and high-energy O3-type cathodes for practical SIBs.",
-   "source": "crossref",
-   "reactions": [
-    "ORR/OER"
-   ],
-   "materials": [
-    "high-entropy"
-   ],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "ACS Catalysis",
-   "title": "Reaction-Driven Atomic-Scale Ni-Mo2C Pairs Enhance CO2 Hydrogenation to CO through Spatially Decoupling Reaction Sites",
-   "link": "https://doi.org/10.1021/acscatal.6c08381",
-   "doi": "10.1021/acscatal.6c08381",
-   "date": "2026-12-22T17:06:36Z",
-   "abstract": "Abstract Constructing stable and efficient active sites under harsh conditions remains a central challenge for reverse water-gas shift (RWGS) catalysts. Herein, we report a reaction-driven Ni-Mo2C dual-site catalyst that enhances the RWGS reaction without reduction or carburization pretreatment while simultaneously achieving high activity, selectivity, and stability. The highly dispersed Ni-O-Mo framework within MoO3 promotes H2 adsorption and transport, facilitating lattice oxygen removal. Ni-driven deoxygenation and carburization of MoO3 subsequently yield stable atomic-scale Ni-Mo2C site pairs. Mo2C and Ni serve as preferential adsorption sites for CO2 and H2, respectively, spatially decoupling reactant activation and thereby suppressing competitive adsorption and CO2-induced oxidative deactivation. The weaker CO adsorption at Ni sites than at Mo2C sites allows CO generated at Mo sites to escape from systems as a product rather than being trapped at Ni sites and hydrogenated to methane. Consequently, the Ni-Mo2C pair achieves a CO formation rate of 18.1 mol g-1 h-1, surpassing Mo2C and Ni/SiO2 by factors of 43 and 25, respectively, with 100% CO selectivity. Understanding the properties of active sites and construting catalysts decouped with synergistic offer insights into high-performance catalyst design.",
-   "source": "crossref",
-   "reactions": [
-    "ORR/OER"
-   ],
-   "materials": [],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "ACS Catalysis",
-   "title": "Mechanoactivated Commodity and Scrap Aluminum Promotes Ni-Catalyzed C-N Coupling Reactions",
-   "link": "https://doi.org/10.1021/acscatal.6c03201",
-   "doi": "10.1021/acscatal.6c03201",
-   "date": "2026-12-22T04:01:42Z",
-   "abstract": "Abstract Historically, elemental aluminum is difficult to engage in chemical reactions due to its relatively inert oxide layer coating the metal. Herein, we report a simple protocol for the successful mechanochemical activation of aluminum foil to facilitate C-N cross couplings with nickel salts. In addition, we proved the feasibility of using aluminum scrap and composite materials, such as cans, drip pans, and drink boxes, directly without decoating or other pretreatments. Mechanistic studies did not provide any indications for the formation of organoaluminum compounds under these conditions. Therefore, we propose mechanochemical grinding to destroy the aluminum oxide layer, exposing pristine metal, which functions as reductant to enable the formation of low-oxidation-state Ni as an active catalyst. Apart from the direct utility of our protocol for chemical reactions, it opens the door to aluminum scrap secondary utilization pathways, omitting previously deemed necessary steps and thereby contributing to greener chemical production.",
-   "source": "crossref",
-   "reactions": [
-    "Urea/C-N"
-   ],
-   "materials": [],
    "starred": false,
    "date_unknown": false,
    "electro_unverified": false
   },
   {
    "journal": "Advanced Functional Materials",
-   "title": "Capturing Copper at the Atomic Limit: Fast Laser-Induced Graphene Single-Atom Catalysts for CO2 Conversion to Value-Added Products",
-   "link": "https://doi.org/10.1002/adfm.79941",
-   "doi": "10.1002/adfm.79941",
-   "date": "2026-12-22T08:22:13+00:00",
-   "abstract": "Atomically dispersed Cu sites are formed within laser-induced graphene through rapid laser processing, enabling efficient electrochemical CO2 conversion. The resulting catalyst selectively produces value-added acetic acid and formic acid with high Faradaic efficiency and sustained stability, highlighting laser-driven atomic-level engineering as a promising strategy for designing durable CO2 reduction catalysts. ABSTRACT Electrochemical CO2 reduction (CO2RR) offers a sustainable strategy to mitigate greenhouse gas emissions, producing value-added carbon-based fuels. However, selectivity and efficient conversion remain challenging because of limited catalyst stability and poor utilization of active sites. In this context, conventional nano-structuring is insufficient, since maximizing atomic efficiency requires catalyst engineering at the atomic scale. Single-atom catalysts (SACs) represent an ideal solution; nevertheless, their synthesis is intrinsically difficult because metal diffusion and agglomeration, particularly at elevated temperatures, must be suppressed. Herein, we demonstrate a laser-induced strategy to fabricate copper single atoms embedded within a graphitic carbon matrix. The ultrafast laser process enables uniform atomic dispersion of copper while minimizing nanoparticle formation. Laser irradiation simultaneously graphitizes carbon and reduces copper ions in a single step, eliminating the need for complex post-treatments. Advanced spectroscopic and structural characterizations confirm the formation of atomically dispersed copper in a porous graphitic framework. Owing to high atomic utilization and strong metal-carbon interactions, the catalyst achieves an excellent Faradaic efficiency of 84%, combining acetic acid and formic acid at -1.14 V vs. Ag/AgCl, with a current density of -10 mA/cm2 using ∼1 wt.% copper. Moreover, the catalyst also exhibits remarkable stability. This work highlights the potential of laser-driven atomic-level catalyst engineering for efficient conversion of CO2 into fuels. Atomically dispersed Cu sites are formed within laser-induced graphene through rapid laser processing, enabling efficient electrochemical CO2 conversion. The resulting catalyst selectively produces value-added acetic acid and formic acid with high Faradaic efficiency and sustained stability, highlighting laser-driven atomic-level engineering as a promising strategy for designing durable CO2 reduction catalysts. ABSTRACT Electrochemical CO2 reduction ",
+   "title": "Facet-Directed Asymmetric Coordination Site Engineering in Crystalline Poly(Heptazine Imide) Boosting Selective H 2 O 2 Photosynthesis",
+   "link": "https://doi.org/10.1002/adfm.80439",
+   "doi": "10.1002/adfm.80439",
+   "date": "2026-12-23T13:31:10Z",
+   "abstract": "ABSTRACT Single-atom catalysts offer promising platforms for photocatalytic H 2 O 2 production, but their activity and selectivity strongly depend on the local coordination environment governing O 2 activation and the two-electron oxygen reduction reaction (2e - ORR). Here, we introduce a facet-directed approach to modulate the coordination symmetry of single Zn atoms on crystalline poly(heptazine imide) (PHI). By controlling the exposed facets of the precursor, Zn sites with distinct coordination motifs are obtained: the {110} facet favors symmetric Zn-N 4 coordination, whereas the {100} facet promotes the formation of asymmetric Zn-N 3 C 1 sites. The asymmetric Zn-N 3 C 1 centers coupled with the improved crystallinity of PHI induce favorable local charge redistribution and increase the electron density around Zn, facilitating O 2 activation and promoting the 2e - ORR pathway. Accordingly, C-PHI achieves a H 2 O 2 production rate of 14615.8 μmol g -1 h -1 in air, approximately 235 times that of pristine C 3 N 4 . Under an O 2 atmosphere, the production rate further reaches 17155.9 μmol g -1 h -1 , accompanied by an H 2 O 2 selectivity of 80%. These findings demonstrate that crystallographic facet engineering can effectively tailor the coordination structure of single-atom sites and provide a direct means of correlating precursor facets with atomic coordination and photocatalytic selectivity.",
+   "source": "crossref",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [
+    "single-atom"
+   ],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Advanced Science",
+   "title": "Defect-Engineered Ni-Pt-P Atomic Interfaces Enable High-Performance Alkaline Water Electrolysis",
+   "link": "https://doi.org/10.1002/advs.79125",
+   "doi": "10.1002/advs.79125",
+   "date": "2026-12-23T09:10:28+00:00",
+   "abstract": "Atomic-level Ni1-Pt1-P3 interfacial sites formed by the confined anchoring of Pt single atoms in P-vacancy-rich Ni5P4 nanosheet arrays downshift the Pt d-band center and optimize hydrogen adsorption free energy, enabling high-efficiency and durable electrocatalysts for practical water electrolysis. ABSTRACT Anion exchange membrane water electrolysis (AEMWE) enables scalable green hydrogen production, yet its deployment is hindered by sluggish alkaline hydrogen evolution reaction (HER) kinetics. Herein, we develop a defect-engineering strategy to construct a well-defined Ni1-Pt1-P3 atomic interface by anchoring isolated Pt single atoms into phosphorus vacancies of Ni5P4 nanosheet arrays (Pt1/v-Ni5P4). Mechanistic studies reveal that strong metal-support interactions downshift the Pt d-band center to optimize H* adsorption, while adjacent Ni/P sites accelerate water dissociation and OH- desorption, lowering the Volmer-step energy barrier. As a result, Pt1/v-Ni5P4 exhibits an exceptionally alkaline HER performance, requiring overpotentials of only 17 and 126 mV to reach current densities of 10 and 1000 mA cm-2, respectively, along with high durability (100 h at 500 mA cm-2). When assembled as the cathode in a laboratory-scale AEMWE device paired with a NiFeOOH(F) anode, the electrolyzer delivers high current densities of 1.71 A cm-2 at 1.8 V and 3.60 A cm-2 at 2.0 V, and sustains stable operation at 1.0 A cm-2 for over 300 h with a minimal degradation rate of 127 μV h-1. This work establishes atomic-level defect engineering as a robust strategy for rationally designing high-efficiency and durable electrocatalysts for practical water electrolysis. Atomic-level Ni1-Pt1-P3 interfacial sites formed by the confined anchoring of Pt single atoms in P-vacancy-rich Ni5P4 nanosheet arrays downshift the Pt d-band center and optimize hydrogen adsorption free energy, enabling high-efficiency and durable electrocatalysts for practical water electrolysis. ABSTRACT Anion exchange membrane water electrolysis (AEMWE) enables scalable green hydrogen production, yet its deployment is hindered by sluggish alkaline hydrogen evolution reaction (HER) kinetics. Herein, we develop a defect-engineering strategy to construct a well-defined Ni1-Pt1-P3 atomic interface by anchoring isolated Pt single atoms into phosphorus vacancies of Ni5P4 nanosheet arrays (Pt1/v-Ni5P4). Mechanistic studies reveal that strong metal-support interactions downshift the Pt d-band center to optimize H* adsorp",
    "source": "rss",
-   "reactions": [],
+   "reactions": [
+    "HER/HOR"
+   ],
    "materials": [
     "single-atom"
    ],
@@ -207,127 +95,18 @@
   },
   {
    "journal": "Angewandte Chemie Int. Ed.",
-   "title": "Hydroxyl-Bridged Phosphorus Doping-Induced Charge Polarization Enhancing Electron Delocalization for Efficient Photoreduction of CO2",
-   "link": "https://doi.org/10.1002/anie.3254251",
-   "doi": "10.1002/anie.3254251",
-   "date": "2026-12-21T12:28:02+00:00",
-   "abstract": "OH-bridged P atom doped CN material features a unique 2N-P═OOH microstructure in heptazine units. P doping disrupts the π-π conjugation structure of CN. OH-modified P doping further leads to spatial charge polarization in VBM and CBM, enhancing the delocalization of electrons to support superior photocatalytic activity of CO2RR to CO. ABSTRACT 2D metal-free carbon nitride (CN) with extensive π-π conjugated structures suffers from electron localization due to pz orbital overlap, which severely limits its photocatalytic CO2 reduction performance. Herein, we propose an electron delocalization strategy via functional group-modified heteroatom doping. Through DFT screening and three-step copolymerization of phytic acid and urea, we precisely synthesized a 4-coordinated OH-bridged P-doped carbon nitride (CN-POH) featuring a unique 2N-P═OOH microstructure within heptazine units. CN-POH achieves a CO production rate of 1.82 mmol g-1 h-1, 15 times higher than pristine CN. Experimental and theoretical results reveal that P doping disrupts the π-π conjugation, triggering electron delocalization and transferring electrons to adjacent active N sites. The OH-modified P atom forms 2N-P═OOH coordination, inducing spatial charge polarization between VBM and CBM, which significantly enhances charge separation and electron delocalization. This unique structure also converts CO2 adsorption from physical to chemical mode under the effect of water solvents and facilitates CO2-to-CO conversion via hydrogen bonding with the water solvent. Collectively, CN-POH emerges as a highly efficient photocatalyst for CO2 reduction. This work provides a promising strategy for electron delocalization in CN materials and introduces a new reaction mechanism incorporating solvent molecule interactions. OH-bridged P atom doped CN material features a unique 2N-P═OOH microstructure in heptazine units. P doping disrupts the π-π conjugation structure of CN. OH-modified P doping further leads to spatial charge polarization in VBM and CBM, enhancing the delocalization of electrons to support superior photocatalytic activity of CO2RR to CO. ABSTRACT 2D metal-free carbon nitride (CN) with extensive π-π conjugated structures suffers from electron localization due to pz orbital overlap, which severely limits its photocatalytic CO2 reduction performance. Herein, we propose an electron delocalization strategy via functional group-modified heteroatom doping. Through DFT screening and three-step copolymerizati",
+   "title": "A Coulomb-Like Interaction Descriptor Unifies Activity Trends in Supported Single-Atom Catalysis",
+   "link": "https://doi.org/10.1002/anie.2238991",
+   "doi": "10.1002/anie.2238991",
+   "date": "2026-12-23T03:03:38+00:00",
+   "abstract": "We introduce a Coulomb-like descriptor (Φ=NeMNeN/(RM+RN$\\Phi = N_{\\mathrm{e}}^{\\mathrm{M}}N_{\\mathrm{e}}^{\\mathrm{N}}/({{R}_{\\mathrm{M}}} + {{R}_{\\mathrm{N}}}$)), based on valence electrons Ne and atomic radii R, which quantifies the interaction between single-atom catalyst (SAC) centers and intermediates for different reactions. Extended by coordination effects, the descriptor captures activity trends across diverse SACs, providing a physically interpretable framework for efficient SAC screening and design. ABSTRACT Supported single-atom catalysts (SACs) have attracted interest for electrocatalysis, yet their computation-guided rational design is frequently hindered by the heavy computational demands of density functional theory and the limited transferability of existing predictive descriptors. Here, we propose a Coulomb-like descriptor (Φ=NeMNeI/(RM+RI))$ (\\Phi = N_{\\mathrm{e}}^{\\mathrm{M}}N_{\\mathrm{e}}^{\\mathrm{I}}/( {{{R}_{\\mathrm{M}}} + {{R}_{\\mathrm{I}}}} ))$ that correlates catalytic activity trends across different reactions using fundamental atomic properties of the active sites and the reaction intermediates. By incorporating a local coordination electronegativity term (Φ+αχ ̄)$(\\mathrm{\\Phi}+\\alpha \\bar{\\chi})$, the refined model captures activity trends across diverse SAC motifs (e.g., M─N─C, metal phthalocyanines, and single-atom alloys) and complex multistep electrocatalytic reactions, including nitrogen reduction (NRR), oxygen evolution (OER), and oxygen reduction (ORR), while reducing the need for exhaustive full-pathway calculations. These theoretically predicted activity trends are further supported by experimental validation. Electrochemical evaluations of representative electrocatalysts (FePc, CoPc, and ZnPc) reveal overall qualitative consistency between the experimental catalytic performance and the theoretically predicted activity trends across NRR, OER, and ORR. This integration of an easily accessible and physically interpretable descriptor with experimental validation provides an efficient framework for the high-throughput screening and rational design of SACs. We introduce a Coulomb-like descriptor (Φ=NeMNeN/(RM+RN$\\Phi = N_{\\mathrm{e}}^{\\mathrm{M}}N_{\\mathrm{e}}^{\\mathrm{N}}/({{R}_{\\mathrm{M}}} + {{R}_{\\mathrm{N}}}$)), based on valence electrons N e and atomic radii R, which quantifies the interaction between single-atom catalyst (SAC) centers and intermediates for different reactions. Extended by coordination effects, the des",
    "source": "rss",
    "reactions": [
-    "Urea/C-N"
+    "ORR/OER",
+    "NO3RR/NO2RR/NRR"
    ],
-   "materials": [],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "Angewandte Chemie Int. Ed.",
-   "title": "Electrocatalytic C-C Coupled Oligomerization From Biomass Molecules Through Pd Single-Atom Interfacial Regulation",
-   "link": "https://doi.org/10.1002/anie.3493135",
-   "doi": "10.1002/anie.3493135",
-   "date": "2026-12-21T12:28:02+00:00",
-   "abstract": "This work develops a single-atom interfacial regulation, where isolated Pd sites in a Cu matrix rebalance the surface population of adsorbed biomass molecules and reactive hydrogen species to enable radical chain growth beyond the conventional dimer limit. By unlocking controlled oligomerization of biomass-derived aldehydes under mild conditions, this study provides a new blueprint for directing carbon-chain extension at electrochemical interfaces toward energy-relevant molecules. ABSTRACT Fossil-derived diesel raises sustainability and air-quality concerns, motivating biomass-based alternatives; however, current biodiesel routes suffer from food-fuel competition, poor fuel properties, and energy-intensive upgrading. Electrocatalytic C─C coupling of biomass molecules followed by hydrodeoxygenation (HDO) offers a cleaner pathway, yet has been limited to dimer formation. Here, we successfully resolved this longstanding bottleneck through construction of Pd1Cu single-atom alloy electrocatalyst, a trimer of 5-hydroxymethylfurfural is obtained with 44.7% selectivity. The combined oligomer (dimer and trimer) selectivity reaches 95.0% with 93.2% Faradaic efficiency, production rate achieves a record high of ∼50 g gcat-1 h-1. Subsequent HDO converts the oligomers into heteroatom-free n-dodecane and n-octadecane diesel blendstocks. Operando spectroscopy reveals a surface-confined ketyl-radical pathway in which isolated Pd atoms regulate hydrogen-atom supply and substrate adsorption, favoring C─C coupling over hydrogenation. This work establishes an electricity-driven route for controlled carbon-chain growth from biomass platforms. This work develops a single-atom interfacial regulation, where isolated Pd sites in a Cu matrix rebalance the surface population of adsorbed biomass molecules and reactive hydrogen species to enable radical chain growth beyond the conventional dimer limit. By unlocking controlled oligomerization of biomass-derived aldehydes under mild conditions, this study provides a new blueprint for directing carbon-chain extension at electrochemical interfaces toward energy-relevant molecules. ABSTRACT Fossil-derived diesel raises sustainability and air-quality concerns, motivating biomass-based alternatives; however, current biodiesel routes suffer from food-fuel competition, poor fuel properties, and energy-intensive upgrading. Electrocatalytic C─C coupling of biomass molecules followed by hydrodeoxygenation (HDO) offers a cleaner pathway, yet has b",
-   "source": "rss",
-   "reactions": [],
    "materials": [
     "single-atom"
-   ],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "Chem Catalysis",
-   "title": "Stabilization of molecular electrocatalysts using mechanically interlocked carbon nanotubes",
-   "link": "https://doi.org/10.1016/j.checat.2026.101964",
-   "doi": "10.1016/j.checat.2026.101964",
-   "date": "2026-12-22T00:00:00+00:00",
-   "abstract": "Molecular electrocatalysts tend to leach from electrodes during operation. We assemble a cobalt polyoxometalate on carbon nanotubes bearing mechanically interlocked macrocycles. The bifunctional oxygen electrode retains 68% of its active surface area after 5,000 cycles against less than 3% for a non-interlocked control and releases less tungsten.",
-   "source": "rss",
-   "reactions": [
-    "ORR/OER"
-   ],
-   "materials": [],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "Energy Storage Materials",
-   "title": "Super-Toughness High-Entropy Self-Healing Composite Solid Electrolyte With Rapid Ion Transport and Robust Interfacial Chemistry for High-Performance Solid-State Lithium Metal Batteries",
-   "link": "https://doi.org/10.1016/j.ensm.2026.105748",
-   "doi": "10.1016/j.ensm.2026.105748",
-   "date": "2026-12-22T17:53:43Z",
-   "abstract": "",
-   "source": "crossref",
-   "reactions": [],
-   "materials": [
-    "high-entropy"
-   ],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "JACS",
-   "title": "Asymmetric Donor-Acceptor and π-Conjugation Engineering in Covalent Organic Frameworks for Boosted Photocatalytic Uranium Extraction",
-   "link": "https://doi.org/10.1021/jacs.6c20734",
-   "doi": "10.1021/jacs.6c20734",
-   "date": "2026-12-22T11:04:30Z",
-   "abstract": "Abstract Photocatalytic uranium extraction from natural waters by covalent organic frameworks (COFs) is a promising approach to support nuclear fuel supply. Here, we report a multicomponent thiazole-linked covalent organic framework (S-TBD-COF) simultaneously featuring an asymmetric donor-acceptor (D-A) architecture and extended π-conjugation, which couples photocatalytic H2O2 production with uranium extraction. Electron-deficient thiazole moieties from the postcyclization reaction promote long-range intraframework electron delocalization and strengthen framework structural stability. Moreover, by integrating benzotrithiophene and triphenylamine units with distinct electron-donating capacities, the resulting conjugated frameworks form an asymmetric D1-A-D2 architecture. The resulting internal potential gradient lowers the exciton-binding energy, prolongs the excited-state lifetime, and promotes directional charge migration. S-TBD-COF consequently exhibits a H2O2 production rate of 13,209 μmol g-1 h-1 in pure water under O2 without a sacrificial reagent, with a solar-to-chemical conversion efficiency of 0.39%. Accordingly, the generated reactive species endow the COFs with antibacterial activity and enable high uranium extraction capacities of 119.1 mg g-1 and 225.4 mg g-1 after 10 days in waters from natural Chaka Salt Lake and Gas Hure Lake, respectively, ranking among the highest reported for uranium extraction from salt-lake brines. These findings offer a molecular-level design principle for COF photocatalysts to extract uranium from saline waters.",
-   "source": "crossref",
-   "reactions": [
-    "ORR/OER"
-   ],
-   "materials": [],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "JACS",
-   "title": "Dinitrogen Activation by High-Spin Manganese(I) Species with N -Heterocyclic Carbene Ligation",
-   "link": "https://doi.org/10.1021/jacs.6c22699",
-   "doi": "10.1021/jacs.6c22699",
-   "date": "2026-12-22T09:04:43Z",
-   "abstract": "Abstract Low-coordinate Mn(I) complexes are of great interest for their potential in N2 activation. But the known Mn(I) N2 complexes of this type are exceedingly rare and labile. Herein, we report the synthesis and characterization of tetrahedral formal Mn(I) N2 complexes with monodentate N-heterocyclic carbene (NHC) ligation. The Mn-N2 complexes [(NHC)3Mn(μ-η1:η1-N2)Mn(NHC)3][BPh4]2 (NHC = 1,3-diethyl-4,5-dimethylimidazol-2-ylidene (IEt2Me2), 1; 1,3-diisopropylimidazol-2-ylidene (IiPr2), 2) are prepared by the reaction of MnCl2 with NHC, NaBPh4, and KC8 under an N2 atmosphere. These formal Mn(I) complexes have nonet (S = 4) ground states. They exhibit good stability at ambient temperature and are resistant to 14N2-15N2 exchange reactions. Single-crystal X-ray diffraction reveals that the Mn(μ-η1:η1-N2)Mn cores in 1 and 2 have a subtle but noticeable structural difference as the Mn-N-N-Mn alignment in 1 is nearly linear and that in 2 shows a zigzag distortion. The distortion in 2 is accompanied by longer N-N and Mn-C(carbene) bonds and a lower Raman νN-N. Complex 2 can be viewed as a model for the zigzag transition state proposed for metal-mediated N2 splitting reactions. CASSCF calculations revealed a higher electron density in the antibonding π-orbitals formed from the Mn 3d and N2 π* orbitals in 2 than that in 1, indicating modestly enhanced Mn-to-N2 π back-donation. Preliminary reactivity studies showed that 1 can react with O2 to yield the bis(μ-oxo)dimanganese(III) complex [(IEt2Me2)3Mn(μ-O)2Mn(IEt2Me2)3][BPh4]2 (3), implying the potential synthetic utility of the NHC-supported formal Mn(I) N2 complexes.",
-   "source": "crossref",
-   "reactions": [],
-   "materials": [
-    "single-atom"
-   ],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "JACS",
-   "title": "Ligand-Induced Electronic Regulation of Cobalt(II) Phthalocyanine Enables Selective Hydroxylamine Electrosynthesis from Flue Gas",
-   "link": "https://doi.org/10.1021/jacs.6c21147",
-   "doi": "10.1021/jacs.6c21147",
-   "date": "2026-12-22T04:01:50Z",
-   "abstract": "Abstract Selective electroreduction of nitric oxide (NO) into hydroxylamine (NH2OH) provides an attractive route to couple NO removal with value-added nitrogen utilization. Unfortunately, the over-reduction pathways induced by uncontrolled adsorption remain formidable challenges for transition-metal catalysts. Herein, we report a ligand-modified cobalt(II) phthalocyanine (CoPc) platform that enables precise regulation of NO adsorption and reaction selectivity. By tuning peripheral functional groups (-COOH, -NH2, and -H), we systematically modulated the electronic structure of Co centers without altering the coordination geometry. Experimental investigation revealed that -COOH functionalization weakened NO binding, suppressing N-O cleavage and deep protonation pathways. As a result, a faradaic efficiency (FE) for NH2OH of 98.3% was achieved at -0.5 V versus reversible hydrogen electrode with the feeding gas of 5 vol % NO. Mechanistic studies depicted that the modification of -COOH lowers the d-band center of Co sites and weakens Co-NO frontier orbital alignment, thereby favoring selective NH2OH formation. When directly fed with simulated flue gas containing only 1000 ppm NO, -COOH-modified CoPc retained an FE for NH2OH of 68.9%. This work establishes a ligand-mediated electronic structure modulation strategy for selective NO electroreduction and highlights its potential for value-added conversion of dilute NO in flue gas.",
-   "source": "crossref",
-   "reactions": [
-    "Urea/C-N"
-   ],
-   "materials": [],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "JACS",
-   "title": "Intrinsic Surface Stratification Enables Reconstruction-Mediated Sulfur Reduction on High-Entropy MXenes",
-   "link": "https://doi.org/10.1021/jacs.6c23527",
-   "doi": "10.1021/jacs.6c23527",
-   "date": "2026-12-22T17:05:55Z",
-   "abstract": "Abstract Understanding the sluggish multistep conversion of lithium polysulfides requires resolving how complex reaction pathways and heterogeneous catalytic sites jointly determine the dominant reaction bottleneck. Herein, we develop an integrated computational framework that combines comprehensive reaction-network analysis with machine-learning-assisted catalyst screening to systematically evaluate Li2S4-to-Li2S conversion and elucidate the local structural origin of catalytic activity on TiVNbMo-based high-entropy MXenes. Systematic enumeration of 158 reaction pathways involving nine intermediates reveals that this conversion is predominantly limited by chemical bond cleavage and reorganization rather than by the conventionally emphasized electrochemical lithiation steps, with the decomposition of Li3S2 into LiS and Li2S emerging as the prevalent thermodynamic bottleneck. Topological and orbital analyses further show that the alleviation of this bottleneck at thermodynamically favorable sites originates from element-dependent surface stratification of the high-entropy surface metal layer, whereby near-surface Ti/Nb atoms undergo adsorbate-induced pull-out to form protruding metal-sulfur motifs that preferentially stabilize the LiS and Li2S intermediates, thereby reducing the free-energy change for Li3S2 decomposition. Notably, this stratification persists across all 126 equiatomic combinations of the nine experimentally incorporated transition metals. This mechanistic relationship enables the limiting free-energy change to be predicted from the adsorption energies of Li3S2 and its two decomposition products, yielding an R2 of 0.94. Integrating this physically interpretable descriptor with machine-learning-accelerated adsorption prediction enables multiobjective screening of 3840 catalytic sites and identifies eight high-priority candidates that are prospectively validated by independent first-principles calculations, demonstrating the utility of the framework for catalyst screening. These findings provide a mechanistic foundation for the rational design of high-entropy MXene catalysts for efficient sulfur reduction.",
-   "source": "crossref",
-   "reactions": [],
-   "materials": [
-    "high-entropy"
    ],
    "starred": false,
    "date_unknown": false,
@@ -335,11 +114,109 @@
   },
   {
    "journal": "Nano Letters",
-   "title": "Circumventing Interfacial Reconstruction in Ir-CoOOH for Low-Overpotential Acidic Oxygen Evolution",
-   "link": "https://doi.org/10.1021/acs.nanolett.6c04809",
-   "doi": "10.1021/acs.nanolett.6c04809",
-   "date": "2026-12-22T17:04:38Z",
-   "abstract": "Abstract Cobalt oxides (e.g., Co3O4) are widely applied to support the Ir/Ru active centers to design oxygen evolution reaction (OER) catalysts in acid, which are reconstructed into CoOOH at the surface via Co redox processes. As CoOOH itself is quasi-stable in acid, applying it as the matrix can circumvent the reconstruction barrier and reduce the applied potential. Herein, we construct an Ir-CoOOH catalyst and reveal that the Ir incorporation increases the Co oxidation state in Ir-CoOOH but not in Ir-Co3O4, along with the higher Ir oxidation state. The lower Co redox potential and favorable interactions between Ir and CoOOH enable the Ir-CoOOH catalyst to deliver low OER overpotential and good catalytic durability for more than 1,400 h at 1 A cm-2 in a proton exchange membrane water electrolyzer, outperforming most of the oxide-supported Ir catalysts. These findings shed light on the design of Co-based catalysts for OER, and beyond, in acid.",
+   "title": "Alkali-Metal-Assisted Physical Vapor Deposition of Large-Domain Monolayer Multinary Transition-Metal Dichalcogenides",
+   "link": "https://doi.org/10.1021/acs.nanolett.6c04987",
+   "doi": "10.1021/acs.nanolett.6c04987",
+   "date": "2026-12-23T08:19:01Z",
+   "abstract": "Abstract Compositional engineering of two-dimensional (2D) transition-metal dichalcogenides (TMDs) remains challenging because multisource precursors generate compositional fluctuations from mismatched vapor pressures and asynchronous reaction kinetics. We report alkali-metal-assisted physical vapor deposition using compositionally homogeneous, potassium-intercalated layered TMD single-source precursors. Upon thermal activation, alkali deintercalation and element-dependent compositional changes are consistent with a compositionally coupled supply of growth species supporting lateral crystal growth. This strategy yields structurally and compositionally uniform monolayer multinary TMD single crystals up to 2.3 mm. Compositional space spans single-element substitution, multielement alloying, and a five-metal medium-entropy TMD (ME-TMD). Controlled Nb incorporation drives evolution in carrier transport from n-type to p-type behavior, with weak gate dependence at high Nb concentrations. In the ME-TMD, multielement occupation generates metallic-like electronic states and chemically diverse basal-plane adsorption environments, enhancing hydrogen evolution activity. This work bridges atomic-scale compositional homogeneity and millimeter-scale single-crystal growth, establishing a route to composition-property engineering in multinary 2D TMDs.",
+   "source": "crossref",
+   "reactions": [
+    "HER/HOR"
+   ],
+   "materials": [
+    "high-entropy"
+   ],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "ACS Catalysis",
+   "title": "Precise Construction of BO3-Rich Borocarbonitride Catalysts for Oxidative Dehydrogenation of Propane",
+   "link": "https://doi.org/10.1021/acscatal.6c08806",
+   "doi": "10.1021/acscatal.6c08806",
+   "date": "2026-12-23T04:02:00Z",
+   "abstract": "Abstract Borocarbonitride (BCN) materials have recently emerged as nonmetallic catalysts for oxidative dehydrogenation of propane (ODHP), exhibiting selectivity towards propylene products. However, their catalytic performance in ODHP is often low due to the limited number of highly active BO3 type sites. Herein, a series of oxygen-functionalized BCN nanosheet catalysts (BCNO-H) with tunable surface physicochemical properties and abundant active sites were synthesized via employing hexamethylenetetramine (HMT) as a nitrogen-containing precursor with regulated proportions. The use of HMT as a precursor enables the enrichment of BO3 active sites without post-treatment, which should be attributed to the effective preservation of oxygen-containing functional groups in the precursor during calcination. The optimized catalyst achieved a propane conversion of 38.4%, a propylene selectivity of 63.8%, and a total olefin selectivity of 79.0% at 500 °C, higher than other boron-based materials. Compared to BCN materials prepared with conventional nitrogen-containing precursors such as urea and melamine, the BCNO-H catalyst exhibited higher ODHP activity. Density functional theory (DFT) calculations reveal that the performance of the BCNO-H catalyst originates from its localized spin density and strong oxygen radical character at the BO3 sites. This work provides a strategy for designing and synthesizing ODHP boron-based catalysts.",
+   "source": "crossref",
+   "reactions": [
+    "Urea/C-N"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "ACS Catalysis",
+   "title": "Ethene Dimerization and Oligomerization on Acidic Mordenite: The Effects of Acid Site Locations on Reactivity, Selectivity, and Stability",
+   "link": "https://doi.org/10.1021/acscatal.6c07427",
+   "doi": "10.1021/acscatal.6c07427",
+   "date": "2026-12-23T17:24:28Z",
+   "abstract": "Abstract Ethene dimerization and oligomerization on Brønsted acid zeolites offer a versatile route to convert alkene feedstocks into higher-value, longer-chain hydrocarbons. Yet, the catalytic behavior of Brønsted acid sites remains difficult to disentangle because a single zeolite framework can contain sites in distinct local environments, complicating comparisons across zeolites, samples, and studies. Here, we systematically tune proton populations through selective Na+ exchange in H-mordenite (H-MOR) to distinguish the reactivity, selectivity, and stability of Brønsted acid sites in 8-membered-ring (8-MR) environments and 12-membered-ring (12-MR) channels, using mesoporous Al-MCM-41 as an unconfined reference. Protons in 8-MR environments are 3-5 times more reactive than those in 12-MR channels and ∼40 times more reactive than unconfined protons in Al-MCM-41 (3-55 kPa C2H4; 503 K). Kinetic analysis shows that this enhanced reactivity arises from confinement-driven stabilization of the C-C coupling transition state, which lowers the activation enthalpy and yields a second-order rate constant for 8-MR protons that is one to two orders of magnitude larger than those for 12-MR and unconfined protons. This advantage is partially offset by strongly exothermic ethene adsorption on 8-MR protons, which shifts the apparent reaction order from second to first order with increasing ethene pressure. Tighter confinement also promotes secondary pathways and deactivation: 8-MR protons exhibit greater β-scission selectivity and deactivate more rapidly through the formation of carbonaceous deposits than protons in 12-MR channels. Confinement further alters butene selectivity through differences in both the intrinsic preference for C-C coupling and the rates of subsequent isomerization within the micropore environments. Whereas 8-MR protons predominantly form isobutene, unconfined Al-MCM-41 produces exclusively linear C4 dimers. Collectively, these findings establish how site-level confinement can be leveraged to tune activation barriers, product selectivity, and deactivation pathways across zeolitic frameworks.",
+   "source": "crossref",
+   "reactions": [
+    "MOR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "ACS Catalysis",
+   "title": "Metal-Support Interactions Governed by Tuning Thermal Treatment for Enhanced Ammonia Synthesis",
+   "link": "https://doi.org/10.1021/acscatal.6c08209",
+   "doi": "10.1021/acscatal.6c08209",
+   "date": "2026-12-22T23:01:55Z",
+   "abstract": "Abstract The pronounced structure sensitivity of ammonia synthesis dictates that ultrasmall Ru clusters typically exhibit low activity due to the scarcity of B5 sites. However, the underlying electronic regulation mechanism of this size effect, particularly the role of electronic metal-support interactions (eMSIs) in modulating Ru structure and electron density and exacerbating hydrogen poisoning, remains poorly understood. Here, we elucidate the electronic modulation mechanism behind this size effect via a facile thermal tailoring strategy. By modulating eMSIs of Ru/CeO2, we achieve an order-of-magnitude higher ammonia synthesis activity than that obtained via conventional oxidative-reductive treatment (OR). Unlike the electron-deficient, highly dispersed Ru clusters from conventional treatment that suffer from severe active-site blocking, direct reductive (DR) treatment generates electron-rich Ru nanoparticles with abundant B5 sites for enhanced N2 activation. Moreover, kinetic analysis estimates that this strategy reduces hydrogen coverage from 79 to 28% (a factor of 2.8), effectively alleviating hydrogen poisoning. This work provides a rational design strategy for efficient ammonia synthesis and offers fundamental insights into mitigating hydrogen poisoning in structure-sensitive catalysis.",
+   "source": "crossref",
+   "reactions": [
+    "NO3RR/NO2RR/NRR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "ACS Nano",
+   "title": "Electronic-Structure Reconfiguration Suppresses Jahn-Teller Distortion in Voltage-Stable Sodium-Ion Battery Cathodes",
+   "link": "https://doi.org/10.1021/acsnano.6c17961",
+   "doi": "10.1021/acsnano.6c17961",
+   "date": "2026-12-23T07:07:38Z",
+   "abstract": "Abstract Mn-based layered oxides are candidate cathode materials for sodium-ion batteries, but their practical energy output remains limited by voltage decay associated with Jahn-Teller-active Mn3+. The resulting asymmetric Mn-O electron localization distorts the MnO6 octahedra, destabilizing lattice oxygen and promoting Mn dissolution during cycling. Herein, we demonstrate that this degradation can be effectively suppressed by reconfiguring the Mn-O electronic structure. We developed a P2/O3 biphase Na0.66Mg0.1Cu0.1Ni0.3Mn0.5O2 cathode from P2-Na0.66Ni0.33Mn0.67O2, wherein the O3 domains establish a delocalized Mn-O network. Electronic-structure calculations, structural refinements, and bond-length analyses confirm that this network suppresses asymmetric charge localization and stabilizes symmetric MnO6 coordination. In situ Raman and X-ray absorption spectroscopies further validate that the symmetric Mn-O bonding environment remains robust during cycling, thereby enabling reversible oxygen and manganese redox reactions. Consequently, the cathode retained 98.4% of its capacity and 99.4% of its average discharge voltage after 100 cycles at 100 mA g-1. These findings reveal the relationship between Mn-O electronic-structure reconfiguration, Jahn-Teller distortion, and voltage stability in Mn-based sodium-ion cathodes.",
+   "source": "crossref",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "ACS Nano",
+   "title": "Li+/Na+ Diffusion Dynamics and Kinetic Bottlenecks in Low-Temperature Cathodes: Mechanistic Insights and Design Strategies",
+   "link": "https://doi.org/10.1021/acsnano.6c16714",
+   "doi": "10.1021/acsnano.6c16714",
+   "date": "2026-12-23T19:02:18Z",
+   "abstract": "Abstract Cathode materials determine the energy density and cycling stability of lithium-ion and sodium-ion batteries (LIBs and SIBs). However, at low temperatures, particularly at -20 °C and below, even down to -70 °C, sluggish charge transfer at the cathode interface and hindered ion diffusion within the crystal lattice lead to severe capacity decay. Although significant advances have been made in low-temperature electrode engineering, a fundamental gap remains in the systematic understanding of the underlying physics and chemistry governing these processes. This review provides a comprehensive analysis of the kinetic bottlenecks inherent in mainstream cathodes of LIBs and SIBs, specifically emphasizing interfacial charge transfer mechanisms and solid-state ion diffusion dynamics across diverse crystal structures. The structural evolution and electronic states of layered transition-metal oxides, polyanionic compounds, and Prussian blue analogues are systematically evaluated. Based on these insights, atomic-level modifications and multiscale architectural designs are proposed to lower migration barriers and suppress structural degradation. Furthermore, the synergistic effects of surface/interface engineering and high-entropy strategies are evaluated to provide a roadmap for the rational design of kinetically robust cathodes. Finally, future perspectives are proposed to bridge fundamental mechanistic understanding and practical applications of batteries operating under extreme-temperature conditions.",
+   "source": "crossref",
+   "reactions": [],
+   "materials": [
+    "high-entropy"
+   ],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "ACS Nano",
+   "title": "Dynamics of Oxygen in Perfluorosulfonic Acid Ionomers: Translation-Rotation Coupling in Jump-Motion-Driven Diffusion",
+   "link": "https://doi.org/10.1021/acsnano.6c21631",
+   "doi": "10.1021/acsnano.6c21631",
+   "date": "2026-12-22T22:01:55Z",
+   "abstract": "Abstract Proton-exchange membrane fuel cells (PEMFCs) rely crucially on the fast transport of oxygen molecules at the gas-electrolyte-catalyst triple-phase boundaries in catalyst layers. The quantitative analysis of oxygen diffusion in perfluorosulfonic acid (PFSA) electrolytes using molecular dynamics simulations reveals an unexpected trap-jump mechanism. Oxygen molecules are trapped in isolated pores for extended periods and exhibit infrequent jumps to neighboring pores through transient channels created by thermal fluctuations of the ionomer matrix. These jumps involve coupled translation-rotation dynamics: the lateral component of the translational kinetic energy is dominant, and oxygen preferentially undergoes lateral motion over axial transport, while the rotational kinetic energy assists the entry of oxygen molecules into the channels. In the confined midchannel regions, the oxygen molecules are further adaptively reoriented to navigate the tortuous path, accompanied by interconversion between the lateral translational and rotational kinetic energies. High hydration levels soften the ionomer matrix, enhancing polymer-chain fluctuations and channel formation; meanwhile, the free pores become smaller and increase in number, thus shortening the jump distance and enhancing oxygen diffusivity. This work provides guidelines for designing advanced electrolytes to be used in PEMFCs and other membrane electrode assembly-based electrochemical energy devices (e.g., proton exchange membrane water electrolysis and carbon dioxide reduction reaction), where efficient gas diffusion in PFSA ionomers is imperative.",
    "source": "crossref",
    "reactions": [
     "HER/HOR",
@@ -351,44 +228,12 @@
    "electro_unverified": false
   },
   {
-   "journal": "Nano Letters",
-   "title": "Intermetallic Homologous Series as a Platform for Materials Design: Ln n +1M n X3 n +1 (Ln = Lanthanide; M = transition metal, X = tetrel, n = 1-7, ∞) and Atomic-Scale Insights from Ce6Co5Ge16",
-   "link": "https://doi.org/10.1021/acs.nanolett.6c05150",
-   "doi": "10.1021/acs.nanolett.6c05150",
-   "date": "2026-12-22T15:56:01Z",
-   "abstract": "Abstract The Lnn+1MnX3n+1 (Ln = lanthanide; M = transition metal; X = tetrel; n = 1-7, ∞) intermetallic homologous series provides a modular framework for materials design through controlled stacking of atomic-scale building blocks. This structural tunability enables systematic investigation of dimensionality, electronic structure, and competing 3d-4f magnetic interactions. Recent studies of Ce- and Pr-based members reveal complex magnetic behavior arising from coupled rare-earth and transition-metal sublattices. Here, we extend the Ce-Co-Ge homologous series through discovery of Ce8Co7Ge22 (n = 7). Atomic-resolution transmission electron microscopy of Ce6Co5Ge16 (n = 5) reveals highly coherent local lattices despite crystallographic disorder, while site-resolved electron energy-loss spectroscopy indicates predominantly Ce3+-like character across distinct Ce environments. These findings establish homologous series engineering as a strategy for predictive materials discovery, enabling bulk-grown, atomically programmed structures with tunable correlated electronic and magnetic properties through control of stacking sequences and local chemical environments.",
-   "source": "crossref",
-   "reactions": [],
-   "materials": [
-    "intermetallic"
-   ],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "Nature Chemical Engineering",
-   "title": "Learning framework for degradation-aware dynamic control of water electrolyzers",
-   "link": "https://doi.org/10.1038/s44286-026-00478-w",
-   "doi": "10.1038/s44286-026-00478-w",
-   "date": "2026-12-22T00:00:00+00:00",
-   "abstract": "Nature Chemical Engineering, Published online: 22 December 2026; doi:10.1038/s44286-026-00478-w A degradation-aware control strategy combines a physics-informed voltage model with optimization to guide dynamic water-electrolyzer operation. Experiments on independently assembled cells show approximately 60% lower voltage degradation over 200 h compared to cost-based control, with lower specific energy consumption.",
-   "source": "rss",
-   "reactions": [
-    "HER/HOR"
-   ],
-   "materials": [],
-   "starred": false,
-   "date_unknown": false,
-   "electro_unverified": false
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Heterophase tungsten oxide supports regulate interfacial oxygen reactivity for stable acidic oxygen evolution",
-   "link": "https://doi.org/10.1038/s41467-026-81345-3",
-   "doi": "10.1038/s41467-026-81345-3",
-   "date": "2026-12-22T10:24:12Z",
-   "abstract": "",
+   "journal": "ACS Nano",
+   "title": "X-ray-Triggered Lattice Oxygen Release and Evolution in NaBiO 3 /TiO 2 Heterojunctions for Enhanced Oxygen-Independent Radiotherapy of Hypoxic Solid Tumors",
+   "link": "https://doi.org/10.1021/acsnano.6c20117",
+   "doi": "10.1021/acsnano.6c20117",
+   "date": "2026-12-23T07:11:34Z",
+   "abstract": "Abstract Semiconductor heterojunctions hold huge promise for sensitizing radiotherapy by enhancing radiation-induced electron-hole separation to promote efficient reactive oxygen species (ROS) generation via oxygen (O2) reduction by electrons and water oxidation by holes. However, the hypoxic tumor microenvironment severely limits electron consumption through O2 reduction, thereby promoting electron-hole recombination and reducing ROS generation and radiotherapy efficacy. Herein, a radiosensitization strategy involving radiation-triggered electron-selective reduction and effective hole utilization is proposed to reduce the dependence on O2 under hypoxic conditions. A core-shell NaBiO3/TiO2 S-scheme heterojunction is developed by utilizing NaBiO3 as an electron scavenger and lattice oxygen reservoir and band-aligned TiO2 as a dense shell to maintain physiological stability. Theoretical calculations indicate that the built-in electric field at the NaBiO3/TiO2 interface promotes S-scheme charge transfer once triggered by X-ray irradiation, retaining electrons in NaBiO3 and holes in TiO2. The retained electrons preferentially reduce Bi(V) with abundant lattice oxygen release, while the holes facilitate the generation of •OH and lattice-oxygen-derived 1O2, thereby facilitating oxygen-independent ROS generation and high tolerance of hypoxia. In vitro studies demonstrate that NaBiO3/TiO2 heterojunctions exhibit superior radiosensitization across four cancer cell lines and minimal dependence on O2 availability (OER10 = 1.07-1.09), accompanied by lipid peroxidation and mitochondrial dysfunction in CT26 cells. In vivo studies further demonstrate effective tumor suppression in both normal-volume (100 mm3) and large-volume (300 mm3) CT26 tumor models. This radiosensitizer design provides further understanding of electron-hole dynamics and offers an alternative approach to overcoming the limitations associated with O2 requirement in radiotherapy.",
    "source": "crossref",
    "reactions": [
     "ORR/OER"
@@ -399,12 +244,190 @@
    "electro_unverified": false
   },
   {
-   "journal": "Nature Communications",
-   "title": "Genomic and biochemical analyses identify BAHD acyltransferases involved in alkylamide biosynthesis in Echinacea purpurea",
-   "link": "https://doi.org/10.1038/s41467-026-81227-8",
-   "doi": "10.1038/s41467-026-81227-8",
-   "date": "2026-12-22T06:22:14Z",
+   "journal": "Advanced Energy Materials",
+   "title": "Selective Proton Transport and H2 Crossover in Hydrated Proton-Exchange Membranes: Coupled Mechanisms, Multiscale Regulation, and Coordinated Optimization",
+   "link": "https://doi.org/10.1002/aenm.71910",
+   "doi": "10.1002/aenm.71910",
+   "date": "2026-12-23T06:34:08+00:00",
+   "abstract": "Proton conduction and H2 permeation are coupled through the hydrated nanostructure of fuel-cell membranes. This review introduces dynamic connectivity (Φ) and geometric constraint (Γ) to explain their trade-off and distinguishes Φ-oriented strategies for enhancing proton conduction while preserving H2-barrier performance from Γ-oriented strategies for improving H2 blocking while preserving proton transport. ABSTRACT Proton exchange membrane fuel cells (PEMFSCs) are advancing toward higher power density, longer service life, and lower platinum loading, placing greater demands on the transport selectivity of electrolyte materials. Perfluorosulfonic acid (PFSA) ionomers, the most widely used electrolyte, must simultaneously deliver high proton conductivity and low H2 permeability. However, because both transport processes share the hydrated nanophase-separated structure, structural optimization often forces a trade-off between proton conduction and H2 blocking. To resolve this conflict from a structure-transport-performance perspective, this review introduces two conceptual descriptors: dynamic connectivity (Φ) and geometric constraint (Γ). Φ represents the capacity of the hydrated network to sustain rapid, long-range proton conduction, whereas Γ captures the ability of the membrane structure to restrict H2 diffusion. Within the Φ-Γ framework, we systematically examine how PFSA structure and operating conditions jointly regulate proton conduction and H2 permeation. Existing optimization approaches are then classified into two design pathways: Γ-oriented strategies and Φ-oriented strategies, alongside other complementary approaches. Finally, we identify key challenges and outline future directions to guide the development of highly selective and durable PFSA electrolytes for high-performance PEMFCs. Proton conduction and H2 permeation are coupled through the hydrated nanostructure of fuel-cell membranes. This review introduces dynamic connectivity (Φ) and geometric constraint (Γ) to explain their trade-off and distinguishes Φ-oriented strategies for enhancing proton conduction while preserving H2-barrier performance from Γ-oriented strategies for improving H2 blocking while preserving proton transport. ABSTRACT Proton exchange membrane fuel cells (PEMFSCs) are advancing toward higher power density, longer service life, and lower platinum loading, placing greater demands on the transport selectivity of electrolyte materials. Perfluorosulfonic acid (PFSA) ionome",
+   "source": "rss",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Substituted Polyaniline Electrodes for Electrochemical CO2 Capture in the Presence of Oxygen",
+   "link": "https://doi.org/10.1002/adma.76196",
+   "doi": "10.1002/adma.76196",
+   "date": "2026-12-23T08:07:39+00:00",
+   "abstract": "We tested five ring-substituted polyanilines as solid redox-active electrodes for electrochemical CO2 capture at 50 mA cm-2. In simulated flue gas with 5% O2, the bromine-substituted polymer releases the same fraction of its captured CO2 as in O2-free gas, at an energy cost of 3.6 GJ/ton. Over 510 h of continuous operation, it retains 94% of its initial capture capacity. ABSTRACT Solubility and oxygen sensitivity limit the use of dissolved redox-active sorbents for electrochemical CO2 capture. We compared polyaniline (PANI) with four derivatives bearing electron-donating (OCH3, CH3) or electron-withdrawing (Cl, Br) groups in a membrane-electrode assembly. Half-wave potentials ranged from 0.37 V (PANI-OCH3) to 0.79 V (PANI-Br) versus RHE in 0.5 M H2SO4. At 50 mA/cm2 in simulated flue gas (4% CO2, 5% O2), PANI-Br captured 33% of the CO2 fed during the capture step at 3.6 GJ/ton (91% peak removal; 15% over the full capture-release cycle). Lowering the gas flow increased capture efficiency to 55% at 4.8 GJ/ton and 92% at 5.9 GJ/ton. At 7.5 sccm, the cell retained 94% of its initial capture capacity over 510 h while energy cost rose from 2.3 to 5.8 GJ/ton (average 4.6 GJ/ton). Adding 5% O2 lowered the release-to-capture ratio by 50%-60% for the OCH3 and CH3 derivatives and unsubstituted PANI, and by 10% for the Cl derivative. PANI-Br retained its oxygen-free ratio within measurement uncertainty. Rotating ring-disk electrode measurements detected oxygen reduction for PANI-Br, PANI-H, PANI-OCH3, and Vulcan carbon. PANI-Br had the highest Coulombic efficiency in oxygen-free gas. The origin of its oxygen tolerance remains unresolved. We tested five ring-substituted polyanilines as solid redox-active electrodes for electrochemical CO2 capture at 50 mA cm-2. In simulated flue gas with 5% O2, the bromine-substituted polymer releases the same fraction of its captured CO2 as in O2-free gas, at an energy cost of 3.6 GJ/ton. Over 510 h of continuous operation, it retains 94% of its initial capture capacity. ABSTRACT Solubility and oxygen sensitivity limit the use of dissolved redox-active sorbents for electrochemical CO2 capture. We compared polyaniline (PANI) with four derivatives bearing electron-donating (OCH3, CH3) or electron-withdrawing (Cl, Br) groups in a membrane-electrode assembly. Half-wave potentials ranged from 0.37 V (PANI-OCH3) to 0.79 V (PANI-Br) versus RHE in 0.5 M H2SO4. At 50 mA/cm2 in simulated flue gas (4% CO2, 5% O2), PANI-Br captured 33% of the CO2 ",
+   "source": "rss",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "A Wet-Adhesion and Ion-Exclusion Interphase for Durable Seawater Electrolysis",
+   "link": "https://doi.org/10.1002/adma.76133",
+   "doi": "10.1002/adma.76133",
+   "date": "2026-12-23T07:36:58+00:00",
+   "abstract": "A universal interfacial strategy employs a carboxylated polypyrrole interlayer as a dual chemical binder and anion shield. This design enables an electrode with robust integrity and chloride repellence, achieving over 500 h of stable seawater electrolysis at ampere-level currents and establishing a paradigm for durable electrocatalysis beyond pure water. ABSTRACT Water splitting using seawater and offshore wind power offers a promising pathway for sustainable hydrogen production. However, such electrolysis is constrained by the catastrophic failure of the buried catalyst-substrate interface, where gas evolution and corrosive ions induce severe delamination and corrosion. Here, we design a multifunctional polypyrrole-based interphase to mimicking marine wet-adhesion and mangrove ion-exclusion, leading to a durable conductive adhesive that anchors the catalyst while blocking chloride penetration via steric and electrostatic repulsion. Such engineered NiFe layered double hydroxide electrode sustains ampere-level current densities for over 500 h with negligible degradation. Operando analyses confirm enhanced mechanical integrity, corrosion resistance, and local catalytic activity. Because this stabilization mechanism is decoupled from specific catalytic chemistry, our approach offers a universal, generalizable interfacial engineering strategy for diverse electrocatalytic processes operating in harsh, corrosive environments. A universal interfacial strategy employs a carboxylated polypyrrole interlayer as a dual chemical binder and anion shield. This design enables an electrode with robust integrity and chloride repellence, achieving over 500 h of stable seawater electrolysis at ampere-level currents and establishing a paradigm for durable electrocatalysis beyond pure water. ABSTRACT Water splitting using seawater and offshore wind power offers a promising pathway for sustainable hydrogen production. However, such electrolysis is constrained by the catastrophic failure of the buried catalyst-substrate interface, where gas evolution and corrosive ions induce severe delamination and corrosion. Here, we design a multifunctional polypyrrole-based interphase to mimicking marine wet-adhesion and mangrove ion-exclusion, leading to a durable conductive adhesive that anchors the catalyst while blocking chloride penetration via steric and electrostatic repulsion. Such engineered NiFe layered double hydroxide electrode sustains ampere-level current densities for over 500 ",
+   "source": "rss",
+   "reactions": [
+    "HER/HOR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "A Polarity-Decoupled Janus Shield for Zn(101) Epitaxy in Ultradurable Zinc-Iodine Batteries",
+   "link": "https://doi.org/10.1002/adma.76201",
+   "doi": "10.1002/adma.76201",
+   "date": "2026-12-23T07:31:50+00:00",
+   "abstract": "An anserine-enabled Janus interface decouples the intertwined failures of zinc-iodine full cells. Its inner layer directs uniform Zn (101) nucleation and ordered epitaxial growth through facet-selective adsorption and controlled Zn2+ migration, while its outer steric-electrostatic shield excludes free water, suppresses corrosion and hydrogen evolution, and restrains polyiodide shuttling for durable cycling. ABSTRACT Aqueous zinc-iodine batteries suffer from dendritic Zn growth, hydrogen evolution, and polyiodide shuttling. Conventional Zn (002)-oriented deposition strategies become unstable at high areal capacities, causing irregular deposition, lattice distortion, degraded rate capability, and reduced Coulombic efficiency. Here, a Janus interfacial shield based on molecular polarity decoupling, constructed by anserine (Ans) identified through large language model (LLM)-guided screening, that provides bidirectional protection at the Zn/electrolyte interface. On its inner face, Ans selectively adsorbs on Zn (002) and Zn (100) planes, elevating their nucleation barriers, suppressing their growth and redirecting Zn2+ flux toward compact Zn (101)-oriented epitaxial growth. On its outer face, the steric-electrostatic barrier repels active H2O to suppress the hydrogen evolution reaction (HER) and impedes polyiodide (I3- and I5-) crossover. Consequently, Zn||Zn symmetric cells operate stably for 7190 h at 1 mA cm-2/1 mAh cm-2 and 2,500 h at 5 mA cm-2/5 mAh cm-2. Zn||I2 full cells sustain 10 000 cycles at 0.5 A g-1 and deliver 55 000 cycles even at 5 A g-1 with an ultralow capacity decay of 0.0000448% per cycle. This Janus molecular design integrates crystallographic regulation with bidirectional interfacial protection in high-rate and ultradurable zinc-iodine batteries. An anserine-enabled Janus interface decouples the intertwined failures of zinc-iodine full cells. Its inner layer directs uniform Zn (101) nucleation and ordered epitaxial growth through facet-selective adsorption and controlled Zn2 + migration, while its outer steric-electrostatic shield excludes free water, suppresses corrosion and hydrogen evolution, and restrains polyiodide shuttling for durable cycling. ABSTRACT Aqueous zinc-iodine batteries suffer from dendritic Zn growth, hydrogen evolution, and polyiodide shuttling. Conventional Zn (002)-oriented deposition strategies become unstable at high areal capacities, causing irregular deposition, lattice distortion, degraded rate capability, and r",
+   "source": "rss",
+   "reactions": [
+    "HER/HOR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Applied Catalysis B: Environ. Energy",
+   "title": "Selective d-p Orbital Coupling with ⁎OOH Enables Cooperative Adsorbate Evolution and Lattice Oxygen Mechanisms for Anion Exchange Membrane Water Electrolysis",
+   "link": "https://doi.org/10.1016/j.apcatb.2026.127967",
+   "doi": "10.1016/j.apcatb.2026.127967",
+   "date": "2026-12-23T08:20:22Z",
    "abstract": "",
+   "source": "crossref",
+   "reactions": [
+    "HER/HOR",
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Applied Catalysis B: Environ. Energy",
+   "title": "Redox-driven surface reconstruction for activating perovskite catalysts in solid oxide electrochemical cells",
+   "link": "https://doi.org/10.1016/j.apcatb.2026.127933",
+   "doi": "10.1016/j.apcatb.2026.127933",
+   "date": "2026-12-22T00:27:08Z",
+   "abstract": "Activating and stabilizing perovskite oxides for oxygen electrocatalysis is important for advancing solid oxide electrochemical cell (SOC) technology. Here, we show that a controlled redox-driven surface reconstruction can significantly enhance the electrochemical performance and durability of perovskite oxygen electrodes. The redox treatment, comprising treatment under a reducing atmosphere followed by reoxidation, is applied to widely used electrode materials, including lanthanum strontium ferrite (LSF), lanthanum strontium cobalt ferrite (LSCF), and lanthanum strontium cobaltite (LSC), leading to up to a factor five decrease in polarization resistance and improved performance in both fuel cell and electrolysis modes. Combined electrochemical measurements, surface characterization, and thermodynamic analysis reveal that the redox process induces surface modifications, including changes in average B-site cation oxidation states and a partial decomposition of the surface. These changes are associated with enhanced oxygen reduction and evolution activity. The resulting multiphase surface is intrinsically more active than the as-prepared single-phase perovskite. This work establishes a general and effective strategy to exploit thermodynamically driven surface reconstruction for activating perovskite catalysts, providing new opportunities for the design of high-performance SOC electrodes.",
+   "source": "crossref",
+   "first_seen": "2026-12-23",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Chem Catalysis",
+   "title": "Synergistic electronic and structural modulation of IrO2 by Mn-Ga co-doping for superior bifunctional oxygen electrocatalysis",
+   "link": "https://doi.org/10.1016/j.checat.2026.101963",
+   "doi": "10.1016/j.checat.2026.101963",
+   "date": "2026-12-23T00:00:00+00:00",
+   "abstract": "Synergistic Mn-Ga co-doping endows rutile IrO2 with modulated electronic configuration and strengthened lattice stability. Benefiting from dual-role contributions of Ga and Mn, Mn/Ga-IrO2 exhibits outstanding bifunctional oxygen electrocatalysis and enables high-performance, long-lifespan rechargeable zinc-air batteries.",
+   "source": "rss",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Chem. Commun.",
+   "title": "Cyanamido-bridged dinuclear cyclometalated iridium complexes prepared by azide addition to isocyanide precursors",
+   "link": "https://doi.org/10.1039/d6cc07089b",
+   "doi": "10.1039/d6cc07089b",
+   "date": "2026-12-23T17:24:00Z",
+   "abstract": "Bis-cyclometalated iridium complexes with isocyanide ancillary ligands react with sodium azide to furnish phosphorescent diiridium cyanamido-bridged products.",
+   "source": "crossref",
+   "reactions": [],
+   "materials": [
+    "dual-atom"
+   ],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": true
+  },
+  {
+   "journal": "Chem. Commun.",
+   "title": "An interfacial electronic modulation strategy at crystalline RuO 2 heterointerfaces supported by cubic Co 3 O 4 for acidic oxygen evolution catalysts",
+   "link": "https://doi.org/10.1039/d6cc05654g",
+   "doi": "10.1039/d6cc05654g",
+   "date": "2026-12-23T12:50:10Z",
+   "abstract": "An interface-engineered RuO 2 @Co 3 O 4 heterostructure fabricated via a molten-salt method delivers remarkable electrocatalytic performance for the acidic oxygen evolution reaction.",
+   "source": "crossref",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Energy Environ. Sci.",
+   "title": "Interstitial oxygen doping transforms Pt degradation into activity boost in fuel cells",
+   "link": "https://doi.org/10.1039/d6ee06503a",
+   "doi": "10.1039/d6ee06503a",
+   "date": "2026-12-23T14:53:24Z",
+   "abstract": "In situ interstitial oxygen doping during stationary fuel cell operation modulates the electronic structure of Pt and enhances its intrinsic oxygen reduction activity, helping offset the loss of active surface area.",
+   "source": "crossref",
+   "reactions": [
+    "ORR/OER"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "JACS",
+   "title": "Revealing Phase-Controlled Surface Structure in PtNi Nanocatalysts via In Situ Gas-Cell Transmission Electron Microscopy",
+   "link": "https://doi.org/10.1021/jacs.6c19877",
+   "doi": "10.1021/jacs.6c19877",
+   "date": "2026-12-22T22:02:00Z",
+   "abstract": "Abstract The rational design of catalysts capable of efficiently utilizing CO2 is critical for sustainable chemical processes. The Superdry reforming of methane (Super-DRM), which couples dry reforming of methane (DRM) with the reverse water-gas shift (RWGS) reactions, offers a promising route to maximize CO2 conversion. Modulating the crystal phase of nanocatalysts offers a powerful strategy to enhance catalytic performance, yet the relationship between bulk phase and catalytic behavior remains poorly understood. A significant obstacle in resolving this issue is obtaining atomic-level insights into the surface structure of phase-controlled catalysts under reaction conditions. In this study, we employ in situ gas-cell transmission electron microscopy to investigate the surface structure of faceted PtNi nanoparticles during Super-DRM at a moderate temperature (550 °C). Atomic-resolution in situ observations reveal that the reaction environment induces pronounced nickel segregation and subsequent coke formation on the surface of disordered A1-PtNi nanoparticles. In contrast, the ordered L10 phase exhibits remarkable resistance to such segregation on its {111} facets. This structural rigidity effectively suppresses coke formation and reduces the apparent CH4 activation energy by ∼27 kJ/mol compared to the disordered phase. Complemented by in situ spectroscopy and density functional theory (DFT) calculations, our findings demonstrate that the bulk crystal ordering acts as an anchor for surface structures, governing the catalytic behaviors. This study unveils a direct atomic-level link between crystal ordering, surface reconstruction, and catalytic performance, offering valuable design principles for robust intermetallic catalysts in CO2 utilization.",
+   "source": "crossref",
+   "reactions": [],
+   "materials": [
+    "intermetallic"
+   ],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "JACS",
+   "title": "Aryl Selenoureas Establish a Predictive Framework for Programmable Hydrogen Selenide Delivery",
+   "link": "https://doi.org/10.1021/jacs.6c22375",
+   "doi": "10.1021/jacs.6c22375",
+   "date": "2026-12-23T20:02:29Z",
+   "abstract": "Abstract Hydrogen selenide (H2Se) is a central reactive selenium species implicated in selenium metabolism, redox regulation, and selenoprotein biosynthesis, yet understanding its intrinsic chemical biology has been hindered by the lack of donors that enable predictable H2Se delivery. Here, we identify aryl selenoureas as a new class of H2Se donors that operate through a previously unrecognized tautomerization/E1cB elimination pathway, directly coupling HSe- release to carbodiimide formation. The sensitivity of this selenium-enabled transformation to N-H acidity provides a molecular handle for programming donor reactivity through electronic modification of the N-aryl substituent, affording H2Se release half-lives spanning approximately 5-100 h under physiological conditions. Donor reactivity exhibits strong Hammett correlations, establishing a quantitative structure-reactivity relationship that enables predictive control of H2Se release kinetics through rational molecular design. In contrast, structurally analogous thioureas remain inert under identical conditions, demonstrating that this elimination pathway is uniquely enabled by selenium. Beyond spontaneous H2Se release, the scaffold supports cyclization-driven activation and self-reporting donor architectures, highlighting its versatility. Cellular studies reveal pronounced release-rate-dependent antiproliferative activity and directly confirm intracellular H2Se generation by fluorescence imaging. Collectively, these findings establish a selenium-specific framework for predictable H2Se delivery while underscoring the fundamentally distinct reactivity of sulfur and selenium, cautioning against assumptions of analogous chemical biology. By identifying the structural and electronic determinants governing H2Se release from selenoureas, this work also provides a foundation for evaluating the contribution of H2Se to the diverse biological activities reported for this important class of medicinally relevant organoselenium compounds.",
    "source": "crossref",
    "reactions": [
     "Urea/C-N"
@@ -416,14 +439,30 @@
   },
   {
    "journal": "Small",
-   "title": "Unraveling the Synergistic Effects of Donor-Acceptor HOF Architecture and Interfacial Linkages in Pyrene-HOF/TpTt-COF Heterojunctions for Photocatalytic H2O2 Production",
-   "link": "https://doi.org/10.1002/smll.77308",
-   "doi": "10.1002/smll.77308",
-   "date": "2026-12-22T07:54:32+00:00",
-   "abstract": "The covalently linked pyrene-based HOF/TpTt-COF heterojunction (TCPP-DBpy-HOF), designed via donor-acceptor and inkages engineering, promotes charge separation and lowers energy barriers, achieving an exceptional photocatalytic H2O2 production rate of 13.715 mmol·h-1·g-1. ABSTRACT Integrating donor-acceptor (D-A) structural design with interfacial linkage engineering offers a promising yet challenging strategy for developing highly efficient metal-free photocatalysts. Here, we report two D-A pyrene-based hydrogen-bonded organic frameworks (TCPP-DBpy-HOF and TCPP-Bpyd-HOF) and their covalent/non-covalent heterojunctions with TpTt-COF for photocatalytic H2O2 production. Systematic evaluations reveal that the covalently linked TCPP-DBpy-HOF heterojunction exhibits a 3-fold enhancement in H2O2 generation compared to the non-covalent counterpart, yielding up to 13.72 mmol·h-1·g-1. Theoretical and experimental analyses demonstrate that the synergistic effect of donor-acceptor (D-A) structural design with interfacial linkage engineering plays critical roles in regulating band gap, light absorption, luminescence, carrier density, and charge mobility. Consequently, the covalently linked TCPP-DBpy-HOF heterojunction substantially promotes spatial charge separation and transfer, thereby greatly enhancing the overall photocatalytic efficiency for H2O2 generation. This study provides foundational principles for designing interface-tailored metal-free heterojunctions for sustainable solar-to-chemical conversion. The covalently linked pyrene-based HOF/TpTt-COF heterojunction (TCPP-DBpy-HOF), designed via donor-acceptor and inkages engineering, promotes charge separation and lowers energy barriers, achieving an exceptional photocatalytic H2O2 production rate of 13.715 mmol·h-1·g-1. ABSTRACT Integrating donor-acceptor (D-A) structural design with interfacial linkage engineering offers a promising yet challenging strategy for developing highly efficient metal-free photocatalysts. Here, we report two D-A pyrene-based hydrogen-bonded organic frameworks (TCPP-DBpy-HOF and TCPP-Bpyd-HOF) and their covalent/non-covalent heterojunctions with TpTt-COF for photocatalytic H2O2 production. Systematic evaluations reveal that the covalently linked TCPP-DBpy-HOF heterojunction exhibits a 3-fold enhancement in H2O2 generation compared to the non-covalent counterpart, yielding up to 13.72 mmol·h-1·g-1. Theoretical and experimental analyses demonstrate that the synergistic effect of donor-",
-   "source": "rss",
+   "title": "Triphasic Interfacial Cascade Catalysis Enables Ampere-Level H 2 and Formate Co-Production via Glycerol Electrooxidation Coupled With Hybrid Water Electrolysis",
+   "link": "https://doi.org/10.1002/smll.77392",
+   "doi": "10.1002/smll.77392",
+   "date": "2026-12-23T14:26:51Z",
+   "abstract": "ABSTRACT Glycerol electrooxidation significantly circumvents the oxygen-evolving kinetic bottleneck and establishes an efficient synergistic paradigm with cathodic hydrogen evolution, enabling the co-production of hydrogen and high-value chemicals. Nevertheless, most non-noble catalysts still suffer from large electrolytic voltages for hydrogen production and low formate selectivity at large current density. Here we propose a triphasic metallic nano-heterojunction catalyst (Co 2 N/MoO 2 /Ni 3 N) that delivers 100 mA cm -2 at 1.30 V with 94.7% Faradaic efficiency for glycerol-to-formate electrosynthesis, alongside an ultralow hydrogen-evolving overpotential of 54 mV at 100 mA cm -2 . Inspiringly, this electrocatalyst can readily ameliorate hybrid water splitting at 500 mA cm -2 with 1.51 V, surpassing most biomass-upgrading-assisted water electrolyzers reported hitherto. Remarkably, in a flow cell electrolyzer, this bifunctional catalyst achieves an industrial current density of 1 A cm -2 at 1.82 V with superb stability. Multiple operando spectroscopic analyses confirm that glycerol electrooxidation proceeds via an oxyhydroxide-mediated indirect oxidation pathway at elevated potentials and a direct oxidation mechanism involving OH* species at low potentials. Complementary theoretical calculations demonstrate that Co 2 N/Ni 3 N interface facilitates the conversion of glycerol to glyceraldehyde alongside water dissociation and hydrogen adsorption, MoO 2 /Ni 3 N promotes glyceraldehyde oxidation to glycerate, and Co 2 N/Ni 3 N further transforms glycerate to glycorate and ultimately to formate, signifying a cascade mechanism.",
+   "source": "crossref",
    "reactions": [
-    "ORR/OER"
+    "HER/HOR"
+   ],
+   "materials": [],
+   "starred": false,
+   "date_unknown": false,
+   "electro_unverified": false
+  },
+  {
+   "journal": "Small",
+   "title": "Broad-Temperature-Range-Adaptive Proton Conduction in PEMs for Water Electrolysis",
+   "link": "https://doi.org/10.1002/smll.77420",
+   "doi": "10.1002/smll.77420",
+   "date": "2026-12-23T15:02:36Z",
+   "abstract": "ABSTRACT Proton exchange membrane (PEM) water electrolysis that operates over a wide temperature range is highly demanded for practical applications. However, achieving stable and efficient operation across such a broad temperature window using a single PEM remains highly challenging due to the intrinsic limitations of PEMs. In this study, we precisely tailor the membrane pore size and pore-wall chemical environment to achieve temperature-adaptive proton conduction in PEMs for efficient water electrolysis from 20°C to 120°C. Through in situ molecular weaving of 1D flexible sulfonated poly(ether ether ketone) chains into a 3D rigid polyamide network, and by tuning monomer configurations and ratios, we fabricate PEMs with well-defined pore sizes from 1.5 to 0.4 nm, accompanied by progressively increased polar group density and enhanced pore-wall hydrophilicity. At membrane pore size of 0.6 nm, the moderate confinement yields the highest short hydrogen bond (SHB) proportion (63.7%) and a bound-water-dominated state. The SHB-rich network accelerates proton hopping from 20°C to 100°C, while bound water preserves network continuity and sustains proton conduction from 100°C to 120°C. Accordingly, the PEM exhibits proton conductivity at the 10 2 mS/cm level from 20°C to 120°C and delivers exceptional electrolysis performance.",
+   "source": "crossref",
+   "reactions": [
+    "HER/HOR"
    ],
    "materials": [],
    "starred": false,
@@ -434,88 +473,148 @@
  "unresolved_note": "초록을 아직 못 받아 키워드 판정을 못 한 오늘 신규 논문(제목만). 제목으로 직접 판단할 것.",
  "unresolved": [
   {
+   "journal": "Advanced Materials",
+   "title": "Correction to “Giant Nonequilibrium Valley Control via Spin-Selective Hot-Carrier Transfer in an Antiferromagnetic van der Waals Stack”",
+   "doi": "10.1002/adma.76245",
+   "date": "2026-12-23T08:00:36+00:00"
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Correction to “Synergistic Control of Radiative Decay and Exciton Splitting Dynamics for Efficient Organic Solar Cells Processed by Non-Halogenated Solvent”",
+   "doi": "10.1002/adma.76217",
+   "date": "2026-12-23T08:00:34+00:00"
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Correction to “High Iontronic Performance in Organic Electrochemical Transistors Enabled by Intramolecular Noncovalent Interactions”",
+   "doi": "10.1002/adma.76228",
+   "date": "2026-12-23T07:45:18+00:00"
+  },
+  {
    "journal": "Advanced Functional Materials",
-   "title": "Correction to “A Stretchable Soft Pump Driven by a Heterogeneous Dielectric Elastomer Actuator”",
-   "doi": "10.1002/adfm.80399",
-   "date": "2026-12-22T07:52:31+00:00"
+   "title": "Correction to “Development of Multifunctional Smart Polymeric Material for Emerging Applications”",
+   "doi": "10.1002/adfm.80277",
+   "date": "2026-12-23T08:52:44+00:00"
   },
   {
    "journal": "Nature",
-   "title": "Job satisfaction trends need a closer look",
-   "doi": "10.1038/d41586-026-04182-w",
-   "date": "2026-12-22T00:00:00+00:00"
+   "title": "Squeaky sneakers and a big Schrödinger’s cat - the Nature Podcast highlights of 2026",
+   "doi": "10.1038/d41586-026-03924-0",
+   "date": "2026-12-23T00:00:00+00:00"
   },
   {
    "journal": "Nature",
-   "title": "What is the function of consciousness? The answer could shape AI",
-   "doi": "10.1038/d41586-026-04185-7",
-   "date": "2026-12-22T00:00:00+00:00"
+   "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+   "doi": "10.1038/s41586-026-11569-2",
+   "date": "2026-12-23T00:00:00+00:00"
   },
   {
    "journal": "Nature",
-   "title": "Scientific responsibility does not end at publication",
-   "doi": "10.1038/d41586-026-04183-9",
-   "date": "2026-12-22T00:00:00+00:00"
+   "title": "Defective human somitogenesis in the absence of HOX genes",
+   "doi": "10.1038/s41586-026-11564-7",
+   "date": "2026-12-23T00:00:00+00:00"
   },
   {
    "journal": "Nature",
-   "title": "Journals mustn’t penalize authors who use AI for language support",
-   "doi": "10.1038/d41586-026-04184-8",
-   "date": "2026-12-22T00:00:00+00:00"
+   "title": "Improving our historical record",
+   "doi": "10.1038/d41586-026-04093-w",
+   "date": "2026-12-23T00:00:00+00:00"
   },
   {
    "journal": "Nature",
-   "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
-   "doi": "10.1038/d41586-026-04177-7",
-   "date": "2026-12-21T00:00:00+00:00"
+   "title": "Climate change is causing more clouds to form at night - amplifying global warming",
+   "doi": "10.1038/d41586-026-04180-y",
+   "date": "2026-12-23T00:00:00+00:00"
   },
   {
-   "journal": "Nature Energy",
-   "title": "Publisher Correction: Resilience implications of consumer energy resources control",
-   "doi": "10.1038/s41560-026-02193-5",
-   "date": "2026-12-22T00:00:00+00:00"
+   "journal": "Nature",
+   "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "doi": "10.1038/s41586-026-11573-6",
+   "date": "2026-12-23T00:00:00+00:00"
   },
   {
-   "journal": "Chem. Soc. Rev.",
-   "title": "Molecular and nanoplatform design for targeted and controlled chemiluminescence-mediated photodynamic therapy",
-   "doi": "10.1039/d6cs01028h",
-   "date": "2026-12-22T11:47:42Z"
+   "journal": "Nature",
+   "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+   "doi": "10.1038/d41586-026-03321-7",
+   "date": "2026-12-23T00:00:00+00:00"
   },
   {
-   "journal": "Chem. Soc. Rev.",
-   "title": "Stimuli-responsive adaptivity in MOFs and COFs: mechanisms, design principles, and emerging applications",
-   "doi": "10.1039/d6cs01010e",
-   "date": "2026-12-22T18:17:08Z"
+   "journal": "Advanced Materials",
+   "title": "Wafer-Scale Multidimensional-Topology COFs for Highly Reliable Neuromorphic Electronics (Adv. Mater. 72/2026)",
+   "doi": "10.1002/adma.76065",
+   "date": "2026-12-23T16:54:55Z"
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Issue Information",
+   "doi": "10.1002/adma.76069",
+   "date": "2026-12-23T16:54:55Z"
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Turning Nd-Fe-B Swarf Into High-Value Bulk Feedstocks via Sustainable Hydrogen Plasma: From Rare-Earth Oxides to Metals and Hydrides (Adv. Mater. 72/2026)",
+   "doi": "10.1002/adma.76066",
+   "date": "2026-12-23T16:54:55Z"
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Charge-Trapping Bi-Modal Heterogeneous Triboelectric Films for Cardiovascular Implants in Liquid Environments (Adv. Mater. 72/2026)",
+   "doi": "10.1002/adma.76068",
+   "date": "2026-12-23T16:54:55Z"
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Healable Thermoset Elastomeric Materials for Passive Radiative Cooling (Adv. Mater. 72/2026)",
+   "doi": "10.1002/adma.76064",
+   "date": "2026-12-23T16:54:55Z"
+  },
+  {
+   "journal": "Advanced Materials",
+   "title": "Transforming Pathological H 2 S Into a Photodynamic Amplifier: In Vivo Formation of Bi 2 O 2 CO 3 @Bi 2 S 3 Heterojunction for Microenvironment-Adaptive Periodontitis Treatment (Adv. Mater. 72/2026)",
+   "doi": "10.1002/adma.76067",
+   "date": "2026-12-23T16:54:55Z"
+  },
+  {
+   "journal": "Advanced Science",
+   "title": "Self-Propelled HPB@Lip@AB Nanomotors Ameliorate Dry Eye Disease (Adv. Sci. 71/2026)",
+   "doi": "10.1002/advs.79145",
+   "date": "2026-12-23T15:04:25Z"
+  },
+  {
+   "journal": "Advanced Science",
+   "title": "Issue Information: (Adv. Sci. 71/2026)",
+   "doi": "10.1002/advs.79149",
+   "date": "2026-12-23T15:04:25Z"
+  },
+  {
+   "journal": "Advanced Science",
+   "title": "Spray-Dried mRNA-LNP Powder Enabling Multi-Route Delivery With 3-Year Refrigerated Stability (Adv. Sci. 71/2026)",
+   "doi": "10.1002/advs.79147",
+   "date": "2026-12-23T15:04:25Z"
+  },
+  {
+   "journal": "Advanced Science",
+   "title": "Large Oncosomes Induce Pro-Metastatic Stromal-Myeloid Reprogramming (Adv. Sci. 71/2026)",
+   "doi": "10.1002/advs.79146",
+   "date": "2026-12-23T15:04:25Z"
+  },
+  {
+   "journal": "Advanced Science",
+   "title": "Programmable Paracrine-Mimetic Microneedle System for Temporal Regulation of Cardiac Repair (Adv. Sci. 71/2026)",
+   "doi": "10.1002/advs.79148",
+   "date": "2026-12-23T15:04:25Z"
+  },
+  {
+   "journal": "Chemical Science",
+   "title": "Intrinsically fluorescent amphiphiles reveal metastable intermediates in supramolecular aggregation pathways",
+   "doi": "10.1039/d6sc07612b",
+   "date": "2026-12-23T17:12:45Z"
   },
   {
    "journal": "Chem. Commun.",
-   "title": "Contents list",
-   "doi": "10.1039/d6cc90420c",
-   "date": "2026-12-22T12:14:00Z"
-  },
-  {
-   "journal": "Chem. Commun.",
-   "title": "Divergent self-assembly of a naphthalene diimide-terpyridine derivative for nanostructural control and charge-transfer mediated nanoscopic conductivity",
-   "doi": "10.1039/d6cc06712c",
-   "date": "2026-12-22T08:23:28Z"
-  },
-  {
-   "journal": "Chem. Commun.",
-   "title": "Back cover",
-   "doi": "10.1039/d6cc90421a",
-   "date": "2026-12-22T12:22:41Z"
-  },
-  {
-   "journal": "Chem. Commun.",
-   "title": "Front cover",
-   "doi": "10.1039/d6cc90419j",
-   "date": "2026-12-22T12:13:42Z"
-  },
-  {
-   "journal": "Nature",
-   "title": "Daily briefing: What’s holding back CRISPR?",
-   "doi": "10.1038/d41586-026-04159-9",
-   "date": "2026-12-21T10:11:54Z"
+   "title": "Phase-adapted dual-phase ratiometric fluorescence platform for on-site monitoring of gas-liquid partitioning sulfides",
+   "doi": "10.1039/d6cc07148a",
+   "date": "2026-12-23T15:51:51Z"
   },
   {
    "journal": "Nature",
@@ -572,196 +671,16 @@
    "date": "2026-12-21T10:06:49Z"
   },
   {
-   "journal": "Nature",
-   "title": "An atlas of connections in the mouse brain at a single-neuron resolution",
-   "doi": "10.1038/d41586-026-03690-z",
-   "date": "2026-12-21T09:02:57Z"
+   "journal": "Nature Communications",
+   "title": "Metastability-enabled nanostructure design for superior strength and thermal stability in additively manufactured alloys",
+   "doi": "10.1038/s41467-026-80716-0",
+   "date": "2026-12-22T23:15:50Z"
   },
   {
    "journal": "Nature Communications",
-   "title": "Computer vision and the promise of a new era of data-driven planetary science",
-   "doi": "10.1038/s41467-026-80542-4",
-   "date": "2026-12-22T10:06:59Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Electric vehicles accelerate pavement damage but deliver net climate and cost benefits",
-   "doi": "10.1038/s41467-026-79087-3",
-   "date": "2026-12-22T15:18:36Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis",
-   "doi": "10.1038/s41467-026-79343-6",
-   "date": "2026-12-22T10:03:04Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Beyond methodological gaps, financial and societal barriers to aquatic eDNA deployment need to be addressed",
-   "doi": "10.1038/s41467-026-80379-x",
-   "date": "2026-12-22T09:14:07Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "SimMOF: AI agent for automated MOF simulations",
-   "doi": "10.1038/s41467-026-80768-2",
-   "date": "2026-12-22T14:35:44Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Decoding autosomal random monoallelic expression in mouse olfactory sensory neurons by allele-specific single-cell multi-omic sequencing",
-   "doi": "10.1038/s41467-026-80637-y",
-   "date": "2026-12-22T12:44:23Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "A mobile ULF magnetoelectric antenna array with record-long-distance communication in cross-medium mine environment",
-   "doi": "10.1038/s41467-026-80526-4",
-   "date": "2026-12-22T14:04:47Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "A human fetal female reproductive tract atlas reveals central roles of mesenchymal signaling during organogenesis",
-   "doi": "10.1038/s41467-026-80306-0",
-   "date": "2026-12-22T15:58:55Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension",
-   "doi": "10.1038/s41467-026-80539-z",
-   "date": "2026-12-22T12:05:24Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit",
-   "doi": "10.1038/s41467-026-80334-w",
-   "date": "2026-12-22T05:24:27Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Sociodemographic disparities and childhood correlates of loneliness across 22 countries",
-   "doi": "10.1038/s41467-026-81274-1",
-   "date": "2026-12-22T06:52:56Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Effective strategies to control a large chikungunya fever outbreak in China",
-   "doi": "10.1038/s41467-026-80681-8",
-   "date": "2026-12-22T14:13:18Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "An intelligent vision sensor for hyperspectral imaging and computing",
-   "doi": "10.1038/s41467-026-79883-x",
-   "date": "2026-12-22T09:42:44Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Agricultural productivity augmented by market access can conserve Amazonian tropical forests",
-   "doi": "10.1038/s41467-026-79952-1",
-   "date": "2026-12-22T19:19:33Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Molecular architecture and activation mechanism of the Vpb4Ea1 insecticidal protein from Bacillus thuringiensis",
-   "doi": "10.1038/s41467-026-81372-0",
-   "date": "2026-12-22T00:53:33Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Cumulative dams shape the scaling relationship between river water transit time and sediment concentration",
-   "doi": "10.1038/s41467-026-81319-5",
-   "date": "2026-12-22T15:56:28Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Flexible sensitive PtSe2 photodetector array with GHz bandwidth and wide operational temperature range",
-   "doi": "10.1038/s41467-026-80742-y",
-   "date": "2026-12-22T04:33:29Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Gap-intercalated contacts enable high-gain two-dimensional analog transistors",
-   "doi": "10.1038/s41467-026-81301-1",
-   "date": "2026-12-21T23:04:21Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Robust tungsten alloy lattices fabricated by direct ink writing",
-   "doi": "10.1038/s41467-026-81206-z",
-   "date": "2026-12-22T15:42:02Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Unravelling the processes controlling pollen formation and functions with cross-species comparative analysis",
-   "doi": "10.1038/s41467-026-80148-w",
-   "date": "2026-12-22T12:08:02Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Robust pinning of liquid metal on textile fibrous yarns for on-demand wearable electronic applications",
-   "doi": "10.1038/s41467-026-81201-4",
-   "date": "2026-12-22T04:16:30Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Locking RNA-binding proteins using macrocyclic peptides as a strategy for antibiotic development",
-   "doi": "10.1038/s41467-026-81100-8",
-   "date": "2026-12-22T10:34:52Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "What photocurrent versus effective voltage tells us about charge generation in organic solar cells",
-   "doi": "10.1038/s41467-026-79944-1",
-   "date": "2026-12-22T15:41:55Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis",
-   "doi": "10.1038/s41467-026-81371-1",
-   "date": "2026-12-21T23:55:23Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Replication initiation by the origin-binding protein UL9 in herpes simplex",
-   "doi": "10.1038/s41467-026-80597-3",
-   "date": "2026-12-22T07:48:05Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Boron-centered carboranyl radical-mediated alkene oxycarboranylation via radical-polar crossover",
-   "doi": "10.1038/s41467-026-81279-w",
-   "date": "2026-12-22T14:14:02Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Probiotic Lactobacillus xujianguonis alleviates experimental colitis via restoration of vitamin B6 and γ-linolenic acid metabolism",
-   "doi": "10.1038/s41467-026-80848-3",
-   "date": "2026-12-22T16:54:50Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Gene-targeted inducers of proximity that engage CBP/EP300 utilize their protein scaffolding and catalytic functions",
-   "doi": "10.1038/s41467-026-81224-x",
-   "date": "2026-12-22T07:48:25Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Mechanism of human NTCP inhibition by high-affinity inhibitor",
-   "doi": "10.1038/s41467-026-80910-0",
-   "date": "2026-12-22T15:41:32Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Large population sizes reduce growth and collateral sensitivity trade-offs during antibiotic resistance development in an antibiotic-specific manner",
-   "doi": "10.1038/s41467-026-80066-x",
-   "date": "2026-12-22T15:29:14Z"
-  },
-  {
-   "journal": "Nature Communications",
-   "title": "Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing",
-   "doi": "10.1038/s41467-026-80856-3",
-   "date": "2026-12-22T15:41:22Z"
+   "title": "Combined warming and drought accelerate microbial organic matter decomposition and suppress methanogenesis in peatlands",
+   "doi": "10.1038/s41467-026-80835-8",
+   "date": "2026-12-22T22:41:05Z"
   },
   {
    "journal": "Nature Materials",
@@ -788,100 +707,88 @@
    "date": "2026-12-22T10:17:32Z"
   },
   {
-   "journal": "ACS Nano",
+   "journal": "JACS",
    "title": "Issue Publication Information",
-   "doi": "10.1021/nnv020i050_2171942",
-   "date": "2026-12-22T14:23:42Z"
+   "doi": "10.1021/jav148i050_2172297",
+   "date": "2026-12-23T15:55:03Z"
   },
   {
-   "journal": "ACS Nano",
+   "journal": "JACS",
    "title": "Issue Editorial Masthead",
-   "doi": "10.1021/nnv020i050_2171943",
-   "date": "2026-12-22T14:23:27Z"
+   "doi": "10.1021/jav148i050_2172298",
+   "date": "2026-12-23T15:55:03Z"
   },
   {
    "journal": "ACS Nano",
-   "title": "References Are the Bricks That Make Up the Foundation of Your Paper",
-   "doi": "10.1021/acsnano.6c21189",
-   "date": "2026-12-22T14:23:44Z"
+   "title": "Correction to “Multivalent Interactions between Chaperone and Ribosome-Nascent Chain Complex Revealed by High-Speed AFM and MD Simulations”",
+   "doi": "10.1021/acsnano.6c06192",
+   "date": "2026-12-23T09:02:17Z"
   },
   {
-   "journal": "ACS Nano",
-   "title": "Correction to “Deep-Learning Inversion Maps Arbitrary Design Images to Low-Cost, Efficient Nanofabrication”",
-   "doi": "10.1021/acsnano.6c16136",
-   "date": "2026-12-22T15:55:11Z"
+   "journal": "Nano Letters",
+   "title": "Nano Letters Seed Grants, Round 3",
+   "doi": "10.1021/acs.nanolett.6c05818",
+   "date": "2026-12-23T14:59:01Z"
+  },
+  {
+   "journal": "Nano Letters",
+   "title": "Issue Editorial Masthead",
+   "doi": "10.1021/nlv026i050_2172593",
+   "date": "2026-12-23T14:59:06Z"
+  },
+  {
+   "journal": "Nano Letters",
+   "title": "Issue Publication Information",
+   "doi": "10.1021/nlv026i050_2172592",
+   "date": "2026-12-23T14:59:03Z"
   },
   {
    "journal": "Chem",
-   "title": "Modular assembly of metal-peptide torus links into dimeric tubes and a hexameric capsule",
-   "doi": "10.1016/j.chempr.2026.103380",
-   "date": "2026-12-22T15:57:45Z"
+   "title": "Multiple deuterium labeling of aliphatic C-H bonds via palladium-catalyzed iterative “heavy chain walking”",
+   "doi": "10.1016/j.chempr.2026.103375",
+   "date": "2026-12-23T16:04:08Z"
+  },
+  {
+   "journal": "Chem Catalysis",
+   "title": "Harnessing artificial intelligence in enzyme engineering for efficient biomanufacturing",
+   "doi": "10.1016/j.checat.2026.101902",
+   "date": "2026-12-23T16:04:12Z"
   },
   {
    "journal": "Applied Catalysis B: Environ. Energy",
-   "title": "Vacancy-directed fluorine backfilling accelerates hole transfer and reorganizes interfacial water for durable photoelectrochemical seawater oxidation",
-   "doi": "10.1016/j.apcatb.2026.127944",
-   "date": "2026-12-22T00:27:53Z"
-  },
-  {
-   "journal": "Applied Catalysis B: Environ. Energy",
-   "title": "Cyano-Bridged Zn0.5Cd0.5S Quantum-Dot/Carbon Nitride S-Scheme Heterojunction Enables Spatially Dual Redox Sites for Continuous Stoichiometric H2O2 Photosynthesis and Benzyl Alcohol Valorization",
-   "doi": "10.1016/j.apcatb.2026.127957",
-   "date": "2026-12-22T08:17:38Z"
-  },
-  {
-   "journal": "Applied Catalysis B: Environ. Energy",
-   "title": "Redox-driven surface reconstruction for activating perovskite catalysts in solid oxide electrochemical cells",
-   "doi": "10.1016/j.apcatb.2026.127933",
-   "date": "2026-12-22T00:27:08Z"
-  },
-  {
-   "journal": "Applied Catalysis B: Environ. Energy",
-   "title": "Hierarchical S-scheme heterostructure engineering enables spatial regulation of reactive oxygen species for deep photocatalytic mineralization of VOCs",
-   "doi": "10.1016/j.apcatb.2026.127959",
-   "date": "2026-12-22T17:07:59Z"
-  },
-  {
-   "journal": "Nano Energy",
-   "title": "A Self-Sustaining and Bidirectionally Interactive Implantable Platform Powered by Ultrasound",
-   "doi": "10.1016/j.nanoen.2026.112739",
-   "date": "2026-12-22T08:26:31Z"
-  },
-  {
-   "journal": "Nano Energy",
-   "title": "Defect-engineered polarity asymmetric memristor for higher order synaptic plasticity and pain-related neural signal recognition",
-   "doi": "10.1016/j.nanoen.2026.112744",
-   "date": "2026-12-22T17:52:09Z"
+   "title": "Vanadium Speciation Governs N2/N2O Selectivity in NH3-SCR over VOx/TiO2 Catalysts",
+   "doi": "10.1016/j.apcatb.2026.127964",
+   "date": "2026-12-23T19:35:02Z"
   },
   {
    "journal": "Energy Storage Materials",
-   "title": "What Limits Solid-State Sodium Metal Batteries: Electrolyte Transport, Interfacial Stability, or Full cell Integration?",
-   "doi": "10.1016/j.ensm.2026.105752",
-   "date": "2026-12-22T17:53:54Z"
+   "title": "Decoupled Bulk and Interfacial Chemistry via Flame-Retardant Quasi-Solid-State Electrolyte for High-Voltage Lithium Metal Batteries",
+   "doi": "10.1016/j.ensm.2026.105737",
+   "date": "2026-12-22T23:58:57Z"
   },
   {
    "journal": "Energy Storage Materials",
-   "title": "Multielement Doping and Spinel-Layered Integration Enable High-Capacity Li2MnO3 with Durable Cycling and Suppressed Voltage Decay",
-   "doi": "10.1016/j.ensm.2026.105743",
-   "date": "2026-12-22T17:53:50Z"
+   "title": "Overcoming Site-Dependent Limitations through Na Coordination Reconfiguration in Na4Fe3(PO4)2P2O7 Cathodes",
+   "doi": "10.1016/j.ensm.2026.105754",
+   "date": "2026-12-23T08:30:54Z"
   },
   {
    "journal": "Energy Storage Materials",
-   "title": "Harnessing dipole interactions in imine-based COF-modified PP separators for stable potassium metal batteries",
-   "doi": "10.1016/j.ensm.2026.105750",
-   "date": "2026-12-22T00:42:53Z"
+   "title": "Hierarchical-Structured Separators Regulate Interfacial Solvation Environment and Spatial Lithium Deposition toward Stable Lithium-Metal Batteries",
+   "doi": "10.1016/j.ensm.2026.105756",
+   "date": "2026-12-23T17:25:06Z"
   },
   {
    "journal": "Energy Storage Materials",
-   "title": "Tailoring a Multifunction-Coupled Polymer Protective Layer for Highly Reversible Zn Metal Anodes",
-   "doi": "10.1016/j.ensm.2026.105751",
-   "date": "2026-12-22T17:54:06Z"
+   "title": "Gradient Oxygen Vacancies Enabling Ultra-high Rate Performance in O3-type Sodium-ion Layered Oxide Cathodes",
+   "doi": "10.1016/j.ensm.2026.105757",
+   "date": "2026-12-23T19:43:17Z"
   },
   {
    "journal": "Energy Storage Materials",
-   "title": "Intermolecular Hydrogen-Bond Network in Organic Small-Molecule Anode Enables Fast-Charging, Durable and Low-Temperature-Tolerant Aqueous Proton Batteries",
-   "doi": "10.1016/j.ensm.2026.105753",
-   "date": "2026-12-22T17:15:06Z"
+   "title": "Li+ Coordination Environment Modulates Ionogel Phase Separation: Enabling Simultaneous Excellent Ion Transport and Mechanical Properties",
+   "doi": "10.1016/j.ensm.2026.105755",
+   "date": "2026-12-23T08:31:01Z"
   },
   {
    "journal": "Nature Chemical Engineering",
@@ -938,120 +845,120 @@
   "Nano Letters: RSS 403, 0건",
   "Joule: RSS 200, 68건",
   "Chem: RSS 200, 72건",
-  "Chem Catalysis: RSS 200, 18건",
+  "Chem Catalysis: RSS 200, 20건",
   "Applied Catalysis B: Environ. Energy: RSS 200, 100건",
-  "Nano Energy: RSS 200, 85건",
+  "Nano Energy: RSS 200, 86건",
   "Energy Storage Materials: RSS 200, 100건",
   "eScience: RSS 200, 67건",
   "Nature Chemical Engineering: RSS 200, 8건",
-  "Advanced Energy Materials: Crossref 200, 4건",
-  "Small: Crossref 200, 46건",
-  "Angewandte Chemie Int. Ed.: Crossref 200, 22건",
-  "Advanced Materials: Crossref 200, 13건",
-  "Advanced Functional Materials: Crossref 200, 28건",
-  "Advanced Science: Crossref 200, 47건",
-  "Chemical Science: Crossref 200, 9건",
-  "Chem. Soc. Rev.: Crossref 200, 5건",
-  "Energy Environ. Sci.: Crossref 200, 4건",
-  "Chem. Commun.: Crossref 200, 15건",
+  "Advanced Energy Materials: Crossref 200, 8건",
+  "Small: Crossref 200, 50건",
+  "Angewandte Chemie Int. Ed.: Crossref 200, 19건",
+  "Advanced Materials: Crossref 200, 44건",
+  "Advanced Functional Materials: Crossref 200, 57건",
+  "Advanced Science: Crossref 200, 54건",
+  "Chemical Science: Crossref 200, 14건",
+  "Chem. Soc. Rev.: Crossref 200, 6건",
+  "Energy Environ. Sci.: Crossref 200, 7건",
+  "Chem. Commun.: Crossref 200, 22건",
   "EES Catalysis: Crossref 200, 0건",
   "Science: Crossref 200, 0건",
   "Science Advances: Crossref 200, 0건",
-  "Nature: Crossref 200, 22건",
-  "Nature Communications: Crossref 200, 137건",
+  "Nature: Crossref 200, 21건",
+  "Nature Communications: Crossref 200, 114건",
   "Nature Materials: Crossref 200, 3건",
   "Nature Nanotechnology: Crossref 200, 1건",
   "Nature Catalysis: Crossref 200, 0건",
-  "Nature Energy: Crossref 200, 1건",
+  "Nature Energy: Crossref 200, 2건",
   "Nature Chemistry: Crossref 200, 3건",
   "Nature Synthesis: Crossref 200, 1건",
   "Nature Sustainability: Crossref 200, 0건",
-  "JACS: Crossref 200, 36건",
-  "ACS Catalysis: Crossref 200, 16건",
-  "ACS Energy Letters: Crossref 200, 5건",
-  "ACS Nano: Crossref 200, 28건",
-  "Nano Letters: Crossref 200, 15건",
+  "JACS: Crossref 200, 60건",
+  "ACS Catalysis: Crossref 200, 25건",
+  "ACS Energy Letters: Crossref 200, 6건",
+  "ACS Nano: Crossref 200, 47건",
+  "Nano Letters: Crossref 200, 26건",
   "Joule: Crossref 200, 0건",
-  "Chem: Crossref 200, 1건",
-  "Chem Catalysis: Crossref 200, 1건",
-  "Applied Catalysis B: Environ. Energy: Crossref 200, 9건",
+  "Chem: Crossref 200, 2건",
+  "Chem Catalysis: Crossref 200, 3건",
+  "Applied Catalysis B: Environ. Energy: Crossref 200, 10건",
   "Nano Energy: Crossref 200, 5건",
-  "Energy Storage Materials: Crossref 200, 13건",
+  "Energy Storage Materials: Crossref 200, 17건",
   "eScience: Crossref 200, 0건",
-  "National Science Review: Crossref 200, 1건",
+  "National Science Review: Crossref 200, 0건",
   "Nature Chemical Engineering: Crossref 200, 6건",
-  "Advanced Energy Materials: OpenAlex 200, 1건",
-  "Small: OpenAlex 200, 25건",
-  "Angewandte Chemie Int. Ed.: OpenAlex 200, 14건",
-  "Advanced Materials: OpenAlex 200, 9건",
-  "Advanced Functional Materials: OpenAlex 200, 15건",
-  "Advanced Science: OpenAlex 200, 46건",
+  "Advanced Energy Materials: OpenAlex 200, 0건",
+  "Small: OpenAlex 200, 26건",
+  "Angewandte Chemie Int. Ed.: OpenAlex 200, 7건",
+  "Advanced Materials: OpenAlex 200, 3건",
+  "Advanced Functional Materials: OpenAlex 200, 26건",
+  "Advanced Science: OpenAlex 200, 2건",
   "Chemical Science: OpenAlex 실패, 200건",
-  "Chem. Soc. Rev.: OpenAlex 200, 35건",
-  "Energy Environ. Sci.: OpenAlex 200, 61건",
-  "Chem. Commun.: OpenAlex 200, 189건",
+  "Chem. Soc. Rev.: OpenAlex 200, 39건",
+  "Energy Environ. Sci.: OpenAlex 200, 63건",
+  "Chem. Commun.: OpenAlex 실패, 200건",
   "EES Catalysis: OpenAlex 200, 31건",
   "Science: OpenAlex 200, 0건",
   "Science Advances: OpenAlex 200, 0건",
-  "Nature: OpenAlex 200, 5건",
-  "Nature Communications: OpenAlex 200, 88건",
+  "Nature: OpenAlex 200, 9건",
+  "Nature Communications: OpenAlex 200, 110건",
   "Nature Materials: OpenAlex 200, 1건",
   "Nature Nanotechnology: OpenAlex 200, 1건",
   "Nature Catalysis: OpenAlex 200, 0건",
   "Nature Energy: OpenAlex 200, 1건",
-  "Nature Chemistry: OpenAlex 200, 0건",
+  "Nature Chemistry: OpenAlex 200, 1건",
   "Nature Synthesis: OpenAlex 200, 0건",
   "Nature Sustainability: OpenAlex 200, 0건",
-  "JACS: OpenAlex 200, 17건",
-  "ACS Catalysis: OpenAlex 200, 6건",
+  "JACS: OpenAlex 200, 39건",
+  "ACS Catalysis: OpenAlex 200, 18건",
   "ACS Energy Letters: OpenAlex 200, 5건",
-  "ACS Nano: OpenAlex 200, 8건",
-  "Nano Letters: OpenAlex 200, 8건",
+  "ACS Nano: OpenAlex 200, 22건",
+  "Nano Letters: OpenAlex 200, 15건",
   "Joule: OpenAlex 200, 0건",
   "Chem: OpenAlex 200, 0건",
   "Chem Catalysis: OpenAlex 200, 0건",
-  "Applied Catalysis B: Environ. Energy: OpenAlex 200, 0건",
+  "Applied Catalysis B: Environ. Energy: OpenAlex 200, 2건",
   "Nano Energy: OpenAlex 200, 0건",
-  "Energy Storage Materials: OpenAlex 200, 0건",
+  "Energy Storage Materials: OpenAlex 200, 4건",
   "eScience: OpenAlex 200, 0건",
   "National Science Review: OpenAlex 200, 5건",
-  "Nature Chemical Engineering: OpenAlex 200, 1건",
-  "[진단] Advanced Energy Materials: 합계 39건 (rss 39, crossref 4, openalex 1) / 단독 수집: rss 35",
-  "[진단] Small: 합계 119건 (rss 110, crossref 46, openalex 25) / 단독 수집: rss 73, crossref 9",
-  "[진단] Angewandte Chemie Int. Ed.: 합계 107건 (rss 107, crossref 22, openalex 14) / 단독 수집: rss 85",
-  "[진단] Advanced Materials: 합계 13건 (rss 12, crossref 13, openalex 9) / 단독 수집: crossref 1",
-  "[진단] Advanced Functional Materials: 합계 28건 (rss 28, crossref 28, openalex 15)",
-  "[진단] Advanced Science: 합계 47건 (rss 47, crossref 47, openalex 46)",
-  "[진단] Chemical Science: 합계 203건 (crossref 9, openalex 200) / 단독 수집: crossref 3, openalex 194",
-  "[진단] Chem. Soc. Rev.: 합계 39건 (crossref 5, openalex 35) / 단독 수집: crossref 4, openalex 34",
-  "[진단] Energy Environ. Sci.: 합계 63건 (crossref 4, openalex 61) / 단독 수집: crossref 2, openalex 59",
-  "[진단] Chem. Commun.: 합계 195건 (crossref 15, openalex 189) / 단독 수집: crossref 6, openalex 180",
+  "Nature Chemical Engineering: OpenAlex 200, 3건",
+  "[진단] Advanced Energy Materials: 합계 8건 (rss 6, crossref 8) / 단독 수집: crossref 2",
+  "[진단] Small: 합계 50건 (rss 26, crossref 50, openalex 26) / 단독 수집: crossref 24",
+  "[진단] Angewandte Chemie Int. Ed.: 합계 104건 (rss 96, crossref 19, openalex 7) / 단독 수집: rss 85, crossref 8",
+  "[진단] Advanced Materials: 합계 44건 (rss 33, crossref 44, openalex 3) / 단독 수집: crossref 11",
+  "[진단] Advanced Functional Materials: 합계 57건 (rss 34, crossref 57, openalex 26) / 단독 수집: crossref 23",
+  "[진단] Advanced Science: 합계 54건 (rss 49, crossref 54, openalex 2) / 단독 수집: crossref 5",
+  "[진단] Chemical Science: 합계 210건 (crossref 14, openalex 200) / 단독 수집: crossref 10, openalex 196",
+  "[진단] Chem. Soc. Rev.: 합계 40건 (crossref 6, openalex 39) / 단독 수집: crossref 1, openalex 34",
+  "[진단] Energy Environ. Sci.: 합계 66건 (crossref 7, openalex 63) / 단독 수집: crossref 3, openalex 59",
+  "[진단] Chem. Commun.: 합계 222건 (crossref 22, openalex 200) / 단독 수집: crossref 22, openalex 200",
   "[진단] EES Catalysis: 합계 31건 (openalex 31) / 단독 수집: openalex 31",
   "[진단] Science: 최근 3일 0건 ← 수집 경로 전부 확인 필요",
   "[진단] Science Advances: 최근 3일 0건 ← 수집 경로 전부 확인 필요",
-  "[진단] Nature: 합계 23건 (rss 16, crossref 22, openalex 5) / 단독 수집: rss 1, crossref 7",
-  "[진단] Nature Communications: 합계 137건 (rss 8, crossref 137, openalex 88) ← RSS가 8건만 제공(잘림 의심) / 단독 수집: crossref 41",
-  "[진단] Nature Materials: 합계 3건 (rss 3, crossref 3, openalex 1)",
+  "[진단] Nature: 합계 53건 (rss 46, crossref 21, openalex 9) / 단독 수집: rss 31, crossref 7",
+  "[진단] Nature Communications: 합계 122건 (rss 8, crossref 114, openalex 110) ← RSS가 8건만 제공(잘림 의심) / 단독 수집: rss 8, crossref 4",
+  "[진단] Nature Materials: 합계 4건 (rss 4, crossref 3, openalex 1) / 단독 수집: rss 1",
   "[진단] Nature Nanotechnology: 합계 1건 (rss 1, crossref 1, openalex 1)",
   "[진단] Nature Catalysis: 최근 3일 0건 ← 수집 경로 전부 확인 필요",
-  "[진단] Nature Energy: 합계 2건 (rss 2, crossref 1, openalex 1) / 단독 수집: rss 1",
-  "[진단] Nature Chemistry: 합계 3건 (rss 3, crossref 3)",
-  "[진단] Nature Synthesis: 합계 1건 (rss 1, crossref 1)",
+  "[진단] Nature Energy: 합계 2건 (rss 2, crossref 2, openalex 1)",
+  "[진단] Nature Chemistry: 합계 3건 (rss 3, crossref 3, openalex 1)",
+  "[진단] Nature Synthesis: 합계 3건 (rss 3, crossref 1) / 단독 수집: rss 2",
   "[진단] Nature Sustainability: 최근 3일 0건 ← 수집 경로 전부 확인 필요",
-  "[진단] JACS: 합계 37건 (crossref 36, openalex 17) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 20, openalex 1",
-  "[진단] ACS Catalysis: 합계 16건 (crossref 16, openalex 6) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 10",
-  "[진단] ACS Energy Letters: 합계 5건 (crossref 5, openalex 5) ← RSS가 0건만 제공(잘림 의심)",
-  "[진단] ACS Nano: 합계 28건 (crossref 28, openalex 8) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 20",
-  "[진단] Nano Letters: 합계 15건 (crossref 15, openalex 8) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 7",
+  "[진단] JACS: 합계 61건 (crossref 60, openalex 39) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 22, openalex 1",
+  "[진단] ACS Catalysis: 합계 25건 (crossref 25, openalex 18) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 7",
+  "[진단] ACS Energy Letters: 합계 6건 (crossref 6, openalex 5) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 1",
+  "[진단] ACS Nano: 합계 47건 (crossref 47, openalex 22) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 25",
+  "[진단] Nano Letters: 합계 26건 (crossref 26, openalex 15) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 11",
   "[진단] Joule: 최근 3일 0건 ← 수집 경로 전부 확인 필요",
-  "[진단] Chem: 합계 73건 (rss 72, crossref 1) / 단독 수집: rss 72, crossref 1",
-  "[진단] Chem Catalysis: 합계 1건 (rss 1, crossref 1)",
-  "[진단] Applied Catalysis B: Environ. Energy: 합계 109건 (rss 100, crossref 9) / 단독 수집: rss 100, crossref 9",
-  "[진단] Nano Energy: 합계 90건 (rss 85, crossref 5) / 단독 수집: rss 85, crossref 5",
-  "[진단] Energy Storage Materials: 합계 113건 (rss 100, crossref 13) / 단독 수집: rss 100, crossref 13",
+  "[진단] Chem: 합계 74건 (rss 72, crossref 2) / 단독 수집: rss 72, crossref 2",
+  "[진단] Chem Catalysis: 합계 3건 (rss 3, crossref 3)",
+  "[진단] Applied Catalysis B: Environ. Energy: 합계 110건 (rss 100, crossref 10, openalex 2) / 단독 수집: rss 100, crossref 8",
+  "[진단] Nano Energy: 합계 91건 (rss 86, crossref 5) / 단독 수집: rss 86, crossref 5",
+  "[진단] Energy Storage Materials: 합계 117건 (rss 100, crossref 17, openalex 4) / 단독 수집: rss 100, crossref 13",
   "[진단] eScience: 합계 67건 (rss 67) / 단독 수집: rss 67",
-  "[진단] National Science Review: 합계 5건 (crossref 1, openalex 5) / 단독 수집: openalex 4",
-  "[진단] Nature Chemical Engineering: 합계 6건 (rss 6, crossref 6, openalex 1)",
-  "OpenAlex 초록 조회: 보류 460건 → 초록 확보 11건 → 후보 편입 0건 / 계속 보류 416건(오늘 신규 79건은 unresolved에 제목 기록) / 14일 만료 33건"
+  "[진단] National Science Review: 합계 5건 (openalex 5) / 단독 수집: openalex 5",
+  "[진단] Nature Chemical Engineering: 합계 8건 (rss 8, crossref 6, openalex 3) / 단독 수집: rss 2",
+  "OpenAlex 초록 조회: 보류 433건 → 초록 확보 15건 → 후보 편입 1건 / 계속 보류 382건(오늘 신규 57건은 unresolved에 제목 기록) / 14일 만료 36건"
  ]
 }
