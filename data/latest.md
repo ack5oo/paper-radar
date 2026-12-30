@@ -1,113 +1,90 @@
-# 2026-12-30 신규 논문 (37편, 2026-12-27 이후)
+# 2026-12-31 신규 논문 (29편, 2026-12-28 이후)
 
-- ★ **Coordination-Asymmetry-Regulated Reconstruction of Electron-Rich Cu Sites for pH-Dependent Nitrate-to-Ammonia Electrocatalysis** — *Advanced Science* (2026-12-28)  
-  NO3RR/NO2RR/NRR × single-atom · https://doi.org/10.1002/advs.78164 · 초록 있음
-- ★ **Size-Dependent Nitrate Electroreduction Reveals Active Sites on Ru Nanocatalysts** — *ACS Catalysis* (2026-12-29)  
-  HER/HOR/NO3RR/NO2RR/NRR ×  · https://doi.org/10.1021/acscatal.6c07602 · 초록 있음
-- ★ **Piezoelectric Regulation of Interfacial *NO Hydrogenation in Electrocatalytic Nitrate Reduction** — *Advanced Functional Materials* (2026-12-29)  
-  NO3RR/NO2RR/NRR ×  · https://doi.org/10.1002/adfm.80546 · 초록 있음
-- ★ **Polyoxometalate-Triggered Interfacial Reconstruction Reconciles Active Hydrogen Utilization in Nitrate-to-Ammonia Electrosynthesis** — *Advanced Materials* (2026-12-29)  
-  HER/HOR/NO3RR/NO2RR/NRR ×  · https://doi.org/10.1002/adma.76322 · 초록 있음
-- ★ **Spin-Enhanced Electrosynthesis of Amino Acids on Oxide-Derived Chiral Bismuth Nanohelices** — *Angewandte Chemie Int. Ed.* (2026-12-29)  
-  NO3RR/NO2RR/NRR ×  · https://doi.org/10.1002/anie.8259710 · 초록 있음
-- ★ **Nitrate Microdroplet Air-Water Interfaces Accelerate Photochemical Aging of Polyethylene Microplastics and Increase Cytotoxicity** — *JACS* (2026-12-29)  
-  NO3RR/NO2RR/NRR ×  · https://doi.org/10.1021/jacs.6c19035 · 초록 있음
-- **Lattice-Assisted Electronic Synergy Between Substitutional Pt Single Atoms and Pt Nanoparticles on Cr2O3 for Efficient Hydrogen Evolution** — *Advanced Functional Materials* (2026-12-29)  
-  HER/HOR × single-atom · https://doi.org/10.1002/adfm.80597 · 초록 있음
-- **Nanoconfined High-Entropy Alloy Catalysts for Energy-Efficient and Long-Life Solid-State Zinc-Air Batteries Operating at -60°C** — *Advanced Functional Materials* (2026-12-29)  
-  ORR/OER × high-entropy · https://doi.org/10.1002/adfm.80082 · 초록 있음
-- **Asymmetrically Engineered Nonprecious Single-Atom Catalysts to Improve Oxygen Reduction Reaction** — *Advanced Functional Materials* (2026-12-29)  
-  ORR/OER × single-atom · https://doi.org/10.1002/adfm.80478 · 초록 있음
-- **Pyrolysis-Free Cobalt Pairs Enable Bidentate Hydroperoxyl Activation for Efficient Oxygen Reduction** — *Advanced Functional Materials* (2026-12-29)  
-  ORR/OER × single-atom · https://doi.org/10.1002/adfm.80525 · 초록 있음
-- **Electrochemical Potential Pulses Steer the CO2 Reduction Reaction Selectivity on Single-Atom Centers of Ti3C2Tx MXene by Surface Reconstruction** — *Advanced Functional Materials* (2026-12-28)  
-  HER/HOR × single-atom · https://doi.org/10.1002/adfm.79834 · 초록 있음
-- **Continuous Energy-Level Coupling Network in Multimetallic Single-Atom Catalytic Electrode for Ultrastable Water Electrolysis** — *Advanced Materials* (2026-12-29)  
-  HER/HOR × single-atom · https://doi.org/10.1002/adma.76279 · 초록 있음
-- **Low-Valent Copper Single-Atom Sites Enable Homolytic H2 Activation for Selective Hydrodehalogenations** — *ACS Catalysis* (2026-12-29)  
-   × single-atom · https://doi.org/10.1021/acscatal.6c08535 · 초록 있음
-- **Oxophilic Cobalt Catalyst Enables Efficient Integrated Plastic Upcycling and H 2 O 2 Production** — *ACS Nano* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1021/acsnano.6c21217 · 초록 있음
-- **Functional Pectin-Mediated Dynamic Interfacial Regulation for Stable Li-Rich Cathodes** — *Advanced Energy Materials* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1002/aenm.72009 · 초록 있음
-- **Structurally Ordered Conductive Yarns Enable High-Fidelity Electronic Textiles against Spurious Signals** — *Advanced Functional Materials* (2026-12-29)  
-   × intermetallic · https://doi.org/10.1002/adfm.80554 · 초록 있음
-- **Water Splitting by Plasmonic MgB2 Catalysts-Comparison of Bulk-Like, 2D-Nanosheet and Nanoparticle-Based MgB2 Metamaterials** — *Advanced Functional Materials* (2026-12-29)  
-  HER/HOR ×  · https://doi.org/10.1002/adfm.80535 · 초록 있음
-- **Highly Reversible Tin Anode With Rapid Electrochemical Kinetics for Low-Temperature Applications** — *Advanced Functional Materials* (2026-12-29)  
-  HER/HOR ×  · https://doi.org/10.1002/adfm.80514 · 초록 있음
-- **Ru Introduced Nanotwins on Nanoporous Cu-Based Metallic Glass and the Electrocatalytic Performance for HER and HMFOR** — *Advanced Functional Materials* (2026-12-29)  
-  HER/HOR/ORR/OER ×  · https://doi.org/10.1002/adfm.80522 · 초록 있음
-- **Proton-Locking Nanoclusters and Heterointerfaces Synergistically Enable High-Rate Stable Zinc Anodes** — *Advanced Functional Materials* (2026-12-29)  
-  HER/HOR ×  · https://doi.org/10.1002/adfm.80606 · 초록 있음
-- **Recent Development and Prospects of Polyarylpiperidinium Anion Exchange Membranes in Hydrogen Energy Applications** — *Advanced Functional Materials* (2026-12-29)  
-  HER/HOR/ORR/OER ×  · https://doi.org/10.1002/adfm.80426 · 초록 있음
-- **Energy-Band Engineered Quasi-High-Entropy SEI for Durable Anode-Free Lithium Metal Batteries** — *Advanced Functional Materials* (2026-12-29)  
-   × high-entropy · https://doi.org/10.1002/adfm.80502 · 초록 있음
-- **Reaction-Specific Hetero-Interfacial Sites in Bifunctional Oxygen Electrode for Reversible Solid Oxide Cells** — *Advanced Materials* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1002/adma.76284 · 초록 있음
-- **Tip-Induced Ice-Like Hydration Layer Accelerates Interfacial Proton Transfer for Electrochemical Hydroxyl Radical Production** — *Advanced Materials* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1002/adma.76229 · 초록 있음
-- **Aggregation-Engineered Pd─Ru 10 IrO x Superstructure Boosting Oxygen Evolution Electrocatalysis in a Proton Exchange Membrane Water Electrolyzer** — *Advanced Materials* (2026-12-29)  
-  HER/HOR/ORR/OER ×  · https://doi.org/10.1002/adma.76224 · 초록 있음
-- **A Mechanistic Framework for Predicting the Biodegradation of Zinc Implants** — *Advanced Science* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1002/advs.79357 · 초록 있음
-- **Controlling Epitaxial Zn Growth via Guided Laser Patterning toward High-Performance 6Ah Aqueous Zn||I2 Batteries** — *Advanced Science* (2026-12-28)  
-  HER/HOR ×  · https://doi.org/10.1002/advs.78252 · 초록 있음
-- **Improved Deformability of Co-Free Medium Entropy Oxides by Controlled Entropy Destabilization** — *Advanced Science* (2026-12-28)  
-   × high-entropy · https://doi.org/10.1002/advs.78244 · 초록 있음
-- **Topological-Connectivity-Regulated Angular Strain for Superior Acidic Oxygen Evolution** — *Angewandte Chemie Int. Ed.* (2026-12-29)  
-  HER/HOR/ORR/OER ×  · https://doi.org/10.1002/anie.8119849 · 초록 있음
-- **Phase-Stabilized Lewis Acidity Enables Acidic CO2 Electrolysis to Formic Acid** — *Angewandte Chemie Int. Ed.* (2026-12-29)  
-  HER/HOR ×  · https://doi.org/10.1002/anie-26-27203 · 초록 있음
-- **Pulsed Electrolysis-Driven Dynamic Reconstruction of Mn-CoSe2 Into CoOOH@Mn-CoSe2 for Efficient H2O2 Electrosynthesis** — *Angewandte Chemie Int. Ed.* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1002/anie.3046108 · 초록 있음
-- **Oxidative Electrosynthesis of Formamide Using Molecular Nickel Phthalocyanine Catalysts** — *Angewandte Chemie Int. Ed.* (2026-12-29)  
-  Urea/C-N ×  · https://doi.org/10.1002/anie.6805525 · 초록 있음
-- **Multivalent-Cation-Driven Interfacial Hydration Promotes Proton-Coupled Oxygen Reduction in Ionic Carbon Nitrides** — *Angewandte Chemie Int. Ed.* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1002/anie-26-26549 · 초록 있음
-- **Proximal Ru Ensembles on Electron-Buffered Metal Oxides Enable Ammonia Decomposition beyond the B5-Site Paradigm** — *JACS* (2026-12-29)  
-   × single-atom · https://doi.org/10.1021/jacs.6c20659 · 초록 있음
-- **Spin-State-Engineered Hofmann MOFs for Efficient, Stable, and Fenton-Inert H 2 O 2 Electrosynthesis in Acidic Media** — *JACS* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1021/jacs.6c22597 · 초록 있음
-- **Discovery of a Mechanistic Regime Governed by Oxide-Metal Interfacial Density** — *JACS* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1021/jacs.6c21957 · 초록 있음
-- **Co-Confinement of Monolayer MoS 2 Quantum Dots in Ultrathin COF Nanosheets Enhances Photocatalytic Activity** — *Small* (2026-12-29)  
-  ORR/OER ×  · https://doi.org/10.1002/smll.77462 · 초록 있음
+- ★ **Intermetallic versus Alloy: Demonstration and Utilization of Surface Phase Engineering at the Single-Particle Level** — *JACS* (2026-12-30)  
+  NO3RR/NO2RR/NRR × intermetallic · https://doi.org/10.1021/jacs.6c20940 · 초록 있음
+- ★ **Anion-Modulated Spin-Resolved Electronic States of Fe Sites Confined in Porous Organic Polymers for Photocatalytic CO2 Reduction** — *Advanced Materials* (2026-12-30)  
+  HER/HOR/NO3RR/NO2RR/NRR ×  · https://doi.org/10.1002/adma.76315 · 초록 있음
+- ★ **Dynamic Interfacial *CO Reservoir Enables Synchronized C─N Coupling for Efficient Urea Electrosynthesis** — *Angewandte Chemie Int. Ed.* (2026-12-30)  
+  NO3RR/NO2RR/NRR/Urea/C-N ×  · https://doi.org/10.1002/anie-26-26478 · 초록 있음
+- **Synergistic Electrocatalytic Hydrogen Evolution Reaction by an Expanded Dinuclear Copper Porphyrin** — *ACS Catalysis* (2026-12-30)  
+  HER/HOR × dual-atom · https://doi.org/10.1021/acscatal.6c07938 · 초록 있음
+- **First-Shell Boron-Mediated Medium-Spin Fe Single-Atom Catalysts for Efficient Oxygen Reduction** — *Energy Environ. Sci.* (2026-12-30)  
+  ORR/OER × single-atom · https://doi.org/10.1039/d6ee05053k · 초록 있음
+- **An Amorphous/Crystalline NiOOH/a-NiPO x /Ni2P Catalyst Regulates the Generation and Utilization of Active Hydrogen for Plasma-Electrocatalytic Ammonia Synthesis** — *ACS Catalysis* (2026-12-30)  
+  HER/HOR/NO3RR/NO2RR/NRR ×  · https://doi.org/10.1021/acscatal.6c08814 · 초록 있음
+- **Engineering Ni-Mo2C Interfaces as Hydrogen Spillover Reservoirs for Enhanced Alkaline Hydrogen Evolution** — *ACS Catalysis* (2026-12-30)  
+  HER/HOR ×  · https://doi.org/10.1021/acscatal.6c09031 · 초록 있음
+- **Linear Polydopamines as Self-assembling Heterogeneous Semiconductor Photocatalysts for Hydrogen Peroxide Production** — *ACS Catalysis* (2026-12-30)  
+  ORR/OER ×  · https://doi.org/10.1021/acscatal.6c08379 · 초록 있음
+- **Nanocatalyst-Activated Robust Composite Air Electrodes for Protonic Ceramic Cells** — *ACS Catalysis* (2026-12-29)  
+  ORR/OER ×  · https://doi.org/10.1021/acscatal.6c06841 · 초록 있음
+- **Promoting High-Current-Density Bicarbonate Electroreduction to Ethanol via Zn-Modified Cu2O** — *ACS Energy Letters* (2026-12-30)  
+  HER/HOR ×  · https://doi.org/10.1021/acsenergylett.6c02872 · 초록 있음
+- **Interface and Defect Engineering Enables Differential Regulation of Active Sites in Oxygen-Vacancy-Enriched NiPt/Pt-NiMoO 4-x for High-Efficiency Water Splitting** — *Advanced Energy Materials* (2026-12-30)  
+  HER/HOR/ORR/OER ×  · https://doi.org/10.1002/aenm.72037 · 초록 있음
+- **Bread-Waste Valorization to Acetate and Hydrogen via Paired Electrolysis Over Br-Engineered Nickel Terephthalate Metal-Organic Frameworks** — *Advanced Energy Materials* (2026-12-30)  
+  HER/HOR/ORR/OER ×  · https://doi.org/10.1002/aenm.72021 · 초록 있음
+- **Interfacial Oxygen-Reduction Strategy by Spinel-Structured Li/O-Deficient Cobalt-Based Oxide Coating to Suppress Lattice Oxygen Evolution in Ni-Rich Cathodes** — *Advanced Energy Materials* (2026-12-30)  
+  ORR/OER ×  · https://doi.org/10.1002/aenm.72023 · 초록 있음
+- **Low-K + Acidic CO 2 Electroreduction in a Microporous Metal-Organic Framework Coupled with Methanol Oxidation for Efficient HCOOH Production** — *Advanced Energy Materials* (2026-12-30)  
+  MOR/HER/HOR/ORR/OER ×  · https://doi.org/10.1002/aenm.72042 · 초록 있음
+- **Potential-Responsive Anionic Amphiphile Assembly for Durable Oxygen Evolution: Reorganizing Interfacial Water and Suppressing Lattice-Oxygen Participation** — *Advanced Energy Materials* (2026-12-30)  
+  ORR/OER ×  · https://doi.org/10.1002/aenm.72034 · 초록 있음
+- **Polypyrrole-Driven Interfacial Proton Management Enables 200-h Stable Bias-Free Water Splitting on c- Si Photoanode** — *Advanced Energy Materials* (2026-12-30)  
+  HER/HOR/ORR/OER ×  · https://doi.org/10.1002/aenm.72033 · 초록 있음
+- **High-Entropy Active Clusters in Percolative Networks Drive Giant Electrocaloric Cooling** — *Advanced Energy Materials* (2026-12-30)  
+   × high-entropy · https://doi.org/10.1002/aenm.72040 · 초록 있음
+- **Bypassing the Exciton Bottleneck in Covalent Organic Frameworks via Multi-Field Coupling With High-Entropy Alloys for Enhanced Uranium Extraction Efficiency** — *Advanced Materials* (2026-12-30)  
+   × high-entropy · https://doi.org/10.1002/adma.76301 · 초록 있음
+- **Anion Regulation Sustains Superlattice Ordering in High-Voltage Layered Oxide Cathodes** — *Advanced Materials* (2026-12-30)  
+  ORR/OER ×  · https://doi.org/10.1002/adma.76308 · 초록 있음
+- **Dual-Gated Injectable Biofuel Cells Enabled by Stereoselective Nanozymes and Enzyme-Responsive Hydrogels** — *Advanced Materials* (2026-12-30)  
+  ORR/OER ×  · https://doi.org/10.1002/adma.76323 · 초록 있음
+- **Homonuclear In─In Bonding Drives Giant Birefringence in a Non- π -Conjugated Phosphate** — *Angewandte Chemie Int. Ed.* (2026-12-30)  
+   × dual-atom · https://doi.org/10.1002/anie-26-26328 · 초록 있음
+- **Nitrogen Site Engineering in Donor-Acceptor Covalent Organic Frameworks for Efficient Photocatalytic H2O2 Production** — *Applied Catalysis B: Environ. Energy* (2026-12-30)  
+  ORR/OER ×  · https://doi.org/10.1016/j.apcatb.2026.127987 · 초록 없음
+- **Crystal-Phase-Programmed Interfacial Lewis Acid-Base Cooperativity for Durable Proton Exchange Membrane Water Electrolysis** — *Applied Catalysis B: Environ. Energy* (2026-12-30)  
+  HER/HOR ×  · https://doi.org/10.1016/j.apcatb.2026.127961 · 초록 없음
+- **Modular Design of Metal-Nitrogen-Carbon Molecular Catalysts for Multifunctional Energy Conversion: Within and Beyond the Molecule** — *EES Catalysis* (2026-12-30)  
+   × single-atom · https://doi.org/10.1039/d6ey00330c · 초록 있음
+- **Active Hydrogen Tuning via Arginine Functionalization Enables Wide-Potential CO2-to-C2+ Reduction in Acidic Electrolyte** — *JACS* (2026-12-29)  
+  HER/HOR ×  · https://doi.org/10.1021/jacs.6c20173 · 초록 있음
+- **Atomically Dispersed Single-Site Bifunctional Covalent Organic Framework Separators for High-Performance Copper-Free Magnesium-Sulfur Batteries** — *JACS* (2026-12-29)  
+   × single-atom · https://doi.org/10.1021/jacs.6c21425 · 초록 있음
+- **Confinement of Single-Atom Pd in a Metal-Organic Framework Breaks Trade-Offs between Reactant Activation and C-C Coupling for Methane Carbonylation** — *JACS* (2026-12-30)  
+   × single-atom · https://doi.org/10.1021/jacs.6c17335 · 초록 있음
+- **Operando Surface-Enhanced Raman Spectroscopy and Computational Analysis of Reaction Intermediates in Electrochemical Oxygen Evolution Catalyzed by Vertically Arranged Hematite Nanorods** — *Nano Letters* (2026-12-30)  
+  HER/HOR/ORR/OER ×  · https://doi.org/10.1021/acs.nanolett.6c05109 · 초록 있음
+- **Vacancy-Filling Fluorine Incorporation Regulates Oxygen Vacancy Availability and Mobility for Efficient High-Temperature CO2 Electrolysis** — *Nano Letters* (2026-12-30)  
+  ORR/OER ×  · https://doi.org/10.1021/acs.nanolett.6c05009 · 초록 있음
 
-<details><summary>초록 미확보로 판정 보류 (31편, 제목만)</summary>
+<details><summary>초록 미확보로 판정 보류 (24편, 제목만)</summary>
 
-- Correction to “Petromyzontidae-Biomimetic Multimodal Microneedles-Integrated Bioelectronic Catheters for Theranostic Endoscopic Surgery” — *Advanced Functional Materials* · https://doi.org/10.1002/adfm.80493
-- Correction to “A Triple-Integrated 3D-Printed Composite Scaffold of High-Activity Peptide-Metal Ion-Bone Cement Facilitates Osteo-Vascular Regenerative Repair of Diabetic Bone Defects” — *Advanced Functional Materials* · https://doi.org/10.1002/adfm.80480
-- Erratum to: “Trace-Metal-Assisted Flash Synthesis for Fast-Charging Graphite Anodes” — *Advanced Materials* · https://doi.org/10.1002/adma.76244
-- Correction to “Versatile Hydrogel Dressing With Skin Adaptiveness and Mild Photothermal Antibacterial Activity for Methicillin-Resistant Staphylococcus Aureus-Infected Dynamic Wound Healing” — *Advanced Science* · https://doi.org/10.1002/advs.78045
-- Correction to “Intelligent Carbon Dots with Switchable Photo-Activated Oxidase-Mimicking Activity and pH Responsive Antioxidant Activity Adaptive to the Wound Microenvironment for Selective Antibacterial Therapy” — *Advanced Science* · https://doi.org/10.1002/advs.79110
-- Correction to “Scavenging ROS to Alleviate Acute Liver Injury by ZnO-NiO@COOH” — *Advanced Science* · https://doi.org/10.1002/advs.78153
-- Correction to “Bending-Resistant Intimate 3D Graphene-Metal Heterojunctions for Highly Sensitive and Robust Flexible Sensors” — *Advanced Science* · https://doi.org/10.1002/advs.78116
-- Correction to “Transformation of Black Phosphorus through Lattice Reconstruction for NIR-II-Responsive Cancer Therapy” — *Advanced Science* · https://doi.org/10.1002/advs.78056
-- Correction to “Genetically Engineered Hematopoietic Stem Cells Deliver TGF-β Inhibitor to Enhance Bone Metastases Immunotherapy” — *Advanced Science* · https://doi.org/10.1002/advs.79260
-- Correction to “CEBPG-Mediated Palmitic Acid Adaptation of Cancer-Associated Fibroblasts Drives Metastasis of Oral Squamous Cell Carcinoma” — *Advanced Science* · https://doi.org/10.1002/advs.79470
-- Correction to “Macrophage Dab1 Links Early Hypoxia to Adaptive Angiogenesis to Drive Peripheral Nerve Repair” — *Advanced Science* · https://doi.org/10.1002/advs.79564
-- Correction to “Dual-Physical-Field Nanocatalysis: Injectable Hydrogel Enables Piezo-Photothermal Synergy for Breast Cancer Therapy” — *Advanced Science* · https://doi.org/10.1002/advs.79261
-- Correction to “Inhibition of IGFBP4 in Granulosa Cells Improves Reproductive Performance and Maintains Fertility With Age via YAP Signaling” — *Advanced Science* · https://doi.org/10.1002/advs.79559
-- Correction to “Advanced Biomaterials for Cell-Specific Modulation and Restore of Cancer Immunotherapy” — *Advanced Science* · https://doi.org/10.1002/advs.78194
-- An efficient vanadium dioxide (B) Nanowires Cathode Modified by Carbon Quantum Dots for Rechargeable Magnesium Batteries — *Chem. Commun.* · https://doi.org/10.1039/d6cc07060d
-- Responsible Use of AI in Scientific Publishing: An ACS Energy Letters Perspective — *ACS Energy Letters* · https://doi.org/10.1021/acsenergylett.6c03955
-- Tin Perovskite Solar Cells: Underperforming or Underinvested? — *ACS Energy Letters* · https://doi.org/10.1021/acsenergylett.6c03819
-- Issue Editorial Masthead — *ACS Nano* · https://doi.org/10.1021/nnv020i051_2174889
-- Issue Publication Information — *ACS Nano* · https://doi.org/10.1021/nnv020i051_2174888
+- Correction to “An NIR Discrete Metallacycle Constructed from Perylene Bisimide and Tetraphenylethylene Fluorophores for Imaging-Guided Cancer Radio-Chemotherapy” — *Advanced Materials* · https://doi.org/10.1002/adma.76344
+- A Geometry-Dependent hPIV-3 Inactivation on Nanostructured Acrylic Surfaces: Reply to Comment on “Designing Scalable Mechano-Virucidal Nanostructured Acrylic Surfaces for Enhanced Viral Inactivation” — *Advanced Science* · https://doi.org/10.1002/advs.79262
+- Engineering Solvation Chemistry and Interfacial Dynamics in Hydrogel Electrolytes for Aqueous Zinc and Multivalent Batteries — *Chem. Commun.* · https://doi.org/10.1039/d6cc06827h
+- CO2-Ethylene Coupling to Synthesize Acrylic Acid: A Computational Perspective on Descriptor-Based Heterogeneous Catalyst Design — *EES Catalysis* · https://doi.org/10.1039/d6ey00282j
+- Issue Editorial Masthead — *JACS* · https://doi.org/10.1021/jav148i051_2175069
+- Issue Publication Information — *JACS* · https://doi.org/10.1021/jav148i051_2175068
+- Lessons Learned from Processing LLZO Solid-State Electrolytes — *ACS Energy Letters* · https://doi.org/10.1021/acsenergylett.6c03096
+- Correction to “Biaxially Oriented High-Thermal-Conductivity Electromagnetic Wave Absorber Based on Interlayer Phonon Bridge Construction” — *ACS Nano* · https://doi.org/10.1021/acsnano.6c09269
+- Issue Editorial Masthead — *Nano Letters* · https://doi.org/10.1021/nlv026i051_2175543
+- Issue Publication Information — *Nano Letters* · https://doi.org/10.1021/nlv026i051_2175542
 - Interfacial redox cycling enables the production of concentrated propylene glycol via selective alkene oxidation — *Joule* · https://doi.org/10.1016/j.joule.2026.102790
 - Polymeric hole-selective layers homogenize buried interfaces for efficient and stable inverted perovskite solar cells — *Joule* · https://doi.org/10.1016/j.joule.2026.102795
 - Three techno-economic scopes of orbital data centers — *Joule* · https://doi.org/10.1016/j.joule.2026.102791
 - Surface coverage framework for pressure- and temperature-dependent CO2 electroreduction selectivity — *Chem Catalysis* · https://doi.org/10.1016/j.checat.2026.101946
-- Engineering Sn1-doped PtBi heterophase interface nanowires for stable and complete glycerol electrooxidation via non-CO-dominated pathway — *Applied Catalysis B: Environ. Energy* · https://doi.org/10.1016/j.apcatb.2026.127985
-- Interfacial Exciton Regulation in a COF/CdS Heterojunction Promotes Charge Separation for Efficient H2O2 Photosynthesis — *Applied Catalysis B: Environ. Energy* · https://doi.org/10.1016/j.apcatb.2026.127979
-- Ultrathin HfO2 Interfacial Engineering Enables Ultralow-Leakage and Rapid Self-Powered Ultraviolet Photodetection in SnO2 CQD/p-GaN Heterostructures — *Nano Energy* · https://doi.org/10.1016/j.nanoen.2026.112762
-- Body-Coupled Locomotion State Recognition from Natural Foot-Ground Electrification — *Nano Energy* · https://doi.org/10.1016/j.nanoen.2026.112763
-- Dimensional Engineering of Aromatic Grafts Tailors Microstructure and Enhances Low-Voltage Plateau Capacity in Pitch-Derived Hard Carbon — *Energy Storage Materials* · https://doi.org/10.1016/j.ensm.2026.105771
-- A functionally stratified binder architecture stabilizes micro-silicon anodes in sulfide all-solid-state batteries — *Energy Storage Materials* · https://doi.org/10.1016/j.ensm.2026.105766
-- Localized Entropy Modulation Enables Surface Superstructure Relaxation for High-Energy-Density and Stable Sodium Layered Oxide Cathodes — *Energy Storage Materials* · https://doi.org/10.1016/j.ensm.2026.105768
-- Local Structural Modulation Enables Balanced Bonding Interactions Toward Highly Active and Stable Cobalt-Free Lithium-Rich Oxides — *Energy Storage Materials* · https://doi.org/10.1016/j.ensm.2026.105769
+- Ti2N Nitride MXene-Based Heterostructures for Peroxymonosulfate Activation through Multiple Oxidative Pathways: Integration with N-doped Carbon Promotes Co-Nx and Graphitic N Catalytic Centers — *Applied Catalysis B: Environ. Energy* · https://doi.org/10.1016/j.apcatb.2026.127986
+- Eliminating the toxic NO2- accumulation with high N2 selectivity for efficient photocatalytic NO3- reduction via Cu/Bi2WO6: Synergistic effect between the interfacial Bi-O-Cu oxygen bridges and Schottky barrier — *Applied Catalysis B: Environ. Energy* · https://doi.org/10.1016/j.apcatb.2026.127958
+- Stereospecific Lattice Packing at Chiral Heterointerfaces Regulates Tin Perovskite Crystallization for Efficient and Stable Solar Cells — *Nano Energy* · https://doi.org/10.1016/j.nanoen.2026.112769
+- Origami Metamaterial Tribo-Robots for Climbing with Embodied Sensing — *Nano Energy* · https://doi.org/10.1016/j.nanoen.2026.112764
+- Substrate Carrier Concentration Modulates Reversible Polarization Switching via Metal-Induced Gap States — *Nano Energy* · https://doi.org/10.1016/j.nanoen.2026.112766
+- Triboelectric-electromagnetic hybrid generator coupling multimode switching and biomimetic self-adjusting blades for river energy harvesting over a broad flow-velocity range — *Nano Energy* · https://doi.org/10.1016/j.nanoen.2026.112765
+- Unlocking Air-Stable O3-Type Cathodes via Oxygen Vacancy Engineering — *Nano Energy* · https://doi.org/10.1016/j.nanoen.2026.112770
+- Sulfide-Polymer Composite Electrolytes for Solid-State Lithium Batteries: Manufacturing Strategies, Interfacial Optimization, and Industrialization Perspectives — *Energy Storage Materials* · https://doi.org/10.1016/j.ensm.2026.105770
+- Spatial Charge Induction Strategy Enables Stable One-Step Two-Electron Neutral Aqueous Organic Redox Flow Batteries — *Energy Storage Materials* · https://doi.org/10.1016/j.ensm.2026.105767
+- Anion Engineering via Perfluoroalkyl Chain Elongation for Rechargeable Magnesium Battery Electrolytes — *Energy Storage Materials* · https://doi.org/10.1016/j.ensm.2026.105772
 </details>
 
 <details><summary>수집 상태</summary>
@@ -147,17 +124,17 @@
 - Energy Storage Materials: RSS 200, 100건
 - eScience: RSS 200, 67건
 - Nature Chemical Engineering: RSS 200, 8건
-- Advanced Energy Materials: Crossref 200, 15건
-- Small: Crossref 200, 30건
-- Angewandte Chemie Int. Ed.: Crossref 200, 68건
-- Advanced Materials: Crossref 200, 32건
-- Advanced Functional Materials: Crossref 200, 62건
-- Advanced Science: Crossref 200, 54건
-- Chemical Science: Crossref 200, 5건
+- Advanced Energy Materials: Crossref 200, 26건
+- Small: Crossref 200, 43건
+- Angewandte Chemie Int. Ed.: Crossref 200, 50건
+- Advanced Materials: Crossref 200, 42건
+- Advanced Functional Materials: Crossref 200, 63건
+- Advanced Science: Crossref 200, 65건
+- Chemical Science: Crossref 200, 8건
 - Chem. Soc. Rev.: Crossref 200, 0건
-- Energy Environ. Sci.: Crossref 200, 4건
-- Chem. Commun.: Crossref 200, 11건
-- EES Catalysis: Crossref 200, 0건
+- Energy Environ. Sci.: Crossref 200, 6건
+- Chem. Commun.: Crossref 200, 15건
+- EES Catalysis: Crossref 200, 2건
 - Science: Crossref 200, 0건
 - Science Advances: Crossref 200, 0건
 - Nature: Crossref 200, 0건
@@ -169,31 +146,31 @@
 - Nature Chemistry: Crossref 200, 0건
 - Nature Synthesis: Crossref 200, 0건
 - Nature Sustainability: Crossref 200, 0건
-- JACS: Crossref 200, 28건
-- ACS Catalysis: Crossref 200, 12건
-- ACS Energy Letters: Crossref 200, 11건
-- ACS Nano: Crossref 200, 13건
-- Nano Letters: Crossref 200, 8건
+- JACS: Crossref 200, 45건
+- ACS Catalysis: Crossref 200, 25건
+- ACS Energy Letters: Crossref 200, 20건
+- ACS Nano: Crossref 200, 20건
+- Nano Letters: Crossref 200, 17건
 - Joule: Crossref 200, 3건
 - Chem: Crossref 200, 1건
 - Chem Catalysis: Crossref 200, 1건
-- Applied Catalysis B: Environ. Energy: Crossref 200, 8건
-- Nano Energy: Crossref 200, 6건
-- Energy Storage Materials: Crossref 200, 7건
+- Applied Catalysis B: Environ. Energy: Crossref 200, 12건
+- Nano Energy: Crossref 200, 11건
+- Energy Storage Materials: Crossref 200, 8건
 - eScience: Crossref 200, 1건
-- National Science Review: Crossref 200, 2건
+- National Science Review: Crossref 200, 4건
 - Nature Chemical Engineering: Crossref 200, 0건
-- Advanced Energy Materials: OpenAlex 200, 4건
-- Small: OpenAlex 200, 13건
-- Angewandte Chemie Int. Ed.: OpenAlex 200, 13건
-- Advanced Materials: OpenAlex 200, 12건
-- Advanced Functional Materials: OpenAlex 200, 2건
-- Advanced Science: OpenAlex 200, 29건
+- Advanced Energy Materials: OpenAlex 200, 15건
+- Small: OpenAlex 200, 26건
+- Angewandte Chemie Int. Ed.: OpenAlex 200, 26건
+- Advanced Materials: OpenAlex 200, 18건
+- Advanced Functional Materials: OpenAlex 200, 54건
+- Advanced Science: OpenAlex 200, 31건
 - Chemical Science: OpenAlex 실패, 200건
 - Chem. Soc. Rev.: OpenAlex 200, 41건
-- Energy Environ. Sci.: OpenAlex 200, 71건
+- Energy Environ. Sci.: OpenAlex 200, 73건
 - Chem. Commun.: OpenAlex 실패, 200건
-- EES Catalysis: OpenAlex 200, 31건
+- EES Catalysis: OpenAlex 200, 32건
 - Science: OpenAlex 200, 0건
 - Science Advances: OpenAlex 200, 0건
 - Nature: OpenAlex 200, 0건
@@ -205,31 +182,31 @@
 - Nature Chemistry: OpenAlex 200, 0건
 - Nature Synthesis: OpenAlex 200, 0건
 - Nature Sustainability: OpenAlex 200, 0건
-- JACS: OpenAlex 200, 18건
-- ACS Catalysis: OpenAlex 200, 4건
-- ACS Energy Letters: OpenAlex 200, 5건
-- ACS Nano: OpenAlex 200, 7건
-- Nano Letters: OpenAlex 200, 8건
+- JACS: OpenAlex 200, 34건
+- ACS Catalysis: OpenAlex 200, 15건
+- ACS Energy Letters: OpenAlex 200, 14건
+- ACS Nano: OpenAlex 200, 11건
+- Nano Letters: OpenAlex 200, 9건
 - Joule: OpenAlex 200, 0건
 - Chem: OpenAlex 200, 0건
 - Chem Catalysis: OpenAlex 200, 0건
-- Applied Catalysis B: Environ. Energy: OpenAlex 200, 0건
+- Applied Catalysis B: Environ. Energy: OpenAlex 200, 1건
 - Nano Energy: OpenAlex 200, 0건
 - Energy Storage Materials: OpenAlex 200, 0건
 - eScience: OpenAlex 200, 0건
-- National Science Review: OpenAlex 200, 3건
+- National Science Review: OpenAlex 200, 4건
 - Nature Chemical Engineering: OpenAlex 200, 0건
-- [진단] Advanced Energy Materials: 합계 15건 (rss 15, crossref 15, openalex 4)
-- [진단] Small: 합계 30건 (rss 15, crossref 30, openalex 13) / 단독 수집: crossref 15
-- [진단] Angewandte Chemie Int. Ed.: 합계 68건 (rss 58, crossref 68, openalex 13) / 단독 수집: crossref 10
-- [진단] Advanced Materials: 합계 32건 (rss 15, crossref 32, openalex 12) / 단독 수집: crossref 17
-- [진단] Advanced Functional Materials: 합계 136건 (rss 136, crossref 62, openalex 2) / 단독 수집: rss 74
-- [진단] Advanced Science: 합계 139건 (rss 126, crossref 54, openalex 29) / 단독 수집: rss 85, crossref 13
-- [진단] Chemical Science: 합계 203건 (crossref 5, openalex 200) / 단독 수집: crossref 3, openalex 198
+- [진단] Advanced Energy Materials: 합계 26건 (rss 15, crossref 26, openalex 15) / 단독 수집: crossref 11
+- [진단] Small: 합계 43건 (rss 26, crossref 43, openalex 26) / 단독 수집: crossref 17
+- [진단] Angewandte Chemie Int. Ed.: 합계 50건 (rss 39, crossref 50, openalex 26) / 단독 수집: crossref 11
+- [진단] Advanced Materials: 합계 42건 (rss 37, crossref 42, openalex 18) / 단독 수집: crossref 5
+- [진단] Advanced Functional Materials: 합계 137건 (rss 136, crossref 63, openalex 54) / 단독 수집: rss 74, crossref 1
+- [진단] Advanced Science: 합계 150건 (rss 149, crossref 65, openalex 31) / 단독 수집: rss 85, crossref 1
+- [진단] Chemical Science: 합계 205건 (crossref 8, openalex 200) / 단독 수집: crossref 5, openalex 197
 - [진단] Chem. Soc. Rev.: 합계 41건 (openalex 41) / 단독 수집: openalex 41
-- [진단] Energy Environ. Sci.: 합계 73건 (crossref 4, openalex 71) / 단독 수집: crossref 2, openalex 69
-- [진단] Chem. Commun.: 합계 211건 (crossref 11, openalex 200) / 단독 수집: crossref 11, openalex 200
-- [진단] EES Catalysis: 합계 31건 (openalex 31) / 단독 수집: openalex 31
+- [진단] Energy Environ. Sci.: 합계 75건 (crossref 6, openalex 73) / 단독 수집: crossref 2, openalex 69
+- [진단] Chem. Commun.: 합계 215건 (crossref 15, openalex 200) / 단독 수집: crossref 15, openalex 200
+- [진단] EES Catalysis: 합계 33건 (crossref 2, openalex 32) / 단독 수집: crossref 1, openalex 31
 - [진단] Science: 최근 3일 0건 ← 수집 경로 전부 확인 필요
 - [진단] Science Advances: 최근 3일 0건 ← 수집 경로 전부 확인 필요
 - [진단] Nature: 최근 3일 0건 ← 수집 경로 전부 확인 필요
@@ -241,19 +218,19 @@
 - [진단] Nature Chemistry: 최근 3일 0건 ← 수집 경로 전부 확인 필요
 - [진단] Nature Synthesis: 최근 3일 0건 ← 수집 경로 전부 확인 필요
 - [진단] Nature Sustainability: 최근 3일 0건 ← 수집 경로 전부 확인 필요
-- [진단] JACS: 합계 29건 (crossref 28, openalex 18) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 11, openalex 1
-- [진단] ACS Catalysis: 합계 12건 (crossref 12, openalex 4) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 8
-- [진단] ACS Energy Letters: 합계 11건 (crossref 11, openalex 5) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 6
-- [진단] ACS Nano: 합계 13건 (crossref 13, openalex 7) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 6
-- [진단] Nano Letters: 합계 8건 (crossref 8, openalex 8) ← RSS가 0건만 제공(잘림 의심)
+- [진단] JACS: 합계 46건 (crossref 45, openalex 34) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 12, openalex 1
+- [진단] ACS Catalysis: 합계 25건 (crossref 25, openalex 15) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 10
+- [진단] ACS Energy Letters: 합계 20건 (crossref 20, openalex 14) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 6
+- [진단] ACS Nano: 합계 20건 (crossref 20, openalex 11) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 9
+- [진단] Nano Letters: 합계 17건 (crossref 17, openalex 9) ← RSS가 0건만 제공(잘림 의심) / 단독 수집: crossref 8
 - [진단] Joule: 합계 3건 (rss 3, crossref 3)
 - [진단] Chem: 합계 73건 (rss 72, crossref 1) / 단독 수집: rss 72, crossref 1
 - [진단] Chem Catalysis: 합계 1건 (rss 1, crossref 1)
-- [진단] Applied Catalysis B: Environ. Energy: 합계 108건 (rss 100, crossref 8) / 단독 수집: rss 100, crossref 8
-- [진단] Nano Energy: 합계 106건 (rss 100, crossref 6) / 단독 수집: rss 100, crossref 6
-- [진단] Energy Storage Materials: 합계 107건 (rss 100, crossref 7) / 단독 수집: rss 100, crossref 7
+- [진단] Applied Catalysis B: Environ. Energy: 합계 112건 (rss 100, crossref 12, openalex 1) / 단독 수집: rss 100, crossref 11
+- [진단] Nano Energy: 합계 111건 (rss 100, crossref 11) / 단독 수집: rss 100, crossref 11
+- [진단] Energy Storage Materials: 합계 108건 (rss 100, crossref 8) / 단독 수집: rss 100, crossref 8
 - [진단] eScience: 합계 68건 (rss 67, crossref 1) / 단독 수집: rss 67, crossref 1
-- [진단] National Science Review: 합계 4건 (crossref 2, openalex 3) / 단독 수집: crossref 1, openalex 2
+- [진단] National Science Review: 합계 6건 (crossref 4, openalex 4) / 단독 수집: crossref 2, openalex 2
 - [진단] Nature Chemical Engineering: 최근 3일 0건 ← 수집 경로 전부 확인 필요
-- OpenAlex 초록 조회: 보류 353건 → 초록 확보 20건 → 후보 편입 0건 / 계속 보류 302건(오늘 신규 31건은 unresolved에 제목 기록) / 14일 만료 31건
+- OpenAlex 초록 조회: 보류 322건 → 초록 확보 2건 → 후보 편입 0건 / 계속 보류 269건(오늘 신규 24건은 unresolved에 제목 기록) / 14일 만료 51건
 </details>
